@@ -1,0 +1,96 @@
+const GAMES = [
+  {
+    id: 'yes-no',
+    category: '快速决定',
+    title: '是与否',
+    description: '说出一个只能用“是”或“否”回答的问题，把决定交给随机答案。',
+    players: '1 人以上',
+    duration: '1 分钟',
+    steps: [
+      '想一个只能回答“是”或“否”的问题',
+      '把问题输入下方的回答器',
+      '点击按钮，接受这一次随机答案'
+    ]
+  },
+  {
+    id: 'draw-and-guess',
+    category: '聚会热场',
+    title: '你画我猜',
+    description: '一人画出题目，其余人抢答；不用画得好，越抽象往往越有趣。',
+    players: '3 人以上',
+    duration: '10 分钟',
+    steps: [
+      '轮流选一件常见物品作为题目',
+      '画画的人不能写字或说话',
+      '最先猜中的人获得 1 分'
+    ]
+  },
+  {
+    id: 'say-the-opposite',
+    category: '反应挑战',
+    title: '反着说',
+    description: '主持人说一个词，其他人要快速说出意思相反的词。',
+    players: '2 人以上',
+    duration: '5 分钟',
+    steps: [
+      '选一人担任本轮主持人',
+      '主持人连续说出简单词语',
+      '答慢、答错或重复的人接受小惩罚'
+    ]
+  },
+  {
+    id: 'number-bomb',
+    category: '多人互动',
+    title: '数字炸弹',
+    description: '在不断缩小的数字范围里轮流猜数，看看谁会踩中“炸弹”。',
+    players: '2 人以上',
+    duration: '8 分钟',
+    steps: [
+      '由一人秘密选定 1 到 100 的数字',
+      '大家轮流猜数并缩小可选范围',
+      '猜中秘密数字的人本轮出局'
+    ]
+  }
+]
+
+function normalizeRandomValue(randomSource) {
+  const value = Number((randomSource || Math.random)())
+
+  if (!Number.isFinite(value)) {
+    return 0
+  }
+
+  return Math.min(Math.max(value, 0), 0.9999999999999999)
+}
+
+function pickNextGame(currentId, randomSource) {
+  const candidates = GAMES.filter((game) => game.id !== currentId)
+  const availableGames = candidates.length ? candidates : GAMES
+  const index = Math.floor(normalizeRandomValue(randomSource) * availableGames.length)
+
+  return availableGames[index]
+}
+
+function answerYesNoQuestion(question, randomSource) {
+  const normalizedQuestion = String(question || '').trim()
+
+  if (!normalizedQuestion) {
+    return {
+      question: '',
+      answer: '',
+      error: '先写下一个可以用“是”或“否”回答的问题。'
+    }
+  }
+
+  return {
+    question: normalizedQuestion,
+    answer: normalizeRandomValue(randomSource) < 0.5 ? '是' : '否',
+    error: ''
+  }
+}
+
+module.exports = {
+  GAMES,
+  pickNextGame,
+  answerYesNoQuestion
+}

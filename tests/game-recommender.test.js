@@ -1,0 +1,47 @@
+const test = require('node:test')
+const assert = require('node:assert/strict')
+
+const {
+  GAMES,
+  pickNextGame,
+  answerYesNoQuestion
+} = require('../utils/game-recommender')
+
+test('游戏列表包含“是与否”回答小游戏', () => {
+  const yesNoGame = GAMES.find((game) => game.id === 'yes-no')
+
+  assert.ok(yesNoGame)
+  assert.equal(yesNoGame.title, '是与否')
+  assert.equal(yesNoGame.steps.length, 3)
+})
+
+test('换一个游戏时不会连续推荐当前项目', () => {
+  const currentId = 'yes-no'
+
+  const recommendation = pickNextGame(currentId, () => 0)
+
+  assert.notEqual(recommendation.id, currentId)
+})
+
+test('随机值接近 1 时会选中候选列表的最后一项', () => {
+  const recommendation = pickNextGame('', () => 0.999999)
+
+  assert.equal(recommendation, GAMES.at(-1))
+})
+
+test('空问题会返回可读的输入提示', () => {
+  const result = answerYesNoQuestion('   ', () => 0)
+
+  assert.equal(result.answer, '')
+  assert.match(result.error, /问题/)
+})
+
+test('有效问题会去除首尾空格并返回“是”或“否”', () => {
+  const yesResult = answerYesNoQuestion('  今天适合散步吗？  ', () => 0.49)
+  const noResult = answerYesNoQuestion('现在出发吗？', () => 0.5)
+
+  assert.equal(yesResult.question, '今天适合散步吗？')
+  assert.equal(yesResult.answer, '是')
+  assert.equal(yesResult.error, '')
+  assert.equal(noResult.answer, '否')
+})
