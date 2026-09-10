@@ -1,0 +1,14 @@
+{
+  "pages": [
+    "pages/index/index"
+  ],
+  "window": {
+    "navigationBarBackgroundColor": "#F4F5F2",
+    "navigationBarTextStyle": "black",
+    "navigationBarTitleText": "游戏推荐器",
+    "backgroundColor": "#F4F5F2",
+    "backgroundTextStyle": "light"
+  },
+  "style": "v2",
+  "sitemapLocation": "sitemap.json"
+}

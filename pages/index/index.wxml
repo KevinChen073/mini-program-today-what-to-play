@@ -1,0 +1,79 @@
+<view class="page-shell">
+  <view class="intro">
+    <view class="brand-row">
+      <text class="brand-mark">PLAY</text>
+      <text class="eyebrow">轻松决定下一局</text>
+    </view>
+    <text class="page-title" aria-role="heading" aria-level="1">今天玩什么？</text>
+    <text class="page-subtitle">不用纠结，给你一个简单、马上能玩的小游戏。</text>
+  </view>
+
+  <view class="recommendation-card">
+    <view class="card-topline">
+      <text class="category-tag">{{game.category}}</text>
+      <text class="recommendation-count">第 {{recommendationCount}} 次推荐</text>
+    </view>
+
+    <text class="game-title" aria-role="heading" aria-level="2">{{game.title}}</text>
+    <text class="game-description">{{game.description}}</text>
+
+    <view class="game-meta" aria-label="游戏信息">
+      <view class="meta-item">
+        <text class="meta-label">适合人数</text>
+        <text class="meta-value">{{game.players}}</text>
+      </view>
+      <view class="meta-divider"></view>
+      <view class="meta-item">
+        <text class="meta-label">建议时长</text>
+        <text class="meta-value">{{game.duration}}</text>
+      </view>
+    </view>
+
+    <view class="steps-section">
+      <text class="section-title" aria-role="heading" aria-level="3">怎么玩</text>
+      <view class="step" wx:for="{{game.steps}}" wx:key="*this">
+        <text class="step-number">{{index + 1}}</text>
+        <text class="step-text">{{item}}</text>
+      </view>
+    </view>
+
+    <button class="secondary-action" bindtap="onRecommend" aria-label="换一个游戏推荐">
+      换一个游戏
+    </button>
+  </view>
+
+  <view wx:if="{{game.id === 'yes-no'}}" class="answer-panel">
+    <text class="answer-kicker">现在就能玩</text>
+    <text class="answer-title" aria-role="heading" aria-level="2">问一个“是与否”问题</text>
+    <text class="answer-helper">例如：今天适合去散步吗？</text>
+
+    <input
+      class="question-input"
+      value="{{question}}"
+      maxlength="80"
+      placeholder="在这里输入你的问题"
+      placeholder-class="question-placeholder"
+      confirm-type="done"
+      bindinput="onQuestionInput"
+      bindconfirm="onAnswer"
+      aria-label="输入一个能用是或否回答的问题"
+    />
+
+    <text wx:if="{{error}}" class="input-error" aria-live="polite">提示：{{error}}</text>
+
+    <button class="primary-action" bindtap="onAnswer" aria-label="获得是或否的答案">
+      给我一个答案
+    </button>
+
+    <view wx:if="{{answer}}" class="answer-result answer-result--{{answerTone}}" aria-live="polite">
+      <text class="result-question">“{{latestQuestion}}”</text>
+      <text class="result-label">这一次的答案是</text>
+      <text class="result-answer">{{answer}}</text>
+    </view>
+  </view>
+
+  <view class="local-note">
+    <text class="local-note__icon">✓</text>
+    <text class="local-note__text">所有推荐都保存在本地，无需登录或联网。</text>
+  </view>
+</view>
