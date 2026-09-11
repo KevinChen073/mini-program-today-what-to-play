@@ -81,14 +81,11 @@
 
 .wheel-label {
   position: absolute;
-  top: 50%;
-  left: calc(50% - 28rpx);
   display: flex;
   width: 56rpx;
   height: 56rpx;
   align-items: center;
   justify-content: center;
-  transform-origin: 28rpx 218rpx;
 }
 
 .wheel-label__number {

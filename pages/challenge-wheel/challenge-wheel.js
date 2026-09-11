@@ -7,13 +7,22 @@ const WHEEL_DURATION = 3200
 
 function createWheelItems() {
   const segmentAngle = 360 / CHALLENGES.length
+  const wheelCenter = 280
+  const labelRadius = 218
 
-  return CHALLENGES.map((challenge, index) => ({
-    id: challenge.id,
-    number: String(index + 1).padStart(2, '0'),
-    labelStyle: `transform: rotate(${index * segmentAngle}deg) translateY(-218rpx);`,
-    numberStyle: `transform: rotate(${-index * segmentAngle}deg);`
-  }))
+  return CHALLENGES.map((challenge, index) => {
+    const angle = index * segmentAngle
+    const radians = angle * Math.PI / 180
+    const left = wheelCenter + Math.sin(radians) * labelRadius - 28
+    const top = wheelCenter - Math.cos(radians) * labelRadius - 28
+
+    return {
+      id: challenge.id,
+      number: index + 1 < 10 ? `0${index + 1}` : String(index + 1),
+      labelStyle: `left: ${left.toFixed(2)}rpx; top: ${top.toFixed(2)}rpx;`,
+      numberStyle: `transform: rotate(${-angle}deg);`
+    }
+  })
 }
 
 Page({

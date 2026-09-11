@@ -1,12 +1,12 @@
 <view class="home-shell">
   <view class="home-hero">
     <view class="brand-row">
-      <text class="brand-mark">TWO OF US</text>
+      <text class="brand-mark">PLAY TOGETHER</text>
       <view class="brand-line"></view>
-      <text class="eyebrow">两个人的游戏牌桌</text>
+      <text class="eyebrow">朋友们的游戏牌桌</text>
     </view>
-    <text class="home-title" aria-role="heading" aria-level="1">抽一张，认真聊会儿</text>
-    <text class="home-subtitle">不用准备道具，也不需要标准答案。把手机放在两个人中间，就可以开始。</text>
+    <text class="home-title" aria-role="heading" aria-level="1">挑一个，现在就开玩</text>
+    <text class="home-subtitle">不用准备复杂道具。把手机放在大家中间，选个玩法就可以开始。</text>
   </view>
 
   <view class="section-heading">

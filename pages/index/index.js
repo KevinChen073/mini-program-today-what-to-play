@@ -25,7 +25,7 @@ Page({
 
   onShareAppMessage() {
     return {
-      title: '今天玩什么？来挑一个双人小游戏',
+      title: '今天玩什么？来挑一个桌面小游戏',
       path: '/pages/index/index'
     }
   }
