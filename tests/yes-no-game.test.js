@@ -15,7 +15,7 @@ test('游戏逻辑直接使用 300 道 V3 题库', () => {
   const questions = QUESTION_BANK.questions
 
   assert.equal(questions.length, 300)
-  assert.equal(QUESTION_BANK.content_version, '3.0.0')
+  assert.equal(QUESTION_BANK.content_version, '3.0.1')
 })
 
 test('默认显示快问快答找默契的 75 道题', () => {
