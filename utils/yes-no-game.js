@@ -83,10 +83,28 @@ function getRandomQuestion(questions, currentId, randomSource) {
   return availableQuestions[index]
 }
 
+function getRandomUnseenQuestion(questions, currentId, seenIds, randomSource) {
+  if (!questions.length) {
+    return null
+  }
+
+  const seenIdSet = new Set(Array.isArray(seenIds) ? seenIds : [])
+  const unseenQuestions = questions.filter((question) => (
+    question.id !== currentId && !seenIdSet.has(question.id)
+  ))
+
+  if (unseenQuestions.length) {
+    return getRandomQuestion(unseenQuestions, null, randomSource)
+  }
+
+  return getRandomQuestion(questions, currentId, randomSource)
+}
+
 module.exports = {
   QUESTION_BANK,
   DEFAULT_FILTERS,
   filterQuestions,
   getNextQuestion,
-  getRandomQuestion
+  getRandomQuestion,
+  getRandomUnseenQuestion
 }

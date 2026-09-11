@@ -6,7 +6,8 @@ const {
   DEFAULT_FILTERS,
   filterQuestions,
   getNextQuestion,
-  getRandomQuestion
+  getRandomQuestion,
+  getRandomUnseenQuestion
 } = require('../utils/yes-no-game')
 
 test('完整加载 65 道已发布题并引用有效枚举', () => {
@@ -93,4 +94,18 @@ test('随机一题会在题池大于一题时避开当前题', () => {
   assert.equal(getRandomQuestion(questions, 'A', () => 0.999999).id, 'C')
   assert.equal(getRandomQuestion([{ id: 'A' }], 'A', () => 0).id, 'A')
   assert.equal(getRandomQuestion([], 'A', () => 0), null)
+})
+
+test('抽未看会优先从当前题池的未看题中选择', () => {
+  const questions = [{ id: 'A' }, { id: 'B' }, { id: 'C' }]
+
+  assert.equal(getRandomUnseenQuestion(questions, 'A', ['A'], () => 0).id, 'B')
+  assert.equal(getRandomUnseenQuestion(questions, 'A', ['A'], () => 0.999999).id, 'C')
+})
+
+test('当前题池全部看完后抽未看会回退到普通随机', () => {
+  const questions = [{ id: 'A' }, { id: 'B' }, { id: 'C' }]
+
+  assert.equal(getRandomUnseenQuestion(questions, 'A', ['A', 'B', 'C'], () => 0).id, 'B')
+  assert.equal(getRandomUnseenQuestion([], 'A', [], () => 0), null)
 })
