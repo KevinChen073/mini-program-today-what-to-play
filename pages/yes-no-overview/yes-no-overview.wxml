@@ -1,15 +1,21 @@
 <view class="overview-shell">
   <view class="overview-intro">
-    <text class="overview-kicker">是与否 · 题目收集</text>
+    <view class="intro-topline">
+      <text class="overview-kicker">COLLECTION · 65</text>
+      <view class="collection-stamp">
+        <text class="collection-stamp__check">✓</text>
+        <text>本机收集</text>
+      </view>
+    </view>
     <text class="overview-title" aria-role="heading" aria-level="1">题库总览</text>
-    <text class="overview-subtitle">抽中过的题目会自动变绿并打钩，不需要手动标记。</text>
+    <text class="overview-subtitle">每次抽到新题，就点亮一张编号卡。绿色卡片可以再次打开回看。</text>
   </view>
 
   <view class="progress-card" aria-label="已看 {{seenCount}} 道，共 {{totalCount}} 道">
     <view class="progress-heading">
       <view>
-        <text class="progress-label">已看题目</text>
-        <text class="progress-hint">本机进度</text>
+        <text class="progress-kicker">YOUR PROGRESS</text>
+        <text class="progress-message">{{progressMessage}}</text>
       </view>
       <view class="progress-count">
         <text class="progress-count__seen">{{seenCount}}</text>
@@ -20,36 +26,82 @@
       class="progress-bar"
       percent="{{seenPercent}}"
       stroke-width="8"
-      activeColor="#245A43"
-      backgroundColor="#E3E7E2"
+      activeColor="#2F6A4D"
+      backgroundColor="#DED8CB"
     />
   </view>
 
-  <view class="legend" aria-label="题目状态说明">
-    <view class="legend-item">
-      <view class="legend-swatch legend-swatch--seen"><text>✓</text></view>
-      <text>已看</text>
+  <view class="grid-toolbar">
+    <view class="legend" aria-label="题目状态说明">
+      <view class="legend-item">
+        <view class="legend-swatch legend-swatch--seen"><text>✓</text></view>
+        <text>已看可回顾</text>
+      </view>
+      <view class="legend-item">
+        <view class="legend-swatch"></view>
+        <text>等待抽取</text>
+      </view>
     </view>
-    <view class="legend-item">
-      <view class="legend-swatch"></view>
-      <text>未看</text>
-    </view>
+    <button
+      wx:if="{{seenCount > 0}}"
+      class="reset-button"
+      bindtap="onResetProgress"
+      hover-class="reset-button--pressed"
+    >重置</button>
   </view>
 
   <view class="number-grid" aria-label="全部题目编号">
-    <view
+    <button
       class="number-card {{item.seen ? 'number-card--seen' : ''}}"
       wx:for="{{cards}}"
       wx:key="id"
+      disabled="{{!item.seen}}"
+      data-question-id="{{item.id}}"
+      bindtap="onOpenQuestionPreview"
+      hover-class="number-card--pressed"
       aria-label="{{item.ariaLabel}}"
     >
       <text wx:if="{{item.seen}}" class="number-card__check" aria-hidden="true">✓</text>
       <text class="number-card__number">{{item.number}}</text>
-    </view>
+    </button>
   </view>
 
   <view class="local-note">
-    <text class="local-note__mark">✓</text>
-    <text>进度仅保存在当前微信设备，清除小程序数据后会重新开始。</text>
+    <text class="local-note__mark">i</text>
+    <text>轻触绿色编号可以回看题目；收集进度只留在当前微信设备。</text>
+  </view>
+</view>
+
+<view
+  wx:if="{{showPreview && selectedQuestion}}"
+  class="preview-overlay"
+  catchtouchmove="onPreviewContentTap"
+  bindtap="onCloseQuestionPreview"
+>
+  <view class="question-preview" catchtap="onPreviewContentTap">
+    <view class="preview-handle"></view>
+    <view class="preview-topline">
+      <view>
+        <text class="preview-kicker">COLLECTED CARD</text>
+        <text class="preview-number">NO. {{selectedQuestion.number}}</text>
+      </view>
+      <button
+        class="preview-close"
+        bindtap="onCloseQuestionPreview"
+        aria-label="关闭题目回看"
+      >×</button>
+    </view>
+
+    <text class="preview-question">{{selectedQuestion.text}}</text>
+
+    <view class="preview-tags">
+      <text class="preview-tag">{{selectedQuestion.topicName}}</text>
+      <text class="preview-tag">{{selectedQuestion.depthName}}</text>
+    </view>
+
+    <view class="preview-answer">
+      <text class="preview-answer__label">回答方式</text>
+      <text class="preview-answer__value">{{selectedQuestion.answerTypeName}}</text>
+    </view>
   </view>
 </view>

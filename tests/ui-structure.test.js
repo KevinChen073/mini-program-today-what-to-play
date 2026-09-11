@@ -31,3 +31,11 @@ test('首页使用完整宽度的卡牌舞台和明确的开始入口', () => {
   assert.ok(template.includes('class="featured-cta"'))
   assert.ok(template.includes('抽一张，开始聊'))
 })
+
+test('题库总览支持回看已收集题目和重置进度', () => {
+  const template = readProjectFile('pages/yes-no-overview/yes-no-overview.wxml')
+
+  assert.ok(template.includes('bindtap="onOpenQuestionPreview"'))
+  assert.ok(template.includes('bindtap="onResetProgress"'))
+  assert.ok(template.includes('class="question-preview"'))
+})
