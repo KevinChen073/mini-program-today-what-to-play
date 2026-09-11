@@ -1,346 +1,157 @@
-<view class="game-shell {{gameMode === 'solo' ? 'game-shell--solo' : ''}}">
-  <view class="game-intro">
-    <view class="game-intro__copy">
-      <text class="game-kicker">TALK DECK · 300 张</text>
-      <text class="game-title" aria-role="heading" aria-level="1">是与否</text>
-      <text class="game-subtitle">四种场景，四种答法。抽一张，先选择，再认真听听彼此。</text>
+<view class="game-page game-page--{{game.theme}}">
+  <view class="theme-orbit theme-orbit--one"></view>
+  <view class="theme-orbit theme-orbit--two"></view>
+
+  <view class="game-toolbar">
+    <view class="game-identity">
+      <text class="game-kicker">{{game.kicker}}</text>
+      <text class="game-name">{{game.title}}</text>
     </view>
-    <view class="deck-emblem" aria-hidden="true">
-      <text class="deck-emblem__yes">问</text>
-      <view class="deck-emblem__line"></view>
-      <text class="deck-emblem__no">答</text>
+    <view class="toolbar-actions">
+      <button
+        class="collection-button"
+        bindtap="onOpenQuestionOverview"
+        aria-label="查看题库总览，已收集 {{seenCount}} 道"
+      >
+        <text class="collection-button__number">{{seenCount}}</text>
+        <text class="collection-button__total">/ {{totalQuestionCount}}</text>
+      </button>
+      <button class="help-button" bindtap="onOpenHelp" aria-label="查看玩法说明">?</button>
     </view>
   </view>
 
-  <view class="mode-switch" aria-label="选择单机或联机模式">
-    <button
-      class="mode-button {{gameMode === 'solo' ? 'mode-button--active' : ''}}"
-      data-mode="solo"
-      bindtap="onSelectGameMode"
-      aria-label="切换到单机模式"
-    >单机翻牌</button>
-    <button
-      class="mode-button mode-button--online {{gameMode === 'online' ? 'mode-button--active' : ''}}"
-      data-mode="online"
-      bindtap="onSelectGameMode"
-      aria-label="查看即将开放的联机模式"
-    >
-      <text>联机</text>
-      <text class="mode-soon">即将开放</text>
-    </button>
-  </view>
+  <view class="play-area" wx:if="{{currentQuestion}}">
+    <view class="question-index">
+      <text class="question-index__id">{{currentQuestion.id}}</text>
+      <view class="question-index__line"></view>
+      <text class="question-index__position">{{currentQuestion.position}} / {{questionCount}}</text>
+    </view>
 
-  <block wx:if="{{gameMode === 'solo'}}">
-    <button class="filter-summary" bindtap="onOpenFilterSheet" aria-label="调整题库筛选">
-      <view class="filter-summary__copy">
-        <text class="filter-summary__eyebrow">当前题库 · {{questionCount}} 道匹配</text>
-        <text class="filter-summary__title">{{filterSummary}}</text>
-        <text class="filter-summary__detail">{{filterDetail}}</text>
+    <view class="question-card">
+      <view class="question-card__mark">{{game.interaction === 'trivia' ? '?' : '“'}}</view>
+      <text class="question-card__text" aria-role="heading" aria-level="1">{{currentQuestion.text}}</text>
+      <view class="question-card__footer">
+        <text>{{currentQuestion.spiceName}}</text>
+        <text wx:if="{{currentQuestion.values_question}}">三观题</text>
       </view>
-      <view class="filter-summary__action">
-        <text class="filter-summary__sliders">☷</text>
-        <text>调整</text>
-      </view>
-    </button>
+    </view>
 
-    <block wx:if="{{currentQuestion}}">
-      <view class="question-status">
-        <view class="question-status__index">
-          <text class="question-status__id">{{currentQuestion.id}}</text>
-          <text>第 {{currentQuestion.position}} / {{questionCount}} 题</text>
-        </view>
+    <view wx:if="{{game.interaction === 'binary'}}" class="binary-answer" aria-label="请选择是或否">
+      <button
+        class="binary-answer__button binary-answer__button--{{item.value}} {{item.selected ? 'binary-answer__button--selected' : ''}}"
+        wx:for="{{currentQuestion.answerOptions}}"
+        wx:key="value"
+        data-option="{{item.value}}"
+        bindtap="onSelectAnswer"
+        hover-class="answer-pressed"
+        aria-label="{{item.shortLabel}}，{{item.text}}"
+      >
+        <text class="binary-answer__symbol">{{item.value === 'A' ? '✓' : '×'}}</text>
+        <text class="binary-answer__label">{{item.shortLabel}}</text>
+        <text wx:if="{{item.text !== item.shortLabel}}" class="binary-answer__copy">{{item.text}}</text>
+      </button>
+    </view>
+
+    <view wx:elif="{{game.interaction === 'versus'}}" class="versus-answer" aria-label="请选择 A 或 B">
+      <button
+        class="versus-card versus-card--{{item.value}} {{item.selected ? 'versus-card--selected' : ''}}"
+        wx:for="{{currentQuestion.answerOptions}}"
+        wx:key="value"
+        data-option="{{item.value}}"
+        bindtap="onSelectAnswer"
+        hover-class="answer-pressed"
+        aria-label="选项 {{item.value}}，{{item.text}}"
+      >
+        <text class="versus-card__letter">{{item.value}}</text>
+        <text class="versus-card__text">{{item.text}}</text>
+        <text class="versus-card__pick">{{item.selected ? '已选择' : '选这边'}}</text>
+      </button>
+      <view class="versus-badge" aria-hidden="true">VS</view>
+    </view>
+
+    <view wx:elif="{{game.interaction === 'trivia'}}" class="trivia-answer">
+      <view class="trivia-options" aria-label="百科题选项">
         <button
-          class="collection-progress"
-          bindtap="onOpenQuestionOverview"
-          aria-label="查看题库总览，已收集 {{seenCount}} 道"
+          class="trivia-option trivia-option--{{item.stateClass}}"
+          wx:for="{{currentQuestion.answerOptions}}"
+          wx:key="value"
+          data-option="{{item.value}}"
+          bindtap="onSelectAnswer"
+          disabled="{{currentQuestion.answerRevealed}}"
+          hover-class="answer-pressed"
+          aria-label="选项 {{item.value}}，{{item.text}}"
         >
-          <text class="collection-progress__label">已收集</text>
-          <text class="collection-progress__count">{{seenCount}} / {{totalQuestionCount}}</text>
-          <text class="collection-progress__arrow">›</text>
+          <text class="trivia-option__letter">{{item.value}}</text>
+          <text class="trivia-option__text">{{item.text}}</text>
+          <text wx:if="{{item.stateClass === 'correct'}}" class="trivia-option__state">正确</text>
+          <text wx:if="{{item.stateClass === 'wrong'}}" class="trivia-option__state">你的答案</text>
         </button>
       </view>
 
-      <view class="question-stage">
-        <view class="question-card-shadow question-card-shadow--back"></view>
-        <view class="question-card-shadow question-card-shadow--middle"></view>
-        <view class="question-card" aria-live="polite">
-          <view class="question-topline">
-            <text class="question-level">{{currentQuestion.spiceName}}</text>
-            <text class="question-topic">{{currentQuestion.sceneName}}</text>
-          </view>
+      <button
+        class="reveal-button {{currentQuestion.selectedOption ? 'reveal-button--ready' : ''}}"
+        bindtap="onRevealAnswer"
+        disabled="{{!currentQuestion.selectedOption || currentQuestion.answerRevealed}}"
+      >{{currentQuestion.answerRevealed ? '谜底已揭晓' : '揭晓谜底'}}</button>
 
-          <text class="question-text" aria-role="heading" aria-level="2">{{currentQuestion.text}}</text>
-          <text class="question-prompt">{{currentQuestion.answerPrompt}}</text>
-
-          <view class="answer-options" aria-label="请选择答案">
-            <button
-              class="answer-option answer-option--{{item.stateClass}}"
-              wx:for="{{currentQuestion.options}}"
-              wx:key="value"
-              data-option="{{item.value}}"
-              bindtap="onSelectAnswer"
-              disabled="{{currentQuestion.answerRevealed}}"
-              hover-class="answer-option--pressed"
-              aria-label="选项 {{item.value}}，{{item.text}}"
-            >
-              <text class="answer-option__letter">{{item.value}}</text>
-              <text class="answer-option__text">{{item.text}}</text>
-              <text wx:if="{{item.stateClass === 'selected'}}" class="answer-option__state">已选</text>
-              <text wx:if="{{item.stateClass === 'correct'}}" class="answer-option__state">正确</text>
-              <text wx:if="{{item.stateClass === 'wrong'}}" class="answer-option__state">你的选择</text>
-            </button>
-          </view>
-
-          <view
-            wx:if="{{currentQuestion.answerFeedback}}"
-            class="answer-feedback {{currentQuestion.answerFeedback.isCorrect ? 'answer-feedback--correct' : ''}}"
-            aria-live="polite"
-          >
-            <view class="answer-feedback__heading">
-              <text class="answer-feedback__mark">{{currentQuestion.answerFeedback.isCorrect ? '✓' : 'i'}}</text>
-              <text class="answer-feedback__title">{{currentQuestion.answerFeedback.title}}</text>
-            </view>
-            <text class="answer-feedback__correct">正确答案：{{currentQuestion.answerFeedback.correctOption}} · {{currentQuestion.answerFeedback.correctText}}</text>
-            <text class="answer-feedback__explanation">{{currentQuestion.answerFeedback.explanation}}</text>
-          </view>
-
-          <view class="question-footer question-footer--v3">
-            <view class="question-modes">
-              <text class="question-mode">{{currentQuestion.player_count}}</text>
-              <text class="question-mode">{{currentQuestion.abstractionName}}</text>
-              <text wx:if="{{currentQuestion.values_question}}" class="question-mode question-mode--values">三观题</text>
-            </view>
-            <view class="answer-guide">
-              <text class="answer-guide__label">题型</text>
-              <text class="answer-guide__value">{{currentQuestion.answerTypeName}}</text>
-            </view>
-          </view>
-
-          <view wx:if="{{currentQuestion.showSafetyNote}}" class="question-safety">
-            <text class="question-safety__mark">!</text>
-            <text>{{safetyNote}}</text>
-          </view>
+      <view wx:if="{{currentQuestion.answerFeedback}}" class="answer-reveal" aria-live="polite">
+        <view class="answer-reveal__heading">
+          <text class="answer-reveal__mark">{{currentQuestion.answerFeedback.isCorrect ? '✓' : 'i'}}</text>
+          <text>{{currentQuestion.answerFeedback.title}}</text>
         </view>
-
-        <view wx:if="{{showCollectionFeedback}}" class="collection-toast" aria-live="polite">
-          <text class="collection-toast__check">✓</text>
-          <text>已收集 +1</text>
-        </view>
-      </view>
-
-      <view class="bottom-actions">
-        <view class="bottom-actions__inner">
-          <button class="unseen-action" bindtap="onDrawUnseenQuestion" aria-label="从当前题库抽一道未看题">
-            <text class="action-kicker">优先未看</text>
-            <text class="action-title">抽一张</text>
-          </button>
-          <button class="next-action" bindtap="onNextQuestion" aria-label="查看当前题库的下一题">
-            <text class="action-kicker">按顺序</text>
-            <text class="action-title">下一题 →</text>
-          </button>
-        </view>
-      </view>
-    </block>
-
-    <view wx:else class="empty-state" aria-live="polite">
-      <text class="empty-kicker">0 道匹配</text>
-      <text class="empty-title">这副卡组暂时是空的</text>
-      <text class="empty-copy">放宽场景、人数或刺激度条件，也可以直接恢复默认题库。</text>
-      <view class="empty-actions">
-        <button class="empty-secondary" bindtap="onOpenFilterSheet">重新筛选</button>
-        <button class="reset-action" bindtap="onResetFilters">恢复默认</button>
+        <text class="answer-reveal__correct">正确答案 {{currentQuestion.answerFeedback.correctOption}} · {{currentQuestion.answerFeedback.correctText}}</text>
+        <text class="answer-reveal__explanation">{{currentQuestion.answerFeedback.explanation}}</text>
       </view>
     </view>
 
-    <view class="privacy-note">
-      <text class="privacy-mark">✓</text>
-      <text>只记录看过哪些题，不保存你们选择的答案。</text>
+    <view wx:if="{{showCollectionFeedback}}" class="collection-toast" aria-live="polite">
+      <text>✓</text>
+      <text>新题已收集</text>
     </view>
-  </block>
-
-  <view wx:else class="online-panel">
-    <view class="online-stamp">COMING SOON</view>
-    <text class="online-status">下一副卡组</text>
-    <text class="online-title" aria-role="heading" aria-level="2">两个人，同步翻牌</text>
-    <text class="online-copy">联机版将支持创建房间、邀请对方，并让两台手机同时看到同一道题。</text>
-
-    <view class="online-roadmap">
-      <view class="online-feature">
-        <text class="online-number">01</text>
-        <view>
-          <text class="online-feature__title">创建双人房间</text>
-          <text class="online-feature__copy">一人创建，另一人通过房间码加入</text>
-        </view>
-      </view>
-      <view class="online-feature">
-        <text class="online-number">02</text>
-        <view>
-          <text class="online-feature__title">同步题目进度</text>
-          <text class="online-feature__copy">两台手机看到同一道题和相同题号</text>
-        </view>
-      </view>
-    </view>
-
-    <button class="back-solo-action" bindtap="onBackToSolo">先玩单机翻牌</button>
   </view>
 
-  <view
-    wx:if="{{showFilterSheet}}"
-    class="filter-backdrop"
-    bindtap="onCloseFilterSheet"
-    catchtouchmove="onFilterSheetContentTap"
-  >
-    <view class="filter-sheet" catchtap="onFilterSheetContentTap">
-      <view class="filter-sheet__handle"></view>
-      <view class="filter-sheet__heading">
-        <view>
-          <text class="filter-sheet__kicker">BUILD YOUR DECK</text>
-          <text class="filter-sheet__title">筛出今晚想玩的题</text>
-        </view>
-        <button class="filter-sheet__close" bindtap="onCloseFilterSheet" aria-label="关闭筛选">×</button>
+  <view class="game-actions">
+    <button class="shuffle-button" bindtap="onDrawUnseenQuestion" aria-label="随机抽一道优先未看题">
+      <text class="shuffle-button__icon">↻</text>
+      <text>随机</text>
+    </button>
+    <button class="next-button" bindtap="onNextQuestion">
+      <text>下一题</text>
+      <text class="next-button__arrow">→</text>
+    </button>
+  </view>
+</view>
+
+<view
+  wx:if="{{showHelp}}"
+  class="help-backdrop"
+  bindtap="onCloseHelp"
+  catchtouchmove="onHelpContentTap"
+>
+  <view class="help-sheet help-sheet--{{game.theme}}" catchtap="onHelpContentTap">
+    <view class="help-sheet__handle"></view>
+    <view class="help-sheet__topline">
+      <view>
+        <text class="help-sheet__kicker">HOW TO PLAY</text>
+        <text class="help-sheet__title">{{game.helpTitle}}</text>
       </view>
+      <button class="help-sheet__close" bindtap="onCloseHelp" aria-label="关闭玩法说明">×</button>
+    </view>
 
-      <view class="filter-draft-preview" aria-live="polite">
-        <view class="filter-draft-preview__copy">
-          <text class="filter-draft-preview__label">待应用</text>
-          <text class="filter-draft-preview__title">{{draftFilterSummary}}</text>
-          <text class="filter-draft-preview__detail">{{draftFilterDetail}}</text>
-        </view>
-        <view class="filter-draft-preview__count">
-          <text class="filter-draft-preview__number">{{draftQuestionCount}}</text>
-          <text>道题</text>
-        </view>
-      </view>
+    <text class="help-sheet__audience">{{game.helpAudience}}</text>
 
-      <scroll-view class="filter-sheet__scroll" scroll-y enhanced show-scrollbar="{{false}}">
-        <view class="filter-group filter-group--first">
-          <view class="filter-label-row">
-            <view>
-              <text class="filter-step">01</text>
-              <text class="filter-label">先选场景</text>
-            </view>
-            <text class="filter-help">四组题库</text>
-          </view>
-          <view class="filter-option-grid filter-option-grid--scene">
-            <button
-              class="filter-option filter-option--mode {{item.active ? 'filter-option--active' : ''}}"
-              wx:for="{{draftSceneOptions}}"
-              wx:key="value"
-              data-filter-key="scene"
-              data-value="{{item.value}}"
-              bindtap="onSelectDraftFilter"
-              aria-label="场景：{{item.label}}"
-            >
-              <view class="filter-option__heading">
-                <text class="filter-option__indicator"></text>
-                <text class="filter-option__name">{{item.label}}</text>
-              </view>
-              <text wx:if="{{item.description}}" class="filter-option__description">{{item.description}}</text>
-            </button>
-          </view>
-        </view>
-
-        <view class="filter-group">
-          <view class="filter-label-row">
-            <view>
-              <text class="filter-step">02</text>
-              <text class="filter-label">参与人数</text>
-            </view>
-            <text class="filter-help">精确匹配</text>
-          </view>
-          <view class="filter-option-grid filter-option-grid--compact">
-            <button
-              class="filter-option filter-option--compact {{item.active ? 'filter-option--active' : ''}}"
-              wx:for="{{draftPlayerOptions}}"
-              wx:key="value"
-              data-filter-key="playerCount"
-              data-value="{{item.value}}"
-              bindtap="onSelectDraftFilter"
-            >
-              <text class="filter-option__indicator"></text>
-              <text class="filter-option__name">{{item.label}}</text>
-            </button>
-          </view>
-        </view>
-
-        <view class="filter-group">
-          <view class="filter-label-row">
-            <view>
-              <text class="filter-step">03</text>
-              <text class="filter-label">劲爆刺激度</text>
-            </view>
-            <text class="filter-help">高能题可跳过</text>
-          </view>
-          <view class="filter-option-grid filter-option-grid--compact">
-            <button
-              class="filter-option filter-option--compact {{item.active ? 'filter-option--active' : ''}}"
-              wx:for="{{draftSpiceOptions}}"
-              wx:key="value"
-              data-filter-key="spiceLevel"
-              data-value="{{item.value}}"
-              bindtap="onSelectDraftFilter"
-            >
-              <text class="filter-option__indicator"></text>
-              <text class="filter-option__name">{{item.label}}</text>
-            </button>
-          </view>
-        </view>
-
-        <view class="filter-group">
-          <view class="filter-label-row">
-            <view>
-              <text class="filter-step">04</text>
-              <text class="filter-label">抽象程度</text>
-            </view>
-            <text class="filter-help">选择答题方式</text>
-          </view>
-          <view class="filter-option-grid filter-option-grid--compact">
-            <button
-              class="filter-option filter-option--compact {{item.active ? 'filter-option--active' : ''}}"
-              wx:for="{{draftAbstractionOptions}}"
-              wx:key="value"
-              data-filter-key="abstractionLevel"
-              data-value="{{item.value}}"
-              bindtap="onSelectDraftFilter"
-            >
-              <text class="filter-option__indicator"></text>
-              <text class="filter-option__name">{{item.label}}</text>
-            </button>
-          </view>
-        </view>
-
-        <view class="filter-group filter-group--last">
-          <view class="filter-label-row">
-            <view>
-              <text class="filter-step">05</text>
-              <text class="filter-label">三观问题</text>
-            </view>
-            <text class="filter-help">可不限定</text>
-          </view>
-          <view class="filter-option-grid filter-option-grid--compact">
-            <button
-              class="filter-option filter-option--compact {{item.active ? 'filter-option--active' : ''}}"
-              wx:for="{{draftValuesOptions}}"
-              wx:key="value"
-              data-filter-key="valuesQuestion"
-              data-value="{{item.value}}"
-              bindtap="onSelectDraftFilter"
-            >
-              <text class="filter-option__indicator"></text>
-              <text class="filter-option__name">{{item.label}}</text>
-            </button>
-          </view>
-        </view>
-      </scroll-view>
-
-      <view class="filter-sheet__footer">
-        <button class="filter-reset" bindtap="onResetDraftFilters">恢复默认</button>
-        <button
-          class="filter-confirm"
-          bindtap="onConfirmFilters"
-          disabled="{{draftQuestionCount === 0}}"
-        >使用这组题库 · {{draftQuestionCount}} 道</button>
+    <view class="help-steps">
+      <view class="help-step" wx:for="{{game.helpSteps}}" wx:key="*this">
+        <text class="help-step__number">0{{index + 1}}</text>
+        <text class="help-step__text">{{item}}</text>
       </view>
     </view>
+
+    <view wx:if="{{game.safetyNote}}" class="help-safety">
+      <text class="help-safety__mark">!</text>
+      <text>{{game.safetyNote}}</text>
+    </view>
+
+    <button class="help-sheet__start" bindtap="onCloseHelp">知道了，开始玩</button>
   </view>
 </view>

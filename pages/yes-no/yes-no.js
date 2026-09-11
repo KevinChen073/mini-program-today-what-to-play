@@ -1,13 +1,14 @@
 const {
   QUESTION_BANK,
-  DEFAULT_FILTERS,
   ANSWER_TYPE_LABELS,
-  ANSWER_TYPE_PROMPTS,
   filterQuestions,
   createAnswerState,
   getNextQuestion,
   getRandomUnseenQuestion
 } = require('../../utils/yes-no-game')
+const {
+  getQuestionGame
+} = require('../../data/question-games')
 const {
   SEEN_STORAGE_KEY,
   sanitizeSeenQuestionIds,
@@ -15,43 +16,33 @@ const {
   createProgressSummary
 } = require('../../utils/yes-no-progress')
 
-const FILTER_KEYS = [
-  'scene',
-  'spiceLevel',
-  'abstractionLevel',
-  'playerCount',
-  'valuesQuestion'
-]
+const NAVIGATION_THEMES = Object.freeze({
+  'black-gold': { backgroundColor: '#11100E', frontColor: '#ffffff' },
+  pink: { backgroundColor: '#FFF0F3', frontColor: '#000000' },
+  blue: { backgroundColor: '#EAF3FF', frontColor: '#000000' },
+  black: { backgroundColor: '#111111', frontColor: '#ffffff' }
+})
 
-const SCENE_DESCRIPTIONS = {
-  酒局: '成年人聚会，可随时跳过',
-  快问快答找默契: '同时亮出答案，看默契',
-  交心细聊: '认真聊观点和边界',
-  百科竞猜: '四选一，答后看解释'
+function getGameQuestions(game) {
+  return filterQuestions({ scene: game.scene })
 }
 
-function createOptions(definition, selectedValue, allLabel, descriptions = {}) {
-  const entries = Array.isArray(definition)
-    ? definition.map((value) => [value, value])
-    : Object.entries(definition)
-  const options = entries.map(([value, label]) => ({
-    value,
-    label,
-    description: descriptions[value] || '',
-    active: String(value) === String(selectedValue)
-  }))
+function createInteractionAnswerState(question, game, selectedOption = '', revealAnswer = false) {
+  const answerState = createAnswerState(question, selectedOption, revealAnswer)
+  const answerOptions = game.interaction === 'trivia'
+    ? answerState.options
+    : answerState.options.slice(0, 2)
 
-  options.unshift({
-    value: 'ALL',
-    label: allLabel,
-    description: '',
-    active: selectedValue === 'ALL'
-  })
-
-  return options
+  return {
+    ...answerState,
+    answerOptions: answerOptions.map((option, index) => ({
+      ...option,
+      shortLabel: index === 0 ? '是' : '否'
+    }))
+  }
 }
 
-function presentQuestion(question, questions) {
+function presentQuestion(question, questions, game) {
   if (!question) {
     return null
   }
@@ -62,122 +53,72 @@ function presentQuestion(question, questions) {
     ...question,
     text: question.question,
     position: questions.findIndex((item) => item.id === question.id) + 1,
-    sceneName: question.scene,
     spiceName: definitions.spice_level[String(question.spice_level)],
     abstractionName: definitions.abstraction_level[String(question.abstraction_level)],
-    valuesName: definitions.values_question[String(question.values_question)],
     answerTypeName: ANSWER_TYPE_LABELS[question.answer_type],
-    answerPrompt: ANSWER_TYPE_PROMPTS[question.answer_type],
-    showSafetyNote: question.scene === '酒局' || question.spice_level === 3,
-    ...createAnswerState(question, '')
+    ...createInteractionAnswerState(question, game)
   }
 }
 
-function createFilterSummary(filters) {
-  const definitions = QUESTION_BANK.lookup_definitions
-  const sceneName = filters.scene === 'ALL' ? '全部场景' : filters.scene
-  const playerName = filters.playerCount === 'ALL' ? '全部人数' : filters.playerCount
-  const spiceName = filters.spiceLevel === 'ALL'
-    ? '全部刺激度'
-    : definitions.spice_level[String(filters.spiceLevel)]
-  const abstractionName = filters.abstractionLevel === 'ALL'
-    ? '全部抽象度'
-    : definitions.abstraction_level[String(filters.abstractionLevel)]
-  const valuesName = filters.valuesQuestion === 'ALL'
-    ? '全部题目'
-    : definitions.values_question[String(filters.valuesQuestion)]
-
-  return {
-    filterSummary: `${sceneName} · ${playerName}`,
-    filterDetail: `${spiceName} · ${abstractionName} · ${valuesName}`
-  }
-}
-
-function createQuestionState(filters, preferredQuestionId) {
-  const questions = filterQuestions(filters)
+function createGameState(gameId, preferredQuestionId) {
+  const game = getQuestionGame(gameId)
+  const questions = getGameQuestions(game)
   const preferredQuestion = questions.find((question) => question.id === preferredQuestionId)
   const currentQuestion = preferredQuestion || questions[0] || null
 
   return {
+    game,
     questionCount: questions.length,
-    currentQuestion: presentQuestion(currentQuestion, questions),
-    ...createFilterSummary(filters)
+    currentQuestion: presentQuestion(currentQuestion, questions, game)
   }
 }
 
-function createDraftFilterState(filters) {
-  const definitions = QUESTION_BANK.lookup_definitions
-  const questions = filterQuestions(filters)
-  const summary = createFilterSummary(filters)
-
-  return {
-    draftSelectedScene: filters.scene,
-    draftSelectedSpiceLevel: String(filters.spiceLevel),
-    draftSelectedAbstractionLevel: String(filters.abstractionLevel),
-    draftSelectedPlayerCount: filters.playerCount,
-    draftSelectedValuesQuestion: String(filters.valuesQuestion),
-    draftQuestionCount: questions.length,
-    draftFilterSummary: summary.filterSummary,
-    draftFilterDetail: summary.filterDetail,
-    draftSceneOptions: createOptions(
-      definitions.scene,
-      filters.scene,
-      '全部场景',
-      SCENE_DESCRIPTIONS
-    ),
-    draftSpiceOptions: createOptions(
-      definitions.spice_level,
-      filters.spiceLevel,
-      '全部刺激度'
-    ),
-    draftAbstractionOptions: createOptions(
-      definitions.abstraction_level,
-      filters.abstractionLevel,
-      '全部抽象度'
-    ),
-    draftPlayerOptions: createOptions(
-      definitions.player_count,
-      filters.playerCount,
-      '全部人数'
-    ),
-    draftValuesOptions: createOptions(
-      definitions.values_question,
-      filters.valuesQuestion,
-      '全部题目'
-    )
-  }
-}
-
-const initialState = createQuestionState(DEFAULT_FILTERS)
-const initialDraftState = createDraftFilterState(DEFAULT_FILTERS)
 const initialProgress = createProgressSummary(QUESTION_BANK.questions, [])
+const initialGameState = createGameState()
 
 Page({
   data: {
-    gameMode: 'solo',
-    showFilterSheet: false,
+    showHelp: false,
     showCollectionFeedback: false,
-    selectedScene: DEFAULT_FILTERS.scene,
-    selectedSpiceLevel: DEFAULT_FILTERS.spiceLevel,
-    selectedAbstractionLevel: DEFAULT_FILTERS.abstractionLevel,
-    selectedPlayerCount: DEFAULT_FILTERS.playerCount,
-    selectedValuesQuestion: DEFAULT_FILTERS.valuesQuestion,
     seenCount: initialProgress.seenCount,
     seenPercent: initialProgress.percent,
     totalQuestionCount: initialProgress.totalCount,
-    safetyNote: QUESTION_BANK.safety_note,
-    ...initialState,
-    ...initialDraftState
+    ...initialGameState
   },
 
-  onLoad() {
+  onLoad(options = {}) {
+    const gameState = createGameState(options.game)
+
+    this.setData({
+      ...gameState,
+      showHelp: false
+    })
+    this.configureNavigation(gameState.game)
     this.seenQuestionIds = this.readSeenQuestionIds()
-    this.recordQuestionSeen(this.data.currentQuestion)
+    this.recordQuestionSeen(gameState.currentQuestion)
   },
 
   onUnload() {
     if (this.collectionFeedbackTimer) {
       clearTimeout(this.collectionFeedbackTimer)
+    }
+  },
+
+  configureNavigation(game) {
+    const theme = NAVIGATION_THEMES[game.theme] || NAVIGATION_THEMES.black
+
+    try {
+      if (wx.setNavigationBarTitle) {
+        wx.setNavigationBarTitle({ title: game.title })
+      }
+      if (wx.setNavigationBarColor) {
+        wx.setNavigationBarColor({
+          backgroundColor: theme.backgroundColor,
+          frontColor: theme.frontColor
+        })
+      }
+    } catch (error) {
+      // 导航栏设置失败时不影响游戏本身。
     }
   },
 
@@ -235,122 +176,73 @@ Page({
     }
   },
 
-  getFilters() {
-    return {
-      scene: this.data.selectedScene,
-      spiceLevel: this.data.selectedSpiceLevel,
-      abstractionLevel: this.data.selectedAbstractionLevel,
-      playerCount: this.data.selectedPlayerCount,
-      valuesQuestion: this.data.selectedValuesQuestion
-    }
+  onOpenHelp() {
+    this.setData({ showHelp: true })
   },
 
-  getDraftFilters() {
-    return {
-      scene: this.data.draftSelectedScene,
-      spiceLevel: this.data.draftSelectedSpiceLevel,
-      abstractionLevel: this.data.draftSelectedAbstractionLevel,
-      playerCount: this.data.draftSelectedPlayerCount,
-      valuesQuestion: this.data.draftSelectedValuesQuestion
-    }
+  onCloseHelp() {
+    this.setData({ showHelp: false })
   },
 
-  applyFilters(filters) {
-    const nextQuestionState = createQuestionState(filters)
-
-    this.setData({
-      selectedScene: filters.scene,
-      selectedSpiceLevel: filters.spiceLevel,
-      selectedAbstractionLevel: filters.abstractionLevel,
-      selectedPlayerCount: filters.playerCount,
-      selectedValuesQuestion: filters.valuesQuestion,
-      ...nextQuestionState
-    })
-    this.recordQuestionSeen(nextQuestionState.currentQuestion)
-  },
-
-  onSelectGameMode(event) {
-    const gameMode = event.currentTarget.dataset.mode
-
-    if (gameMode === 'solo' || gameMode === 'online') {
-      this.setData({
-        gameMode,
-        showFilterSheet: gameMode === 'solo' && this.data.showFilterSheet
-      })
-    }
-  },
-
-  onBackToSolo() {
-    this.setData({ gameMode: 'solo' })
-  },
-
-  onOpenFilterSheet() {
-    this.setData({
-      showFilterSheet: true,
-      ...createDraftFilterState(this.getFilters())
-    })
-  },
-
-  onCloseFilterSheet() {
-    this.setData({ showFilterSheet: false })
-  },
-
-  onConfirmFilters() {
-    if (!this.data.draftQuestionCount) {
-      return
-    }
-
-    this.applyFilters(this.getDraftFilters())
-    this.setData({ showFilterSheet: false })
-  },
-
-  onFilterSheetContentTap() {},
-
-  onSelectDraftFilter(event) {
-    const filterKey = event.currentTarget.dataset.filterKey
-    const value = event.currentTarget.dataset.value
-
-    if (!FILTER_KEYS.includes(filterKey)) {
-      return
-    }
-
-    this.setData(createDraftFilterState({
-      ...this.getDraftFilters(),
-      [filterKey]: value
-    }))
-  },
+  onHelpContentTap() {},
 
   onSelectAnswer(event) {
     const currentQuestion = this.data.currentQuestion
+    const requestedOption = event.currentTarget.dataset.option
+    const visibleOptions = currentQuestion && currentQuestion.answerOptions
 
-    if (!currentQuestion || currentQuestion.answerRevealed) {
-      return
-    }
-
-    const answerState = createAnswerState(
-      currentQuestion,
-      event.currentTarget.dataset.option
-    )
-
-    if (!answerState.selectedOption) {
+    if (
+      !currentQuestion ||
+      currentQuestion.answerRevealed ||
+      !visibleOptions.some((option) => option.value === requestedOption)
+    ) {
       return
     }
 
     this.setData({
       currentQuestion: {
         ...currentQuestion,
-        ...answerState
+        ...createInteractionAnswerState(
+          currentQuestion,
+          this.data.game,
+          requestedOption
+        )
+      }
+    })
+  },
+
+  onRevealAnswer() {
+    const currentQuestion = this.data.currentQuestion
+
+    if (
+      !currentQuestion ||
+      this.data.game.interaction !== 'trivia' ||
+      !currentQuestion.selectedOption ||
+      currentQuestion.answerRevealed
+    ) {
+      return
+    }
+
+    this.setData({
+      currentQuestion: {
+        ...currentQuestion,
+        ...createInteractionAnswerState(
+          currentQuestion,
+          this.data.game,
+          currentQuestion.selectedOption,
+          true
+        )
       }
     })
   },
 
   onNextQuestion() {
-    const questions = filterQuestions(this.getFilters())
+    const questions = getGameQuestions(this.data.game)
     const nextQuestion = getNextQuestion(
       questions,
       this.data.currentQuestion && this.data.currentQuestion.id
     )
-    const currentQuestion = presentQuestion(nextQuestion, questions)
+    const currentQuestion = presentQuestion(nextQuestion, questions, this.data.game)
 
     this.setData({ currentQuestion })
     this.recordQuestionSeen(currentQuestion)
@@ -361,13 +253,13 @@ Page({
   },
 
   onDrawUnseenQuestion() {
-    const questions = filterQuestions(this.getFilters())
+    const questions = getGameQuestions(this.data.game)
     const randomQuestion = getRandomUnseenQuestion(
       questions,
       this.data.currentQuestion && this.data.currentQuestion.id,
       this.seenQuestionIds || this.readSeenQuestionIds()
     )
-    const currentQuestion = presentQuestion(randomQuestion, questions)
+    const currentQuestion = presentQuestion(randomQuestion, questions, this.data.game)
 
     this.setData({ currentQuestion })
     this.recordQuestionSeen(currentQuestion)
@@ -379,26 +271,17 @@ Page({
     })
   },
 
-  onResetFilters() {
-    this.applyFilters({ ...DEFAULT_FILTERS })
-  },
-
-  onResetDraftFilters() {
-    this.setData(createDraftFilterState({ ...DEFAULT_FILTERS }))
-  },
-
   onShareAppMessage() {
     return {
-      title: '四种场景，抽一张问题开始聊',
-      path: '/pages/yes-no/yes-no'
+      title: `来玩${this.data.game.title}，抽一张就开聊`,
+      path: this.data.game.route
     }
   }
 })
 
 module.exports = {
-  createOptions,
+  getGameQuestions,
+  createInteractionAnswerState,
   presentQuestion,
-  createFilterSummary,
-  createQuestionState,
-  createDraftFilterState
+  createGameState
 }

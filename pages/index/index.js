@@ -1,9 +1,14 @@
 const { GAMES } = require('../../utils/game-recommender')
 
+const indexedGames = GAMES.map((game, index) => ({
+  ...game,
+  displayIndex: String(index + 1).padStart(2, '0')
+}))
+
 Page({
   data: {
-    featuredGame: GAMES[0],
-    upcomingGames: GAMES.slice(1),
+    questionGames: indexedGames.filter((game) => game.group === 'question'),
+    otherGames: indexedGames.filter((game) => game.group !== 'question'),
     readyGameCount: String(GAMES.filter((game) => game.status === 'ready').length).padStart(2, '0'),
     gameCount: String(GAMES.length).padStart(2, '0')
   },

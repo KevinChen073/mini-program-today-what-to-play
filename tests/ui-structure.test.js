@@ -7,57 +7,50 @@ function readProjectFile(relativePath) {
   return fs.readFileSync(path.join(__dirname, '..', relativePath), 'utf8')
 }
 
-test('游戏页以问题为核心并提供底部筛选面板和固定翻题操作', () => {
+test('独立游戏页只保留题目、答案、翻题和按需帮助', () => {
   const template = readProjectFile('pages/yes-no/yes-no.wxml')
 
-  assert.ok(template.includes('class="filter-summary"'))
-  assert.ok(template.includes('class="filter-sheet"'))
-  assert.ok(template.includes('class="bottom-actions"'))
+  assert.ok(template.includes('game-page--{{game.theme}}'))
+  assert.ok(template.includes('bindtap="onOpenHelp"'))
+  assert.ok(template.includes('class="question-card"'))
+  assert.ok(template.includes('class="game-actions"'))
   assert.ok(template.includes('bindtap="onDrawUnseenQuestion"'))
-  assert.ok(template.indexOf('class="question-card"') < template.indexOf('class="filter-sheet"'))
+  assert.equal(template.includes('class="mode-switch"'), false)
+  assert.equal(template.includes('class="filter-summary"'), false)
+  assert.equal(template.includes('class="filter-sheet"'), false)
+  assert.equal(template.includes('class="game-intro"'), false)
 })
 
-test('筛选面板只保留 V3 五类检索条件并全部直接可见', () => {
+test('答案区分别提供是与否图形、A VS B 双卡和百科揭晓', () => {
   const template = readProjectFile('pages/yes-no/yes-no.wxml')
 
-  assert.ok(template.includes('class="filter-option-grid'))
-  assert.ok(template.includes('bindtap="onSelectDraftFilter"'))
-  assert.ok(template.includes('使用这组题库'))
-  assert.ok(template.includes('draftSceneOptions'))
-  assert.ok(template.includes('draftSpiceOptions'))
-  assert.ok(template.includes('draftAbstractionOptions'))
-  assert.ok(template.includes('draftPlayerOptions'))
-  assert.ok(template.includes('draftValuesOptions'))
-  assert.equal(template.includes('draftStageOptions'), false)
-  assert.equal(template.includes('draftModeOptions'), false)
-  assert.equal(template.includes('draftTopicOptions'), false)
-  assert.equal(template.includes('draftDepthOptions'), false)
-  assert.equal(template.includes('draftIncludeSensitive'), false)
-  assert.equal(template.includes('class="chip-scroll" scroll-x'), false)
+  assert.ok(template.includes("game.interaction === 'binary'"))
+  assert.ok(template.includes('class="binary-answer'))
+  assert.ok(template.includes("game.interaction === 'versus'"))
+  assert.ok(template.includes('class="versus-card'))
+  assert.ok(template.includes("game.interaction === 'trivia'"))
+  assert.ok(template.includes('class="trivia-option'))
+  assert.ok(template.includes('bindtap="onRevealAnswer"'))
+  assert.ok(template.includes('揭晓谜底'))
 })
 
-test('题目卡会展示运行选项和百科答案解释', () => {
+test('帮助层承载玩法说明与酒精安全提示', () => {
   const template = readProjectFile('pages/yes-no/yes-no.wxml')
 
-  assert.ok(template.includes('class="answer-options'))
-  assert.ok(template.includes('bindtap="onSelectAnswer"'))
-  assert.ok(template.includes('currentQuestion.answerFeedback'))
-  assert.ok(template.includes('currentQuestion.answerFeedback.explanation'))
+  assert.ok(template.includes('wx:if="{{showHelp}}"'))
+  assert.ok(template.includes('class="help-sheet '))
+  assert.ok(template.includes('game.helpSteps'))
+  assert.ok(template.includes('game.safetyNote'))
+  assert.ok(template.includes('bindtap="onCloseHelp"'))
 })
 
-test('联机入口会直接说明当前尚未开放', () => {
-  const template = readProjectFile('pages/yes-no/yes-no.wxml')
-
-  assert.ok(template.includes('class="mode-soon"'))
-  assert.ok(template.includes('即将开放'))
-})
-
-test('首页使用完整宽度的卡牌舞台和明确的开始入口', () => {
+test('首页用四张独立主题卡呈现四个问答游戏', () => {
   const template = readProjectFile('pages/index/index.wxml')
 
-  assert.ok(template.includes('class="deck-stage"'))
-  assert.ok(template.includes('class="featured-cta"'))
-  assert.ok(template.includes('抽一张，开始聊'))
+  assert.ok(template.includes('wx:for="{{questionGames}}"'))
+  assert.ok(template.includes('class="question-game-card question-game-card--{{item.theme}}"'))
+  assert.ok(template.includes('{{item.title}}'))
+  assert.ok(template.includes('{{item.shortDescription}}'))
 })
 
 test('首页会区分可玩游戏和待解锁游戏', () => {
