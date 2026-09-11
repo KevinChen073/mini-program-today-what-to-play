@@ -1,14 +1,14 @@
 <view class="overview-shell">
   <view class="overview-intro">
     <view class="intro-topline">
-      <text class="overview-kicker">COLLECTION · 65</text>
+      <text class="overview-kicker">COLLECTION · 300</text>
       <view class="collection-stamp">
         <text class="collection-stamp__check">✓</text>
         <text>本机收集</text>
       </view>
     </view>
     <text class="overview-title" aria-role="heading" aria-level="1">题库总览</text>
-    <text class="overview-subtitle">每次抽到新题，就点亮一张编号卡。绿色卡片可以再次打开回看。</text>
+    <text class="overview-subtitle">四个场景各 75 道。每次抽到新题，就点亮对应场景里的一张编号卡。</text>
   </view>
 
   <view class="progress-card" aria-label="已看 {{seenCount}} 道，共 {{totalCount}} 道">
@@ -50,20 +50,36 @@
     >重置</button>
   </view>
 
-  <view class="number-grid" aria-label="全部题目编号">
-    <button
-      class="number-card {{item.seen ? 'number-card--seen' : ''}}"
-      wx:for="{{cards}}"
-      wx:key="id"
-      disabled="{{!item.seen}}"
-      data-question-id="{{item.id}}"
-      bindtap="onOpenQuestionPreview"
-      hover-class="number-card--pressed"
-      aria-label="{{item.ariaLabel}}"
-    >
-      <text wx:if="{{item.seen}}" class="number-card__check" aria-hidden="true">✓</text>
-      <text class="number-card__number">{{item.number}}</text>
-    </button>
+  <view
+    class="scene-collection"
+    wx:for="{{sceneGroups}}"
+    wx:key="scene"
+    wx:for-item="group"
+  >
+    <view class="scene-heading">
+      <view class="scene-heading__copy">
+        <text class="scene-heading__index">{{group.index}}</text>
+        <text class="scene-heading__title">{{group.scene}}</text>
+      </view>
+      <text class="scene-heading__count">{{group.seenCount}} / {{group.totalCount}}</text>
+    </view>
+
+    <view class="number-grid" aria-label="{{group.scene}}题目编号">
+      <button
+        class="number-card {{card.seen ? 'number-card--seen' : ''}}"
+        wx:for="{{group.cards}}"
+        wx:key="id"
+        wx:for-item="card"
+        disabled="{{!card.seen}}"
+        data-question-id="{{card.id}}"
+        bindtap="onOpenQuestionPreview"
+        hover-class="number-card--pressed"
+        aria-label="{{card.ariaLabel}}"
+      >
+        <text wx:if="{{card.seen}}" class="number-card__check" aria-hidden="true">✓</text>
+        <text class="number-card__number">{{card.number}}</text>
+      </button>
+    </view>
   </view>
 
   <view class="local-note">
@@ -95,12 +111,32 @@
     <text class="preview-question">{{selectedQuestion.text}}</text>
 
     <view class="preview-tags">
-      <text class="preview-tag">{{selectedQuestion.topicName}}</text>
-      <text class="preview-tag">{{selectedQuestion.depthName}}</text>
+      <text class="preview-tag">{{selectedQuestion.sceneName}}</text>
+      <text class="preview-tag">{{selectedQuestion.spiceName}}</text>
+      <text class="preview-tag">{{selectedQuestion.abstractionName}}</text>
+      <text wx:if="{{selectedQuestion.values_question}}" class="preview-tag preview-tag--values">三观题</text>
+    </view>
+
+    <view class="preview-options" aria-label="题目选项">
+      <view
+        class="preview-option {{option.correct && selectedQuestion.correctOption ? 'preview-option--correct' : ''}}"
+        wx:for="{{selectedQuestion.options}}"
+        wx:key="value"
+        wx:for-item="option"
+      >
+        <text class="preview-option__letter">{{option.value}}</text>
+        <text class="preview-option__text">{{option.text}}</text>
+        <text wx:if="{{option.correct && selectedQuestion.correctOption}}" class="preview-option__answer">正确答案</text>
+      </view>
+    </view>
+
+    <view wx:if="{{selectedQuestion.explanation}}" class="preview-explanation">
+      <text class="preview-explanation__label">答案解释</text>
+      <text class="preview-explanation__text">{{selectedQuestion.explanation}}</text>
     </view>
 
     <view class="preview-answer">
-      <text class="preview-answer__label">回答方式</text>
+      <text class="preview-answer__label">题型</text>
       <text class="preview-answer__value">{{selectedQuestion.answerTypeName}}</text>
     </view>
   </view>

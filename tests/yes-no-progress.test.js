@@ -1,7 +1,7 @@
 const test = require('node:test')
 const assert = require('node:assert/strict')
 
-const QUESTION_BANK = require('../data/couple-game-question-bank')
+const QUESTION_BANK = require('../data/couple-game-question-bank-v3')
 const {
   sanitizeSeenQuestionIds,
   markQuestionSeen,
@@ -9,10 +9,10 @@ const {
   createProgressSummary
 } = require('../utils/yes-no-progress')
 
-test('已看记录会去重、移除无效题号并按题库顺序保存', () => {
-  const seenIds = sanitizeSeenQuestionIds(['Q003', 'missing', 'Q001', 'Q003'])
+test('V3 已看记录会去重、移除无效题号并按题库顺序保存', () => {
+  const seenIds = sanitizeSeenQuestionIds(['Q300', 'missing', 'Q001', 'Q300'])
 
-  assert.deepEqual(seenIds, ['Q001', 'Q003'])
+  assert.deepEqual(seenIds, ['Q001', 'Q300'])
 })
 
 test('抽到新题时只记录一次，有效题号之外不会写入', () => {
@@ -21,10 +21,10 @@ test('抽到新题时只记录一次，有效题号之外不会写入', () => {
   assert.deepEqual(markQuestionSeen(['Q001'], 'missing'), ['Q001'])
 })
 
-test('题库总览为每道题生成数字卡片和已看状态', () => {
+test('题库总览为 300 道题生成数字卡片和已看状态', () => {
   const cards = createQuestionOverviewCards(QUESTION_BANK.questions, ['Q001'])
 
-  assert.equal(cards.length, 65)
+  assert.equal(cards.length, 300)
   assert.deepEqual(cards[0], {
     id: 'Q001',
     number: '001',
@@ -43,8 +43,8 @@ test('进度摘要包含总数、已看数量和整数百分比', () => {
   const summary = createProgressSummary(QUESTION_BANK.questions, ['Q001', 'Q002'])
 
   assert.deepEqual(summary, {
-    totalCount: 65,
+    totalCount: 300,
     seenCount: 2,
-    percent: 3
+    percent: 1
   })
 })

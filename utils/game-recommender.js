@@ -1,17 +1,17 @@
 const GAMES = [
   {
     id: 'yes-no',
-    category: '双人问答',
+    category: '场景问答',
     title: '是与否',
-    description: '根据关系阶段和玩法标签抽取问题，在一次次回答里更了解彼此。',
-    players: '2 人',
+    description: '从酒局、默契、交心和百科四组题库中抽题，让每次聚会都有话可聊。',
+    players: '2 人以上',
     duration: '随时可玩',
     status: 'ready',
     route: '/pages/yes-no/yes-no',
     steps: [
-      '想一个只能回答“是”或“否”的问题',
-      '把问题输入下方的回答器',
-      '点击按钮，接受这一次随机答案'
+      '选择适合当下关系和人数的场景',
+      '按刺激度、抽象程度与三观题筛选',
+      '轮流选择答案，百科题还会揭晓解释'
     ]
   },
   {

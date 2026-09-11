@@ -1,11 +1,25 @@
-const QUESTION_BANK = require('../data/couple-game-question-bank')
+const QUESTION_BANK = require('../data/couple-game-question-bank-v3')
 
 const DEFAULT_FILTERS = Object.freeze({
-  mode: 'COMMON',
-  stage: 'ALL',
-  topic: 'ALL',
-  depth: 'ALL',
-  includeSensitive: false
+  scene: '快问快答找默契',
+  spiceLevel: 'ALL',
+  abstractionLevel: 'ALL',
+  playerCount: 'ALL',
+  valuesQuestion: 'ALL'
+})
+
+const ANSWER_TYPE_LABELS = Object.freeze({
+  YES_NO: '是 / 否',
+  A_OR_B: '二选一',
+  YES_NO_DISCUSS: '态度讨论',
+  MULTIPLE_CHOICE_4: '百科四选一'
+})
+
+const ANSWER_TYPE_PROMPTS = Object.freeze({
+  YES_NO: '选一个答案，也可以说说为什么',
+  A_OR_B: '一起亮出选择，看看你们有没有默契',
+  YES_NO_DISCUSS: '选择最接近你的态度，再听听彼此',
+  MULTIPLE_CHOICE_4: '先选一个答案，再查看正确答案与解释'
 })
 
 function filterQuestions(filters) {
@@ -15,36 +29,104 @@ function filterQuestions(filters) {
   }
 
   return QUESTION_BANK.questions.filter((question) => {
-    if (question.status !== 'PUBLISHED') {
-      return false
-    }
-
-    if (!selected.includeSensitive && question.sensitivity === 'S2') {
-      return false
-    }
-
-    if (selected.mode !== 'ALL' && !question.mode_tags.includes(selected.mode)) {
-      return false
-    }
-
-    if (selected.topic !== 'ALL' && question.topic !== selected.topic) {
-      return false
-    }
-
-    if (selected.depth !== 'ALL' && question.depth !== selected.depth) {
+    if (selected.scene !== 'ALL' && question.scene !== selected.scene) {
       return false
     }
 
     if (
-      selected.stage !== 'ALL' &&
-      !question.relationship_stages.includes('ALL') &&
-      !question.relationship_stages.includes(selected.stage)
+      selected.spiceLevel !== 'ALL' &&
+      String(question.spice_level) !== String(selected.spiceLevel)
+    ) {
+      return false
+    }
+
+    if (
+      selected.abstractionLevel !== 'ALL' &&
+      String(question.abstraction_level) !== String(selected.abstractionLevel)
+    ) {
+      return false
+    }
+
+    if (
+      selected.playerCount !== 'ALL' &&
+      question.player_count !== selected.playerCount
+    ) {
+      return false
+    }
+
+    if (
+      selected.valuesQuestion !== 'ALL' &&
+      String(question.values_question) !== String(selected.valuesQuestion)
     ) {
       return false
     }
 
     return true
   })
+}
+
+function createAnswerOptions(question) {
+  if (!question) {
+    return []
+  }
+
+  return ['A', 'B', 'C', 'D']
+    .map((value) => ({
+      value,
+      text: question[`option_${value.toLowerCase()}`]
+    }))
+    .filter((option) => option.text)
+}
+
+function createAnswerState(question, requestedOption) {
+  const baseOptions = createAnswerOptions(question)
+  const selectedOption = baseOptions.some((option) => option.value === requestedOption)
+    ? requestedOption
+    : ''
+  const isTrivia = Boolean(question && question.answer_type === 'MULTIPLE_CHOICE_4')
+  const answerRevealed = Boolean(isTrivia && selectedOption)
+  const isCorrect = Boolean(answerRevealed && selectedOption === question.correct_option)
+  const options = baseOptions.map((option) => {
+    let stateClass = 'idle'
+
+    if (answerRevealed && option.value === question.correct_option) {
+      stateClass = 'correct'
+    } else if (answerRevealed && option.value === selectedOption) {
+      stateClass = 'wrong'
+    } else if (!answerRevealed && option.value === selectedOption) {
+      stateClass = 'selected'
+    }
+
+    return {
+      ...option,
+      stateClass,
+      selected: option.value === selectedOption
+    }
+  })
+
+  if (!answerRevealed) {
+    return {
+      options,
+      selectedOption,
+      answerRevealed: false,
+      answerFeedback: null
+    }
+  }
+
+  const correctOption = options.find((option) => option.value === question.correct_option)
+
+  return {
+    options,
+    selectedOption,
+    answerRevealed: true,
+    answerFeedback: {
+      isCorrect,
+      title: isCorrect ? '回答正确' : '再认识一个新知识',
+      correctOption: question.correct_option,
+      correctText: correctOption ? correctOption.text : '',
+      explanation: question.explanation
+    }
+  }
 }
 
 function getNextQuestion(questions, currentId) {
@@ -103,7 +185,11 @@ function getRandomUnseenQuestion(questions, currentId, seenIds, randomSource) {
 module.exports = {
   QUESTION_BANK,
   DEFAULT_FILTERS,
+  ANSWER_TYPE_LABELS,
+  ANSWER_TYPE_PROMPTS,
   filterQuestions,
+  createAnswerOptions,
+  createAnswerState,
   getNextQuestion,
   getRandomQuestion,
   getRandomUnseenQuestion

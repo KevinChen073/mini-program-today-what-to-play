@@ -1,12 +1,12 @@
-const QUESTION_BANK = require('../data/couple-game-question-bank')
+const QUESTION_BANK = require('../data/couple-game-question-bank-v3')
 
-const SEEN_STORAGE_KEY = 'yesNoSeenQuestionIdsV1'
+const SEEN_STORAGE_KEY = 'questionDeckSeenQuestionIdsV3'
 
 function sanitizeSeenQuestionIds(seenIds, questions = QUESTION_BANK.questions) {
   const requestedIds = new Set(Array.isArray(seenIds) ? seenIds : [])
 
   return questions
-    .filter((question) => question.status === 'PUBLISHED' && requestedIds.has(question.id))
+    .filter((question) => requestedIds.has(question.id))
     .map((question) => question.id)
 }
 
@@ -20,7 +20,6 @@ function createQuestionOverviewCards(questions = QUESTION_BANK.questions, seenId
   const seenIdSet = new Set(sanitizeSeenQuestionIds(seenIds, questions))
 
   return questions
-    .filter((question) => question.status === 'PUBLISHED')
     .map((question) => {
       const number = question.id.replace(/^Q/, '')
       const seen = seenIdSet.has(question.id)
@@ -35,7 +34,7 @@ function createQuestionOverviewCards(questions = QUESTION_BANK.questions, seenId
 }
 
 function createProgressSummary(questions = QUESTION_BANK.questions, seenIds = []) {
-  const totalCount = questions.filter((question) => question.status === 'PUBLISHED').length
+  const totalCount = questions.length
   const seenCount = sanitizeSeenQuestionIds(seenIds, questions).length
 
   return {

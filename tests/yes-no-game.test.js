@@ -5,77 +5,75 @@ const {
   QUESTION_BANK,
   DEFAULT_FILTERS,
   filterQuestions,
+  createAnswerState,
   getNextQuestion,
   getRandomQuestion,
   getRandomUnseenQuestion
 } = require('../utils/yes-no-game')
 
-test('完整加载 65 道已发布题并引用有效枚举', () => {
+test('游戏逻辑直接使用 300 道 V3 题库', () => {
   const questions = QUESTION_BANK.questions
 
-  assert.equal(questions.length, 65)
-  assert.equal(new Set(questions.map((question) => question.id)).size, 65)
-
-  for (const question of questions) {
-    assert.match(question.id, /^Q\d{3}$/)
-    assert.ok(question.text.length > 0)
-    assert.equal(question.status, 'PUBLISHED')
-    assert.ok(question.mode_tags.every((value) => QUESTION_BANK.modes[value]))
-    assert.ok(QUESTION_BANK.topics[question.topic])
-    assert.ok(QUESTION_BANK.depth_levels[question.depth])
-    assert.ok(QUESTION_BANK.sensitivity_levels[question.sensitivity])
-    assert.ok(QUESTION_BANK.answer_types[question.answer_type])
-    assert.ok(question.relationship_stages.every((value) => QUESTION_BANK.relationship_stages[value]))
-  }
+  assert.equal(questions.length, 300)
+  assert.equal(QUESTION_BANK.content_version, '3.0.0')
 })
 
-test('按玩法、关系阶段、主题和深度进行交叉筛选', () => {
+test('默认显示快问快答找默契的 75 道题', () => {
+  const questions = filterQuestions(DEFAULT_FILTERS)
+
+  assert.equal(questions.length, 75)
+  assert.ok(questions.every((question) => question.scene === '快问快答找默契'))
+})
+
+test('按场景、刺激度、抽象程度、人数和三观题交叉筛选', () => {
   const questions = filterQuestions({
-    mode: 'NIGHT',
-    stage: 'LONG_DISTANCE',
-    topic: 'EMOTION',
-    depth: 'L2',
-    includeSensitive: false
+    scene: '交心细聊',
+    spiceLevel: '1',
+    abstractionLevel: '2',
+    playerCount: '2人',
+    valuesQuestion: 'true'
   })
 
-  assert.deepEqual(
-    questions.map((question) => question.id),
-    ['Q005', 'Q026', 'Q029', 'Q034', 'Q047', 'Q050', 'Q052']
-  )
+  assert.equal(questions.length, 20)
+  assert.ok(questions.every((question) => question.scene === '交心细聊'))
+  assert.ok(questions.every((question) => question.spice_level === 1))
+  assert.ok(questions.every((question) => question.abstraction_level === 2))
+  assert.ok(questions.every((question) => question.player_count === '2人'))
+  assert.ok(questions.every((question) => question.values_question === true))
 })
 
-test('标记为全部阶段的题目会匹配任意具体关系阶段', () => {
+test('全部选项会解除对应字段限制', () => {
   const questions = filterQuestions({
-    mode: 'GUESS',
-    stage: 'FLIRTING',
-    topic: 'AFFECTION',
-    depth: 'L1',
-    includeSensitive: false
+    scene: 'ALL',
+    spiceLevel: 'ALL',
+    abstractionLevel: 'ALL',
+    playerCount: 'ALL',
+    valuesQuestion: 'ALL'
   })
 
-  assert.ok(questions.length > 0)
-  assert.ok(
-    questions.every((question) => (
-      question.relationship_stages.includes('ALL') ||
-      question.relationship_stages.includes('FLIRTING')
-    ))
-  )
+  assert.equal(questions.length, 300)
 })
 
-test('敏感题默认排除，只有主动允许后才进入题池', () => {
-  const safeQuestions = filterQuestions({
-    ...DEFAULT_FILTERS,
-    mode: 'ALL'
-  })
-  const allQuestions = filterQuestions({
-    ...DEFAULT_FILTERS,
-    mode: 'ALL',
-    includeSensitive: true
-  })
+test('普通题选择后只标记当前选项且不生成正确答案反馈', () => {
+  const question = QUESTION_BANK.questions.find((item) => item.id === 'Q076')
+  const answerState = createAnswerState(question, 'B')
 
-  assert.ok(safeQuestions.every((question) => question.sensitivity !== 'S2'))
-  assert.equal(allQuestions.filter((question) => question.sensitivity === 'S2').length, 7)
-  assert.ok(allQuestions.length > safeQuestions.length)
+  assert.equal(answerState.selectedOption, 'B')
+  assert.equal(answerState.answerRevealed, false)
+  assert.equal(answerState.answerFeedback, null)
+  assert.equal(answerState.options.find((option) => option.value === 'B').stateClass, 'selected')
+})
+
+test('百科题选择后标出正误、正确答案和解释', () => {
+  const question = QUESTION_BANK.questions.find((item) => item.id === 'Q226')
+  const answerState = createAnswerState(question, 'B')
+
+  assert.equal(answerState.answerRevealed, true)
+  assert.equal(answerState.answerFeedback.isCorrect, false)
+  assert.equal(answerState.answerFeedback.correctOption, 'A')
+  assert.ok(answerState.answerFeedback.explanation.length > 0)
+  assert.equal(answerState.options.find((option) => option.value === 'A').stateClass, 'correct')
+  assert.equal(answerState.options.find((option) => option.value === 'B').stateClass, 'wrong')
 })
 
 test('下一题按当前题池顺序前进并在末尾循环', () => {

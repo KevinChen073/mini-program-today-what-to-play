@@ -1,4 +1,8 @@
-const QUESTION_BANK = require('../../data/couple-game-question-bank')
+const QUESTION_BANK = require('../../data/couple-game-question-bank-v3')
+const {
+  ANSWER_TYPE_LABELS,
+  createAnswerOptions
+} = require('../../utils/yes-no-game')
 const {
   SEEN_STORAGE_KEY,
   sanitizeSeenQuestionIds,
@@ -23,20 +27,52 @@ function presentOverviewQuestion(question) {
     return null
   }
 
+  const definitions = QUESTION_BANK.lookup_definitions
+  const options = createAnswerOptions(question).map((option) => ({
+    ...option,
+    correct: option.value === question.correct_option
+  }))
+  const correctOption = options.find((option) => option.correct)
+
   return {
     ...question,
     number: question.id.replace(/^Q/, ''),
-    topicName: question.topic_name || QUESTION_BANK.topics[question.topic],
-    depthName: QUESTION_BANK.depth_levels[question.depth],
-    answerTypeName: QUESTION_BANK.answer_types[question.answer_type]
+    text: question.question,
+    sceneName: question.scene,
+    spiceName: definitions.spice_level[String(question.spice_level)],
+    abstractionName: definitions.abstraction_level[String(question.abstraction_level)],
+    valuesName: definitions.values_question[String(question.values_question)],
+    answerTypeName: ANSWER_TYPE_LABELS[question.answer_type],
+    options,
+    correctOption: question.correct_option,
+    correctAnswerText: correctOption ? correctOption.text : ''
   }
 }
 
+function createSceneGroups(questions, cards) {
+  const cardsById = new Map(cards.map((card) => [card.id, card]))
+
+  return QUESTION_BANK.lookup_definitions.scene.map((scene, index) => {
+    const sceneCards = questions
+      .filter((question) => question.scene === scene)
+      .map((question) => cardsById.get(question.id))
+
+    return {
+      scene,
+      index: String(index + 1).padStart(2, '0'),
+      totalCount: sceneCards.length,
+      seenCount: sceneCards.filter((card) => card.seen).length,
+      cards: sceneCards
+    }
+  })
+}
+
 const initialProgress = createProgressSummary(QUESTION_BANK.questions, [])
+const initialCards = createQuestionOverviewCards(QUESTION_BANK.questions, [])
 
 Page({
   data: {
-    cards: createQuestionOverviewCards(QUESTION_BANK.questions, []),
+    sceneGroups: createSceneGroups(QUESTION_BANK.questions, initialCards),
     seenCount: initialProgress.seenCount,
     totalCount: initialProgress.totalCount,
     seenPercent: initialProgress.percent,
@@ -60,10 +96,11 @@ Page({
   refreshProgress(storedSeenIds) {
     const seenQuestionIds = sanitizeSeenQuestionIds(storedSeenIds)
     const progress = createProgressSummary(QUESTION_BANK.questions, seenQuestionIds)
+    const cards = createQuestionOverviewCards(QUESTION_BANK.questions, seenQuestionIds)
 
     this.seenQuestionIds = seenQuestionIds
     this.setData({
-      cards: createQuestionOverviewCards(QUESTION_BANK.questions, seenQuestionIds),
+      sceneGroups: createSceneGroups(QUESTION_BANK.questions, cards),
       seenCount: progress.seenCount,
       totalCount: progress.totalCount,
       seenPercent: progress.percent,
@@ -126,5 +163,6 @@ Page({
 
 module.exports = {
   createProgressMessage,
-  presentOverviewQuestion
+  presentOverviewQuestion,
+  createSceneGroups
 }

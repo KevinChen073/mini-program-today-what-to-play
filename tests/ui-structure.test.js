@@ -17,13 +17,32 @@ test('游戏页以问题为核心并提供底部筛选面板和固定翻题操�
   assert.ok(template.indexOf('class="question-card"') < template.indexOf('class="filter-sheet"'))
 })
 
-test('筛选面板使用可见网格和确认应用，不依赖横向滑动', () => {
+test('筛选面板只保留 V3 五类检索条件并全部直接可见', () => {
   const template = readProjectFile('pages/yes-no/yes-no.wxml')
 
   assert.ok(template.includes('class="filter-option-grid'))
   assert.ok(template.includes('bindtap="onSelectDraftFilter"'))
   assert.ok(template.includes('使用这组题库'))
+  assert.ok(template.includes('draftSceneOptions'))
+  assert.ok(template.includes('draftSpiceOptions'))
+  assert.ok(template.includes('draftAbstractionOptions'))
+  assert.ok(template.includes('draftPlayerOptions'))
+  assert.ok(template.includes('draftValuesOptions'))
+  assert.equal(template.includes('draftStageOptions'), false)
+  assert.equal(template.includes('draftModeOptions'), false)
+  assert.equal(template.includes('draftTopicOptions'), false)
+  assert.equal(template.includes('draftDepthOptions'), false)
+  assert.equal(template.includes('draftIncludeSensitive'), false)
   assert.equal(template.includes('class="chip-scroll" scroll-x'), false)
+})
+
+test('题目卡会展示运行选项和百科答案解释', () => {
+  const template = readProjectFile('pages/yes-no/yes-no.wxml')
+
+  assert.ok(template.includes('class="answer-options'))
+  assert.ok(template.includes('bindtap="onSelectAnswer"'))
+  assert.ok(template.includes('currentQuestion.answerFeedback'))
+  assert.ok(template.includes('currentQuestion.answerFeedback.explanation'))
 })
 
 test('联机入口会直接说明当前尚未开放', () => {
@@ -71,4 +90,13 @@ test('题库总览支持回看已收集题目和重置进度', () => {
   assert.ok(template.includes('bindtap="onOpenQuestionPreview"'))
   assert.ok(template.includes('bindtap="onResetProgress"'))
   assert.ok(template.includes('class="question-preview"'))
+})
+
+test('V3 题库总览按四个场景分组并展示运行选项', () => {
+  const template = readProjectFile('pages/yes-no-overview/yes-no-overview.wxml')
+
+  assert.ok(template.includes('wx:for="{{sceneGroups}}"'))
+  assert.ok(template.includes('class="scene-collection"'))
+  assert.ok(template.includes('selectedQuestion.options'))
+  assert.ok(template.includes('selectedQuestion.explanation'))
 })

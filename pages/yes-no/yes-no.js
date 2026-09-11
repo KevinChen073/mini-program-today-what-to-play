@@ -1,7 +1,10 @@
 const {
   QUESTION_BANK,
   DEFAULT_FILTERS,
+  ANSWER_TYPE_LABELS,
+  ANSWER_TYPE_PROMPTS,
   filterQuestions,
+  createAnswerState,
   getNextQuestion,
   getRandomUnseenQuestion
 } = require('../../utils/yes-no-game')
@@ -12,32 +15,38 @@ const {
   createProgressSummary
 } = require('../../utils/yes-no-progress')
 
-const FILTER_KEYS = ['mode', 'stage', 'topic', 'depth']
-const MODE_DESCRIPTIONS = {
-  COMMON: '自然聊天',
-  SYNC: '一起快速回答',
-  GUESS: '先猜对方答案',
-  ALIGN: '聊出彼此共识',
-  NIGHT: '适合安静深聊',
-  NEVER: '分享做过的事'
+const FILTER_KEYS = [
+  'scene',
+  'spiceLevel',
+  'abstractionLevel',
+  'playerCount',
+  'valuesQuestion'
+]
+
+const SCENE_DESCRIPTIONS = {
+  酒局: '成年人聚会，可随时跳过',
+  快问快答找默契: '同时亮出答案，看默契',
+  交心细聊: '认真聊观点和边界',
+  百科竞猜: '四选一，答后看解释'
 }
 
-function createOptions(dictionary, selectedValue, allLabel, descriptions = {}) {
-  const options = Object.keys(dictionary).map((value) => ({
+function createOptions(definition, selectedValue, allLabel, descriptions = {}) {
+  const entries = Array.isArray(definition)
+    ? definition.map((value) => [value, value])
+    : Object.entries(definition)
+  const options = entries.map(([value, label]) => ({
     value,
-    label: dictionary[value],
+    label,
     description: descriptions[value] || '',
-    active: value === selectedValue
+    active: String(value) === String(selectedValue)
   }))
 
-  if (!Object.prototype.hasOwnProperty.call(dictionary, 'ALL')) {
-    options.unshift({
-      value: 'ALL',
-      label: allLabel,
-      description: '不限定玩法',
-      active: selectedValue === 'ALL'
-    })
-  }
+  options.unshift({
+    value: 'ALL',
+    label: allLabel,
+    description: '',
+    active: selectedValue === 'ALL'
+  })
 
   return options
 }
@@ -47,32 +56,40 @@ function presentQuestion(question, questions) {
     return null
   }
 
+  const definitions = QUESTION_BANK.lookup_definitions
+
   return {
     ...question,
+    text: question.question,
     position: questions.findIndex((item) => item.id === question.id) + 1,
-    modeTags: question.mode_tags,
-    modeNames: question.mode_tags.map((value) => QUESTION_BANK.modes[value]),
-    depthName: QUESTION_BANK.depth_levels[question.depth],
-    sensitivityName: QUESTION_BANK.sensitivity_levels[question.sensitivity],
-    answerTypeName: QUESTION_BANK.answer_types[question.answer_type]
+    sceneName: question.scene,
+    spiceName: definitions.spice_level[String(question.spice_level)],
+    abstractionName: definitions.abstraction_level[String(question.abstraction_level)],
+    valuesName: definitions.values_question[String(question.values_question)],
+    answerTypeName: ANSWER_TYPE_LABELS[question.answer_type],
+    answerPrompt: ANSWER_TYPE_PROMPTS[question.answer_type],
+    showSafetyNote: question.scene === '酒局' || question.spice_level === 3,
+    ...createAnswerState(question, '')
   }
 }
 
 function createFilterSummary(filters) {
-  const modeName = filters.mode === 'ALL'
-    ? '全部玩法'
-    : QUESTION_BANK.modes[filters.mode]
-  const stageName = QUESTION_BANK.relationship_stages[filters.stage]
-  const topicName = filters.topic === 'ALL'
-    ? '全部主题'
-    : QUESTION_BANK.topics[filters.topic]
-  const depthName = filters.depth === 'ALL'
-    ? '全部深度'
-    : QUESTION_BANK.depth_levels[filters.depth]
+  const definitions = QUESTION_BANK.lookup_definitions
+  const sceneName = filters.scene === 'ALL' ? '全部场景' : filters.scene
+  const playerName = filters.playerCount === 'ALL' ? '全部人数' : filters.playerCount
+  const spiceName = filters.spiceLevel === 'ALL'
+    ? '全部刺激度'
+    : definitions.spice_level[String(filters.spiceLevel)]
+  const abstractionName = filters.abstractionLevel === 'ALL'
+    ? '全部抽象度'
+    : definitions.abstraction_level[String(filters.abstractionLevel)]
+  const valuesName = filters.valuesQuestion === 'ALL'
+    ? '全部题目'
+    : definitions.values_question[String(filters.valuesQuestion)]
 
   return {
-    filterSummary: `${modeName} · ${stageName}`,
-    filterDetail: `${topicName} · ${depthName}${filters.includeSensitive ? ' · 含敏感题' : ''}`
+    filterSummary: `${sceneName} · ${playerName}`,
+    filterDetail: `${spiceName} · ${abstractionName} · ${valuesName}`
   }
 }
 
@@ -89,38 +106,44 @@ function createQuestionState(filters, preferredQuestionId) {
 }
 
 function createDraftFilterState(filters) {
+  const definitions = QUESTION_BANK.lookup_definitions
   const questions = filterQuestions(filters)
   const summary = createFilterSummary(filters)
 
   return {
-    draftSelectedMode: filters.mode,
-    draftSelectedStage: filters.stage,
-    draftSelectedTopic: filters.topic,
-    draftSelectedDepth: filters.depth,
-    draftIncludeSensitive: filters.includeSensitive,
+    draftSelectedScene: filters.scene,
+    draftSelectedSpiceLevel: String(filters.spiceLevel),
+    draftSelectedAbstractionLevel: String(filters.abstractionLevel),
+    draftSelectedPlayerCount: filters.playerCount,
+    draftSelectedValuesQuestion: String(filters.valuesQuestion),
     draftQuestionCount: questions.length,
     draftFilterSummary: summary.filterSummary,
     draftFilterDetail: summary.filterDetail,
-    draftModeOptions: createOptions(
-      QUESTION_BANK.modes,
-      filters.mode,
-      '全部玩法',
-      MODE_DESCRIPTIONS
+    draftSceneOptions: createOptions(
+      definitions.scene,
+      filters.scene,
+      '全部场景',
+      SCENE_DESCRIPTIONS
     ),
-    draftStageOptions: createOptions(
-      QUESTION_BANK.relationship_stages,
-      filters.stage,
-      '全部阶段'
+    draftSpiceOptions: createOptions(
+      definitions.spice_level,
+      filters.spiceLevel,
+      '全部刺激度'
     ),
-    draftTopicOptions: createOptions(
-      QUESTION_BANK.topics,
-      filters.topic,
-      '全部主题'
+    draftAbstractionOptions: createOptions(
+      definitions.abstraction_level,
+      filters.abstractionLevel,
+      '全部抽象度'
     ),
-    draftDepthOptions: createOptions(
-      QUESTION_BANK.depth_levels,
-      filters.depth,
-      '全部深度'
+    draftPlayerOptions: createOptions(
+      definitions.player_count,
+      filters.playerCount,
+      '全部人数'
+    ),
+    draftValuesOptions: createOptions(
+      definitions.values_question,
+      filters.valuesQuestion,
+      '全部题目'
     )
   }
 }
@@ -133,16 +156,16 @@ Page({
   data: {
     gameMode: 'solo',
     showFilterSheet: false,
-    showAdvancedFilters: false,
     showCollectionFeedback: false,
-    selectedMode: DEFAULT_FILTERS.mode,
-    selectedStage: DEFAULT_FILTERS.stage,
-    selectedTopic: DEFAULT_FILTERS.topic,
-    selectedDepth: DEFAULT_FILTERS.depth,
-    includeSensitive: DEFAULT_FILTERS.includeSensitive,
+    selectedScene: DEFAULT_FILTERS.scene,
+    selectedSpiceLevel: DEFAULT_FILTERS.spiceLevel,
+    selectedAbstractionLevel: DEFAULT_FILTERS.abstractionLevel,
+    selectedPlayerCount: DEFAULT_FILTERS.playerCount,
+    selectedValuesQuestion: DEFAULT_FILTERS.valuesQuestion,
     seenCount: initialProgress.seenCount,
     seenPercent: initialProgress.percent,
     totalQuestionCount: initialProgress.totalCount,
+    safetyNote: QUESTION_BANK.safety_note,
     ...initialState,
     ...initialDraftState
   },
@@ -186,14 +209,12 @@ Page({
       // 存储不可用时仍更新本次打开期间的进度。
     }
 
-    const progressState = {
+    this.setData({
       seenCount: progress.seenCount,
       seenPercent: progress.percent,
       totalQuestionCount: progress.totalCount,
       showCollectionFeedback: isNewQuestion
-    }
-
-    this.setData(progressState)
+    })
 
     if (isNewQuestion) {
       this.scheduleCollectionFeedbackHide()
@@ -216,21 +237,21 @@ Page({
 
   getFilters() {
     return {
-      mode: this.data.selectedMode,
-      stage: this.data.selectedStage,
-      topic: this.data.selectedTopic,
-      depth: this.data.selectedDepth,
-      includeSensitive: this.data.includeSensitive
+      scene: this.data.selectedScene,
+      spiceLevel: this.data.selectedSpiceLevel,
+      abstractionLevel: this.data.selectedAbstractionLevel,
+      playerCount: this.data.selectedPlayerCount,
+      valuesQuestion: this.data.selectedValuesQuestion
     }
   },
 
   getDraftFilters() {
     return {
-      mode: this.data.draftSelectedMode,
-      stage: this.data.draftSelectedStage,
-      topic: this.data.draftSelectedTopic,
-      depth: this.data.draftSelectedDepth,
-      includeSensitive: this.data.draftIncludeSensitive
+      scene: this.data.draftSelectedScene,
+      spiceLevel: this.data.draftSelectedSpiceLevel,
+      abstractionLevel: this.data.draftSelectedAbstractionLevel,
+      playerCount: this.data.draftSelectedPlayerCount,
+      valuesQuestion: this.data.draftSelectedValuesQuestion
     }
   },
 
@@ -238,11 +259,11 @@ Page({
     const nextQuestionState = createQuestionState(filters)
 
     this.setData({
-      selectedMode: filters.mode,
-      selectedStage: filters.stage,
-      selectedTopic: filters.topic,
-      selectedDepth: filters.depth,
-      includeSensitive: filters.includeSensitive,
+      selectedScene: filters.scene,
+      selectedSpiceLevel: filters.spiceLevel,
+      selectedAbstractionLevel: filters.abstractionLevel,
+      selectedPlayerCount: filters.playerCount,
+      selectedValuesQuestion: filters.valuesQuestion,
       ...nextQuestionState
     })
     this.recordQuestionSeen(nextQuestionState.currentQuestion)
@@ -299,17 +320,28 @@ Page({
     }))
   },
 
-  onToggleAdvanced() {
-    this.setData({
-      showAdvancedFilters: !this.data.showAdvancedFilters
-    })
-  },
+  onSelectAnswer(event) {
+    const currentQuestion = this.data.currentQuestion
 
-  onSensitiveDraftChange(event) {
-    this.setData(createDraftFilterState({
-      ...this.getDraftFilters(),
-      includeSensitive: event.detail.value
-    }))
+    if (!currentQuestion || currentQuestion.answerRevealed) {
+      return
+    }
+
+    const answerState = createAnswerState(
+      currentQuestion,
+      event.currentTarget.dataset.option
+    )
+
+    if (!answerState.selectedOption) {
+      return
+    }
+
+    this.setData({
+      currentQuestion: {
+        ...currentQuestion,
+        ...answerState
+      }
+    })
   },
 
   onNextQuestion() {
@@ -318,7 +350,6 @@ Page({
       questions,
       this.data.currentQuestion && this.data.currentQuestion.id
     )
-
     const currentQuestion = presentQuestion(nextQuestion, questions)
 
     this.setData({ currentQuestion })
@@ -336,7 +367,6 @@ Page({
       this.data.currentQuestion && this.data.currentQuestion.id,
       this.seenQuestionIds || this.readSeenQuestionIds()
     )
-
     const currentQuestion = presentQuestion(randomQuestion, questions)
 
     this.setData({ currentQuestion })
@@ -359,8 +389,16 @@ Page({
 
   onShareAppMessage() {
     return {
-      title: '来玩“是与否”，用问题更了解彼此',
+      title: '四种场景，抽一张问题开始聊',
       path: '/pages/yes-no/yes-no'
     }
   }
 })
+
+module.exports = {
+  createOptions,
+  presentQuestion,
+  createFilterSummary,
+  createQuestionState,
+  createDraftFilterState
+}

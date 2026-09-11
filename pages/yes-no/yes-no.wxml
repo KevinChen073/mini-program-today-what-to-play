@@ -1,14 +1,14 @@
 <view class="game-shell {{gameMode === 'solo' ? 'game-shell--solo' : ''}}">
   <view class="game-intro">
     <view class="game-intro__copy">
-      <text class="game-kicker">TALK DECK · 65 张</text>
+      <text class="game-kicker">TALK DECK · 300 张</text>
       <text class="game-title" aria-role="heading" aria-level="1">是与否</text>
-      <text class="game-subtitle">抽一张问题卡，先回答，再认真听听彼此。</text>
+      <text class="game-subtitle">四种场景，四种答法。抽一张，先选择，再认真听听彼此。</text>
     </view>
     <view class="deck-emblem" aria-hidden="true">
-      <text class="deck-emblem__yes">是</text>
+      <text class="deck-emblem__yes">问</text>
       <view class="deck-emblem__line"></view>
-      <text class="deck-emblem__no">否</text>
+      <text class="deck-emblem__no">答</text>
     </view>
   </view>
 
@@ -65,27 +65,61 @@
         <view class="question-card-shadow question-card-shadow--middle"></view>
         <view class="question-card" aria-live="polite">
           <view class="question-topline">
-            <text class="question-level">{{currentQuestion.depthName}}</text>
-            <text class="question-topic">{{currentQuestion.topic_name}}</text>
+            <text class="question-level">{{currentQuestion.spiceName}}</text>
+            <text class="question-topic">{{currentQuestion.sceneName}}</text>
           </view>
 
           <text class="question-text" aria-role="heading" aria-level="2">{{currentQuestion.text}}</text>
-          <text class="question-prompt">先说“是”或“否”，再聊聊为什么</text>
+          <text class="question-prompt">{{currentQuestion.answerPrompt}}</text>
 
-          <view class="question-footer">
+          <view class="answer-options" aria-label="请选择答案">
+            <button
+              class="answer-option answer-option--{{item.stateClass}}"
+              wx:for="{{currentQuestion.options}}"
+              wx:key="value"
+              data-option="{{item.value}}"
+              bindtap="onSelectAnswer"
+              disabled="{{currentQuestion.answerRevealed}}"
+              hover-class="answer-option--pressed"
+              aria-label="选项 {{item.value}}，{{item.text}}"
+            >
+              <text class="answer-option__letter">{{item.value}}</text>
+              <text class="answer-option__text">{{item.text}}</text>
+              <text wx:if="{{item.stateClass === 'selected'}}" class="answer-option__state">已选</text>
+              <text wx:if="{{item.stateClass === 'correct'}}" class="answer-option__state">正确</text>
+              <text wx:if="{{item.stateClass === 'wrong'}}" class="answer-option__state">你的选择</text>
+            </button>
+          </view>
+
+          <view
+            wx:if="{{currentQuestion.answerFeedback}}"
+            class="answer-feedback {{currentQuestion.answerFeedback.isCorrect ? 'answer-feedback--correct' : ''}}"
+            aria-live="polite"
+          >
+            <view class="answer-feedback__heading">
+              <text class="answer-feedback__mark">{{currentQuestion.answerFeedback.isCorrect ? '✓' : 'i'}}</text>
+              <text class="answer-feedback__title">{{currentQuestion.answerFeedback.title}}</text>
+            </view>
+            <text class="answer-feedback__correct">正确答案：{{currentQuestion.answerFeedback.correctOption}} · {{currentQuestion.answerFeedback.correctText}}</text>
+            <text class="answer-feedback__explanation">{{currentQuestion.answerFeedback.explanation}}</text>
+          </view>
+
+          <view class="question-footer question-footer--v3">
             <view class="question-modes">
-              <text class="question-mode" wx:for="{{currentQuestion.modeNames}}" wx:key="*this">{{item}}</text>
+              <text class="question-mode">{{currentQuestion.player_count}}</text>
+              <text class="question-mode">{{currentQuestion.abstractionName}}</text>
+              <text wx:if="{{currentQuestion.values_question}}" class="question-mode question-mode--values">三观题</text>
             </view>
             <view class="answer-guide">
-              <text class="answer-guide__label">回答方式</text>
+              <text class="answer-guide__label">题型</text>
               <text class="answer-guide__value">{{currentQuestion.answerTypeName}}</text>
             </view>
           </view>
 
-          <text
-            wx:if="{{currentQuestion.sensitivity !== 'S0'}}"
-            class="question-sensitivity"
-          >{{currentQuestion.sensitivityName}}</text>
+          <view wx:if="{{currentQuestion.showSafetyNote}}" class="question-safety">
+            <text class="question-safety__mark">!</text>
+            <text>{{safetyNote}}</text>
+          </view>
         </view>
 
         <view wx:if="{{showCollectionFeedback}}" class="collection-toast" aria-live="polite">
@@ -111,7 +145,7 @@
     <view wx:else class="empty-state" aria-live="polite">
       <text class="empty-kicker">0 道匹配</text>
       <text class="empty-title">这副卡组暂时是空的</text>
-      <text class="empty-copy">换一组玩法或关系阶段，也可以直接恢复默认题库。</text>
+      <text class="empty-copy">放宽场景、人数或刺激度条件，也可以直接恢复默认题库。</text>
       <view class="empty-actions">
         <button class="empty-secondary" bindtap="onOpenFilterSheet">重新筛选</button>
         <button class="reset-action" bindtap="onResetFilters">恢复默认</button>
@@ -120,7 +154,7 @@
 
     <view class="privacy-note">
       <text class="privacy-mark">✓</text>
-      <text>只记录看过哪些题，不保存你们的回答。</text>
+      <text>只记录看过哪些题，不保存你们选择的答案。</text>
     </view>
   </block>
 
@@ -161,7 +195,7 @@
       <view class="filter-sheet__heading">
         <view>
           <text class="filter-sheet__kicker">BUILD YOUR DECK</text>
-          <text class="filter-sheet__title">选一组今晚的问题</text>
+          <text class="filter-sheet__title">筛出今晚想玩的题</text>
         </view>
         <button class="filter-sheet__close" bindtap="onCloseFilterSheet" aria-label="关闭筛选">×</button>
       </view>
@@ -183,19 +217,45 @@
           <view class="filter-label-row">
             <view>
               <text class="filter-step">01</text>
-              <text class="filter-label">你们现在是什么阶段？</text>
+              <text class="filter-label">先选场景</text>
             </view>
-            <text class="filter-help">选一个</text>
+            <text class="filter-help">四组题库</text>
           </view>
-          <view class="filter-option-grid filter-option-grid--stage">
+          <view class="filter-option-grid filter-option-grid--scene">
             <button
-              class="filter-option filter-option--compact {{item.active ? 'filter-option--active' : ''}}"
-              wx:for="{{draftStageOptions}}"
+              class="filter-option filter-option--mode {{item.active ? 'filter-option--active' : ''}}"
+              wx:for="{{draftSceneOptions}}"
               wx:key="value"
-              data-filter-key="stage"
+              data-filter-key="scene"
               data-value="{{item.value}}"
               bindtap="onSelectDraftFilter"
-              aria-label="关系阶段：{{item.label}}"
+              aria-label="场景：{{item.label}}"
+            >
+              <view class="filter-option__heading">
+                <text class="filter-option__indicator"></text>
+                <text class="filter-option__name">{{item.label}}</text>
+              </view>
+              <text wx:if="{{item.description}}" class="filter-option__description">{{item.description}}</text>
+            </button>
+          </view>
+        </view>
+
+        <view class="filter-group">
+          <view class="filter-label-row">
+            <view>
+              <text class="filter-step">02</text>
+              <text class="filter-label">参与人数</text>
+            </view>
+            <text class="filter-help">精确匹配</text>
+          </view>
+          <view class="filter-option-grid filter-option-grid--compact">
+            <button
+              class="filter-option filter-option--compact {{item.active ? 'filter-option--active' : ''}}"
+              wx:for="{{draftPlayerOptions}}"
+              wx:key="value"
+              data-filter-key="playerCount"
+              data-value="{{item.value}}"
+              bindtap="onSelectDraftFilter"
             >
               <text class="filter-option__indicator"></text>
               <text class="filter-option__name">{{item.label}}</text>
@@ -206,89 +266,69 @@
         <view class="filter-group">
           <view class="filter-label-row">
             <view>
-              <text class="filter-step">02</text>
-              <text class="filter-label">今晚想怎么玩？</text>
+              <text class="filter-step">03</text>
+              <text class="filter-label">劲爆刺激度</text>
             </view>
-            <text class="filter-help">选一个</text>
+            <text class="filter-help">高能题可跳过</text>
           </view>
-          <view class="filter-option-grid filter-option-grid--mode">
+          <view class="filter-option-grid filter-option-grid--compact">
             <button
-              class="filter-option filter-option--mode {{item.active ? 'filter-option--active' : ''}}"
-              wx:for="{{draftModeOptions}}"
+              class="filter-option filter-option--compact {{item.active ? 'filter-option--active' : ''}}"
+              wx:for="{{draftSpiceOptions}}"
               wx:key="value"
-              data-filter-key="mode"
+              data-filter-key="spiceLevel"
               data-value="{{item.value}}"
               bindtap="onSelectDraftFilter"
-              aria-label="玩法：{{item.label}}，{{item.description}}"
             >
-              <view class="filter-option__heading">
-                <text class="filter-option__indicator"></text>
-                <text class="filter-option__name">{{item.label}}</text>
-              </view>
-              <text class="filter-option__description">{{item.description}}</text>
+              <text class="filter-option__indicator"></text>
+              <text class="filter-option__name">{{item.label}}</text>
             </button>
           </view>
         </view>
 
-        <button class="advanced-toggle" bindtap="onToggleAdvanced" aria-label="展开或收起主题与深度筛选">
-          <view>
-            <text class="advanced-toggle__title">精细筛选</text>
-            <text class="advanced-toggle__detail">{{draftFilterDetail}}</text>
+        <view class="filter-group">
+          <view class="filter-label-row">
+            <view>
+              <text class="filter-step">04</text>
+              <text class="filter-label">抽象程度</text>
+            </view>
+            <text class="filter-help">选择答题方式</text>
           </view>
-          <view class="advanced-toggle__action">
-            <text>{{showAdvancedFilters ? '收起' : '展开'}}</text>
-            <text class="advanced-arrow">{{showAdvancedFilters ? '−' : '+'}}</text>
+          <view class="filter-option-grid filter-option-grid--compact">
+            <button
+              class="filter-option filter-option--compact {{item.active ? 'filter-option--active' : ''}}"
+              wx:for="{{draftAbstractionOptions}}"
+              wx:key="value"
+              data-filter-key="abstractionLevel"
+              data-value="{{item.value}}"
+              bindtap="onSelectDraftFilter"
+            >
+              <text class="filter-option__indicator"></text>
+              <text class="filter-option__name">{{item.label}}</text>
+            </button>
           </view>
-        </button>
+        </view>
 
-        <view wx:if="{{showAdvancedFilters}}" class="advanced-filters">
-          <view class="filter-group">
-            <view class="filter-label-row">
-              <text class="filter-label">主题</text>
-              <text class="filter-help">可不选</text>
+        <view class="filter-group filter-group--last">
+          <view class="filter-label-row">
+            <view>
+              <text class="filter-step">05</text>
+              <text class="filter-label">三观问题</text>
             </view>
-            <view class="filter-option-grid filter-option-grid--topic">
-              <button
-                class="filter-option filter-option--compact {{item.active ? 'filter-option--active' : ''}}"
-                wx:for="{{draftTopicOptions}}"
-                wx:key="value"
-                data-filter-key="topic"
-                data-value="{{item.value}}"
-                bindtap="onSelectDraftFilter"
-                aria-label="主题：{{item.label}}"
-              >
-                <text class="filter-option__indicator"></text>
-                <text class="filter-option__name">{{item.label}}</text>
-              </button>
-            </view>
+            <text class="filter-help">可不限定</text>
           </view>
-
-          <view class="filter-group">
-            <text class="filter-label">问题深度</text>
-            <view class="depth-grid">
-              <button
-                class="filter-chip depth-chip {{item.active ? 'filter-chip--active' : ''}}"
-                wx:for="{{draftDepthOptions}}"
-                wx:key="value"
-                data-filter-key="depth"
-                data-value="{{item.value}}"
-                bindtap="onSelectDraftFilter"
-                aria-label="问题深度：{{item.label}}"
-              >{{item.label}}</button>
-            </view>
-          </view>
-
-          <view class="sensitive-setting">
-            <view class="sensitive-copy">
-              <text class="sensitive-title">允许敏感题</text>
-              <text class="sensitive-note">可能涉及边界、财务或未来决定</text>
-            </view>
-            <switch
-              checked="{{draftIncludeSensitive}}"
-              color="#173F2F"
-              bindchange="onSensitiveDraftChange"
-              aria-label="允许敏感题"
-            />
+          <view class="filter-option-grid filter-option-grid--compact">
+            <button
+              class="filter-option filter-option--compact {{item.active ? 'filter-option--active' : ''}}"
+              wx:for="{{draftValuesOptions}}"
+              wx:key="value"
+              data-filter-key="valuesQuestion"
+              data-value="{{item.value}}"
+              bindtap="onSelectDraftFilter"
+            >
+              <text class="filter-option__indicator"></text>
+              <text class="filter-option__name">{{item.label}}</text>
+            </button>
           </view>
         </view>
       </scroll-view>

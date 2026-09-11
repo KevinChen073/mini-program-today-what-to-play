@@ -145,6 +145,54 @@
   margin: 28rpx 4rpx 18rpx;
 }
 
+.scene-collection {
+  margin-top: 30rpx;
+}
+
+.scene-collection:first-of-type {
+  margin-top: 8rpx;
+}
+
+.scene-heading,
+.scene-heading__copy {
+  display: flex;
+  align-items: center;
+}
+
+.scene-heading {
+  margin: 0 4rpx 16rpx;
+  justify-content: space-between;
+}
+
+.scene-heading__index {
+  display: flex;
+  width: 40rpx;
+  height: 40rpx;
+  margin-right: 12rpx;
+  align-items: center;
+  justify-content: center;
+  border-radius: 12rpx;
+  background: #e7ddc7;
+  color: #8d663c;
+  font-family: "DIN Alternate", sans-serif;
+  font-size: 18rpx;
+  font-weight: 700;
+}
+
+.scene-heading__title {
+  color: #263a31;
+  font-family: "Songti SC", "STSong", serif;
+  font-size: 29rpx;
+  font-weight: 700;
+}
+
+.scene-heading__count {
+  color: #718078;
+  font-family: "DIN Alternate", sans-serif;
+  font-size: 20rpx;
+  font-weight: 700;
+}
+
 .legend {
   color: #687069;
   font-size: 20rpx;
@@ -360,6 +408,96 @@
   border-radius: 999rpx;
   color: #6d736d;
   font-size: 20rpx;
+}
+
+.preview-tag--values {
+  border-color: #cf9d75;
+  background: #f6e8dc;
+  color: #8a5532;
+}
+
+.preview-options {
+  margin-top: 26rpx;
+}
+
+.preview-option {
+  display: flex;
+  min-height: 76rpx;
+  margin-top: 12rpx;
+  padding: 14rpx 18rpx;
+  align-items: center;
+  border: 2rpx solid #d9d2c5;
+  border-radius: 18rpx;
+  background: rgba(255, 253, 247, 0.78);
+}
+
+.preview-option:first-child {
+  margin-top: 0;
+}
+
+.preview-option--correct {
+  border-color: #2f6a4d;
+  background: #e5eee8;
+}
+
+.preview-option__letter {
+  display: flex;
+  width: 42rpx;
+  height: 42rpx;
+  margin-right: 14rpx;
+  align-items: center;
+  justify-content: center;
+  flex: 0 0 auto;
+  border-radius: 50%;
+  background: #e9e1d3;
+  color: #735a3b;
+  font-family: "DIN Alternate", sans-serif;
+  font-size: 20rpx;
+  font-weight: 700;
+}
+
+.preview-option--correct .preview-option__letter {
+  background: #2f6a4d;
+  color: #ffffff;
+}
+
+.preview-option__text {
+  flex: 1;
+  color: #34453c;
+  font-size: 23rpx;
+  line-height: 1.45;
+}
+
+.preview-option__answer {
+  margin-left: 12rpx;
+  color: #2f6a4d;
+  font-size: 18rpx;
+  font-weight: 700;
+}
+
+.preview-explanation {
+  margin-top: 18rpx;
+  padding: 20rpx 22rpx;
+  border-radius: 18rpx;
+  background: #f0e7d8;
+}
+
+.preview-explanation__label,
+.preview-explanation__text {
+  display: block;
+}
+
+.preview-explanation__label {
+  color: #9a7145;
+  font-size: 18rpx;
+  font-weight: 700;
+}
+
+.preview-explanation__text {
+  margin-top: 8rpx;
+  color: #5f625d;
+  font-size: 22rpx;
+  line-height: 1.6;
 }
 
 .preview-answer {
