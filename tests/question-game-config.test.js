@@ -38,6 +38,7 @@ test('每个问答游戏都提供首页信息和按需帮助内容', () => {
   for (const game of QUESTION_GAMES) {
     assert.ok(game.title)
     assert.ok(game.shortDescription)
+    assert.ok(game.hostPrompt)
     assert.ok(game.helpTitle)
     assert.equal(game.helpSteps.length, 3)
     assert.match(game.route, new RegExp(`\\?game=${game.id}$`))

@@ -180,7 +180,9 @@
 }
 
 .help-button {
-  width: 70rpx;
+  width: 70rpx !important;
+  min-width: 70rpx;
+  flex: 0 0 70rpx;
   border-radius: 50%;
   font-family: Georgia, serif;
   font-size: 34rpx;
@@ -309,13 +311,51 @@
   color: #111111;
 }
 
+.host-mode-note {
+  display: flex;
+  min-height: 58rpx;
+  margin-top: 22rpx;
+  padding: 11rpx 16rpx;
+  align-items: center;
+  border: 2rpx solid currentColor;
+  border-radius: 999rpx;
+  font-size: 19rpx;
+  font-weight: 700;
+  line-height: 1.35;
+  opacity: 0.72;
+}
+
+.host-mode-note__icon {
+  margin-right: 12rpx;
+  font-size: 13rpx;
+}
+
+.game-page--black-gold .host-mode-note {
+  background: rgba(214, 173, 85, 0.08);
+  color: #efd792;
+}
+
+.game-page--pink .host-mode-note {
+  background: rgba(255, 255, 255, 0.54);
+  color: #9d4d66;
+}
+
+.game-page--blue .host-mode-note {
+  background: rgba(255, 255, 255, 0.58);
+  color: #16578f;
+}
+
+.game-page--black .host-mode-note {
+  color: #c8ff31;
+}
+
 .binary-answer {
-  margin-top: 34rpx;
+  margin-top: 22rpx;
   justify-content: center;
   gap: 28rpx;
 }
 
-.binary-answer__button {
+.binary-answer__cue {
   position: relative;
   display: flex;
   width: 260rpx !important;
@@ -328,7 +368,6 @@
   border: 0;
   border-radius: 50%;
   line-height: normal;
-  transition: transform 160ms ease, box-shadow 160ms ease;
 }
 
 .binary-answer__symbol,
@@ -361,39 +400,40 @@
   opacity: 0.68;
 }
 
-.game-page--black-gold .binary-answer__button--A {
+.binary-answer__caption {
+  margin-top: 10rpx;
+  font-size: 16rpx;
+  font-weight: 800;
+  letter-spacing: 2rpx;
+  opacity: 0.55;
+}
+
+.game-page--black-gold .binary-answer__cue--A {
   border: 3rpx solid #d6ad55;
   background: #d6ad55;
   color: #17120a;
-  box-shadow: 0 20rpx 48rpx rgba(199, 150, 54, 0.22);
 }
 
-.game-page--black-gold .binary-answer__button--B {
+.game-page--black-gold .binary-answer__cue--B {
   border: 3rpx solid rgba(214, 173, 85, 0.64);
   background: #17140f;
   color: #e8ce8a;
 }
 
-.game-page--pink .binary-answer__button--A {
+.game-page--pink .binary-answer__cue--A {
   background: #df7893;
   color: #ffffff;
-  box-shadow: 0 20rpx 50rpx rgba(193, 88, 118, 0.24);
 }
 
-.game-page--pink .binary-answer__button--B {
+.game-page--pink .binary-answer__cue--B {
   border: 3rpx solid #dfa2b3;
   background: rgba(255, 255, 255, 0.72);
   color: #a34d67;
 }
 
-.binary-answer__button--selected {
-  transform: translateY(-8rpx) scale(1.03);
-  box-shadow: 0 0 0 9rpx rgba(255, 255, 255, 0.36), 0 24rpx 50rpx rgba(0, 0, 0, 0.18) !important;
-}
-
 .versus-answer {
   position: relative;
-  margin-top: 34rpx;
+  margin-top: 22rpx;
   align-items: stretch;
   gap: 14rpx;
 }
@@ -409,7 +449,6 @@
   border-radius: 0;
   line-height: normal;
   text-align: left;
-  transition: transform 150ms ease;
 }
 
 .versus-card--A {
@@ -445,12 +484,6 @@
   opacity: 0.56;
 }
 
-.versus-card--selected {
-  border-color: #c8ff31;
-  transform: translateY(-8rpx);
-  box-shadow: 0 14rpx 0 #c8ff31;
-}
-
 .versus-badge {
   position: absolute;
   z-index: 2;
@@ -472,7 +505,7 @@
 }
 
 .trivia-answer {
-  margin-top: 32rpx;
+  margin-top: 20rpx;
 }
 
 .trivia-options {
@@ -495,10 +528,6 @@
   color: #164b83;
   line-height: normal;
   text-align: left;
-}
-
-.trivia-option[disabled] {
-  opacity: 1;
 }
 
 .trivia-option__letter {
@@ -531,12 +560,6 @@
   font-weight: 800;
 }
 
-.trivia-option--selected {
-  border-color: #145b9e;
-  background: #cfe6ff;
-  box-shadow: inset 0 0 0 3rpx #145b9e;
-}
-
 .trivia-option--correct {
   border-color: #25805d;
   background: #dff4e9;
@@ -545,16 +568,6 @@
 
 .trivia-option--correct .trivia-option__letter {
   background: #25805d;
-}
-
-.trivia-option--wrong {
-  border-color: #bf5a5a;
-  background: #ffe5e5;
-  color: #8a3535;
-}
-
-.trivia-option--wrong .trivia-option__letter {
-  background: #b64c4c;
 }
 
 .reveal-button {
@@ -627,10 +640,6 @@
   color: #4f6680;
   font-size: 21rpx;
   line-height: 1.58;
-}
-
-.answer-pressed {
-  transform: translateY(3rpx) scale(0.985);
 }
 
 .collection-toast {
@@ -836,13 +845,14 @@
 
 .help-sheet__close {
   display: flex;
-  width: 66rpx;
+  width: 66rpx !important;
+  min-width: 66rpx;
   height: 66rpx;
   margin: 0;
   padding: 0;
   align-items: center;
   justify-content: center;
-  flex: 0 0 auto;
+  flex: 0 0 66rpx;
   border-radius: 50%;
   background: rgba(90, 77, 55, 0.1);
   color: inherit;
@@ -961,8 +971,6 @@
 }
 
 @media (prefers-reduced-motion: reduce) {
-  .binary-answer__button,
-  .versus-card,
   .collection-toast,
   .help-backdrop,
   .help-sheet {

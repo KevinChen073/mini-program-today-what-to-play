@@ -16,10 +16,10 @@ const ANSWER_TYPE_LABELS = Object.freeze({
 })
 
 const ANSWER_TYPE_PROMPTS = Object.freeze({
-  YES_NO: '选一个答案，也可以说说为什么',
-  A_OR_B: '一起亮出选择，看看你们有没有默契',
-  YES_NO_DISCUSS: '选择最接近你的态度，再听听彼此',
-  MULTIPLE_CHOICE_4: '先选一个答案，再查看正确答案与解释'
+  YES_NO: '大家现场回答是或否，也可以说说为什么',
+  A_OR_B: '大家同时亮出 A 或 B，看看有没有默契',
+  YES_NO_DISCUSS: '现场说出最接近你的态度，再听听彼此',
+  MULTIPLE_CHOICE_4: '大家先现场作答，再由主持人揭晓'
 })
 
 function filterQuestions(filters) {

@@ -4,6 +4,7 @@ const {
   filterQuestions,
   createAnswerState,
   getNextQuestion,
+  getRandomQuestion,
   getRandomUnseenQuestion
 } = require('../../utils/yes-no-game')
 const {
@@ -27,18 +28,36 @@ function getGameQuestions(game) {
   return filterQuestions({ scene: game.scene })
 }
 
-function createInteractionAnswerState(question, game, selectedOption = '', revealAnswer = false) {
-  const answerState = createAnswerState(question, selectedOption, revealAnswer)
+function createInteractionAnswerState(question, game, revealAnswer = false) {
+  const answerState = createAnswerState(question, '')
   const answerOptions = game.interaction === 'trivia'
     ? answerState.options
     : answerState.options.slice(0, 2)
+  const answerRevealed = Boolean(game.interaction === 'trivia' && revealAnswer)
+  const visibleOptions = answerOptions.map((option, index) => ({
+    ...option,
+    shortLabel: index === 0 ? '是' : '否',
+    stateClass: answerRevealed && option.value === question.correct_option
+      ? 'correct'
+      : 'idle',
+    selected: false
+  }))
+  const correctOption = visibleOptions.find((option) => option.value === question.correct_option)
 
   return {
     ...answerState,
-    answerOptions: answerOptions.map((option, index) => ({
-      ...option,
-      shortLabel: index === 0 ? '是' : '否'
-    }))
+    options: game.interaction === 'trivia' ? visibleOptions : answerState.options,
+    answerOptions: visibleOptions,
+    selectedOption: '',
+    answerRevealed,
+    answerFeedback: answerRevealed
+      ? {
+          title: '答案揭晓',
+          correctOption: question.correct_option,
+          correctText: correctOption ? correctOption.text : '',
+          explanation: question.explanation
+        }
+      : null
   }
 }
 
@@ -60,11 +79,15 @@ function presentQuestion(question, questions, game) {
   }
 }
 
-function createGameState(gameId, preferredQuestionId) {
+function createGameState(gameId, preferredQuestionId, randomSource) {
   const game = getQuestionGame(gameId)
   const questions = getGameQuestions(game)
   const preferredQuestion = questions.find((question) => question.id === preferredQuestionId)
-  const currentQuestion = preferredQuestion || questions[0] || null
+  const currentQuestion = preferredQuestion || (
+    randomSource
+      ? getRandomQuestion(questions, null, randomSource)
+      : questions[0]
+  ) || null
 
   return {
     game,
@@ -87,7 +110,7 @@ Page({
   },
 
   onLoad(options = {}) {
-    const gameState = createGameState(options.game)
+    const gameState = createGameState(options.game, '', Math.random)
 
     this.setData({
       ...gameState,
@@ -186,38 +209,12 @@ Page({
 
   onHelpContentTap() {},
 
-  onSelectAnswer(event) {
-    const currentQuestion = this.data.currentQuestion
-    const requestedOption = event.currentTarget.dataset.option
-    const visibleOptions = currentQuestion && currentQuestion.answerOptions
-
-    if (
-      !currentQuestion ||
-      currentQuestion.answerRevealed ||
-      !visibleOptions.some((option) => option.value === requestedOption)
-    ) {
-      return
-    }
-
-    this.setData({
-      currentQuestion: {
-        ...currentQuestion,
-        ...createInteractionAnswerState(
-          currentQuestion,
-          this.data.game,
-          requestedOption
-        )
-      }
-    })
-  },
-
   onRevealAnswer() {
     const currentQuestion = this.data.currentQuestion
 
     if (
       !currentQuestion ||
       this.data.game.interaction !== 'trivia' ||
-      !currentQuestion.selectedOption ||
       currentQuestion.answerRevealed
     ) {
       return
@@ -229,7 +226,6 @@ Page({
         ...createInteractionAnswerState(
           currentQuestion,
           this.data.game,
-          currentQuestion.selectedOption,
           true
         )
       }

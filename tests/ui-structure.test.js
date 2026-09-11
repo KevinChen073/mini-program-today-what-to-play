@@ -32,6 +32,9 @@ test('答案区分别提供是与否图形、A VS B 双卡和百科揭晓', () =
   assert.ok(template.includes('class="trivia-option'))
   assert.ok(template.includes('bindtap="onRevealAnswer"'))
   assert.ok(template.includes('揭晓谜底'))
+  assert.ok(template.includes('class="host-mode-note"'))
+  assert.equal(template.includes('bindtap="onSelectAnswer"'), false)
+  assert.equal(template.includes('data-option="{{item.value}}"'), false)
 })
 
 test('帮助层承载玩法说明与酒精安全提示', () => {
@@ -71,6 +74,8 @@ test('关键按钮的文字居中且装饰箭头不参与居中计算', () => {
   assert.match(questionStyles, /\.next-button__arrow\s*\{[^}]*position:\s*absolute;[^}]*right:/s)
   assert.match(questionStyles, /\.reveal-button\s*\{[^}]*display:\s*flex;[^}]*align-items:\s*center;[^}]*justify-content:\s*center;/s)
   assert.match(questionStyles, /\.help-sheet__start\s*\{[^}]*display:\s*flex;[^}]*align-items:\s*center;[^}]*justify-content:\s*center;/s)
+  assert.match(questionStyles, /\.help-button\s*\{[^}]*width:\s*70rpx\s*!important;[^}]*min-width:\s*70rpx;[^}]*flex:\s*0\s+0\s+70rpx;/s)
+  assert.match(questionStyles, /\.help-sheet__close\s*\{[^}]*width:\s*66rpx\s*!important;[^}]*min-width:\s*66rpx;[^}]*flex:\s*0\s+0\s+66rpx;/s)
   assert.match(oldManStyles, /\.restart-button\s*\{[^}]*position:\s*relative;[^}]*justify-content:\s*center;/s)
   assert.match(oldManStyles, /\.restart-button__arrow\s*\{[^}]*position:\s*absolute;[^}]*right:/s)
 })

@@ -18,7 +18,7 @@ function loadPageDefinition() {
   return pageDefinition
 }
 
-function createPageInstance(gameId = 'quick', storedSeenIds = []) {
+function createPageInstance(gameId = 'quick', storedSeenIds = [], randomValue = 0) {
   const definition = loadPageDefinition()
   const storage = {
     [STORAGE_KEY]: structuredClone(storedSeenIds)
@@ -62,16 +62,16 @@ function createPageInstance(gameId = 'quick', storedSeenIds = []) {
     }
   }
 
-  instance.onLoad({ game: gameId })
-  return instance
-}
+  const originalRandom = Math.random
+  Math.random = () => randomValue
 
-function selectAnswer(page, option) {
-  page.onSelectAnswer({
-    currentTarget: {
-      dataset: { option }
-    }
-  })
+  try {
+    instance.onLoad({ game: gameId })
+  } finally {
+    Math.random = originalRandom
+  }
+
+  return instance
 }
 
 test('四个入口会锁定各自的 75 题场景与界面主题', () => {
@@ -92,6 +92,24 @@ test('四个入口会锁定各自的 75 题场景与界面主题', () => {
     assert.equal(page.data.questionCount, 75)
     assert.equal(page.data.currentQuestion.id, questionId)
     assert.equal(page.navigationTitles.at(-1).title, page.data.game.title)
+  }
+})
+
+test('每次进入游戏会在当前 75 道题中随机展示一题', () => {
+  const expectedLastQuestions = [
+    ['drinking', 'Q075'],
+    ['relationship', 'Q225'],
+    ['trivia', 'Q300'],
+    ['quick', 'Q150']
+  ]
+
+  for (const [gameId, questionId] of expectedLastQuestions) {
+    const firstEntry = createPageInstance(gameId, [], 0)
+    const lastEntry = createPageInstance(gameId, [], 0.999999)
+
+    assert.notEqual(firstEntry.data.currentQuestion.id, lastEntry.data.currentQuestion.id)
+    assert.equal(lastEntry.data.currentQuestion.id, questionId)
+    assert.equal(lastEntry.data.currentQuestion.scene, lastEntry.data.game.scene)
   }
 })
 
@@ -132,7 +150,7 @@ test('喝酒和情侣聊天只呈现是与否两个答案', () => {
   assert.equal(relationship.data.currentQuestion.answerOptions.length, 2)
 })
 
-test('快问快答呈现 A VS B 双卡并允许重新选择', () => {
+test('快问快答呈现 A VS B 主持卡但不在手机上记录选择', () => {
   const page = createPageInstance('quick')
 
   assert.deepEqual(
@@ -140,48 +158,27 @@ test('快问快答呈现 A VS B 双卡并允许重新选择', () => {
     ['A', 'B']
   )
 
-  selectAnswer(page, 'A')
-  assert.equal(page.data.currentQuestion.selectedOption, 'A')
-  selectAnswer(page, 'B')
-  assert.equal(page.data.currentQuestion.selectedOption, 'B')
+  assert.equal(page.onSelectAnswer, undefined)
+  assert.equal(page.data.currentQuestion.selectedOption, '')
   assert.equal(page.data.currentQuestion.answerRevealed, false)
 })
 
-test('百科问答先选择再手动揭晓，揭晓后锁定本题', () => {
+test('百科问答由主持人直接揭晓，不需要先在手机上选择', () => {
   const page = createPageInstance('trivia')
 
   assert.equal(page.data.currentQuestion.answerOptions.length, 4)
-  selectAnswer(page, 'B')
-  assert.equal(page.data.currentQuestion.selectedOption, 'B')
-  assert.equal(page.data.currentQuestion.answerRevealed, false)
-  assert.equal(page.data.currentQuestion.answerFeedback, null)
-
-  selectAnswer(page, 'A')
-  assert.equal(page.data.currentQuestion.selectedOption, 'A')
   page.onRevealAnswer()
 
-  const revealedQuestion = structuredClone(page.data.currentQuestion)
-  assert.equal(revealedQuestion.answerRevealed, true)
-  assert.equal(revealedQuestion.answerFeedback.isCorrect, true)
-  assert.ok(revealedQuestion.answerFeedback.explanation.length > 0)
-
-  selectAnswer(page, 'B')
-  assert.deepEqual(page.data.currentQuestion, revealedQuestion)
+  assert.equal(page.data.currentQuestion.answerRevealed, true)
+  assert.equal(page.data.currentQuestion.selectedOption, '')
+  assert.equal(page.data.currentQuestion.answerFeedback.title, '答案揭晓')
+  assert.equal(page.data.currentQuestion.answerFeedback.correctOption, 'A')
+  assert.ok(page.data.currentQuestion.answerFeedback.explanation.length > 0)
 })
 
-test('没有选择百科答案时不能提前揭晓', () => {
-  const page = createPageInstance('trivia')
-
-  page.onRevealAnswer()
-
-  assert.equal(page.data.currentQuestion.answerRevealed, false)
-  assert.equal(page.data.currentQuestion.answerFeedback, null)
-})
-
-test('下一题保持当前游戏并清空上一题选择', () => {
+test('下一题保持当前游戏并继续保持主持人展示状态', () => {
   const page = createPageInstance('relationship')
 
-  selectAnswer(page, 'A')
   page.onNextQuestion()
 
   assert.equal(page.data.currentQuestion.id, 'Q152')

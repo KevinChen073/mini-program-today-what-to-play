@@ -36,67 +36,62 @@
       </view>
     </view>
 
-    <view wx:if="{{game.interaction === 'binary'}}" class="binary-answer" aria-label="请选择是或否">
-      <button
-        class="binary-answer__button binary-answer__button--{{item.value}} {{item.selected ? 'binary-answer__button--selected' : ''}}"
+    <view class="host-mode-note">
+      <text class="host-mode-note__icon">●</text>
+      <text>{{game.hostPrompt}}</text>
+    </view>
+
+    <view wx:if="{{game.interaction === 'binary'}}" class="binary-answer" aria-label="现场回答是或否">
+      <view
+        class="binary-answer__cue binary-answer__cue--{{item.value}}"
         wx:for="{{currentQuestion.answerOptions}}"
         wx:key="value"
-        data-option="{{item.value}}"
-        bindtap="onSelectAnswer"
-        hover-class="answer-pressed"
-        aria-label="{{item.shortLabel}}，{{item.text}}"
+        aria-label="现场回答{{item.shortLabel}}"
       >
         <text class="binary-answer__symbol">{{item.value === 'A' ? '✓' : '×'}}</text>
         <text class="binary-answer__label">{{item.shortLabel}}</text>
         <text wx:if="{{item.text !== item.shortLabel}}" class="binary-answer__copy">{{item.text}}</text>
-      </button>
+        <text class="binary-answer__caption">现场回答</text>
+      </view>
     </view>
 
-    <view wx:elif="{{game.interaction === 'versus'}}" class="versus-answer" aria-label="请选择 A 或 B">
-      <button
-        class="versus-card versus-card--{{item.value}} {{item.selected ? 'versus-card--selected' : ''}}"
+    <view wx:elif="{{game.interaction === 'versus'}}" class="versus-answer" aria-label="现场选择 A 或 B">
+      <view
+        class="versus-card versus-card--{{item.value}}"
         wx:for="{{currentQuestion.answerOptions}}"
         wx:key="value"
-        data-option="{{item.value}}"
-        bindtap="onSelectAnswer"
-        hover-class="answer-pressed"
-        aria-label="选项 {{item.value}}，{{item.text}}"
+        aria-label="现场选项 {{item.value}}，{{item.text}}"
       >
         <text class="versus-card__letter">{{item.value}}</text>
         <text class="versus-card__text">{{item.text}}</text>
-        <text class="versus-card__pick">{{item.selected ? '已选择' : '选这边'}}</text>
-      </button>
+        <text class="versus-card__pick">现场亮出 {{item.value}}</text>
+      </view>
       <view class="versus-badge" aria-hidden="true">VS</view>
     </view>
 
     <view wx:elif="{{game.interaction === 'trivia'}}" class="trivia-answer">
       <view class="trivia-options" aria-label="百科题选项">
-        <button
+        <view
           class="trivia-option trivia-option--{{item.stateClass}}"
           wx:for="{{currentQuestion.answerOptions}}"
           wx:key="value"
-          data-option="{{item.value}}"
-          bindtap="onSelectAnswer"
-          disabled="{{currentQuestion.answerRevealed}}"
-          hover-class="answer-pressed"
-          aria-label="选项 {{item.value}}，{{item.text}}"
+          aria-label="现场选项 {{item.value}}，{{item.text}}"
         >
           <text class="trivia-option__letter">{{item.value}}</text>
           <text class="trivia-option__text">{{item.text}}</text>
           <text wx:if="{{item.stateClass === 'correct'}}" class="trivia-option__state">正确</text>
-          <text wx:if="{{item.stateClass === 'wrong'}}" class="trivia-option__state">你的答案</text>
-        </button>
+        </view>
       </view>
 
       <button
-        class="reveal-button {{currentQuestion.selectedOption ? 'reveal-button--ready' : ''}}"
+        class="reveal-button {{!currentQuestion.answerRevealed ? 'reveal-button--ready' : ''}}"
         bindtap="onRevealAnswer"
-        disabled="{{!currentQuestion.selectedOption || currentQuestion.answerRevealed}}"
+        disabled="{{currentQuestion.answerRevealed}}"
       >{{currentQuestion.answerRevealed ? '谜底已揭晓' : '揭晓谜底'}}</button>
 
       <view wx:if="{{currentQuestion.answerFeedback}}" class="answer-reveal" aria-live="polite">
         <view class="answer-reveal__heading">
-          <text class="answer-reveal__mark">{{currentQuestion.answerFeedback.isCorrect ? '✓' : 'i'}}</text>
+          <text class="answer-reveal__mark">✓</text>
           <text>{{currentQuestion.answerFeedback.title}}</text>
         </view>
         <text class="answer-reveal__correct">正确答案 {{currentQuestion.answerFeedback.correctOption}} · {{currentQuestion.answerFeedback.correctText}}</text>
