@@ -23,3 +23,11 @@ test('联机入口会直接说明当前尚未开放', () => {
   assert.ok(template.includes('class="mode-soon"'))
   assert.ok(template.includes('即将开放'))
 })
+
+test('首页使用完整宽度的卡牌舞台和明确的开始入口', () => {
+  const template = readProjectFile('pages/index/index.wxml')
+
+  assert.ok(template.includes('class="deck-stage"'))
+  assert.ok(template.includes('class="featured-cta"'))
+  assert.ok(template.includes('抽一张，开始聊'))
+})

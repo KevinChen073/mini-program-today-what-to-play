@@ -1,66 +1,93 @@
 <view class="home-shell">
   <view class="home-hero">
     <view class="brand-row">
-      <text class="brand-mark">PLAY</text>
-      <text class="eyebrow">两个人的小游戏</text>
+      <text class="brand-mark">TWO OF US</text>
+      <view class="brand-line"></view>
+      <text class="eyebrow">两个人的游戏牌桌</text>
     </view>
-    <text class="home-title" aria-role="heading" aria-level="1">选一个，开始玩</text>
-    <text class="home-subtitle">不需要准备道具。先从“是与否”开始，用一个问题打开今天的聊天。</text>
+    <text class="home-title" aria-role="heading" aria-level="1">抽一张，认真聊会儿</text>
+    <text class="home-subtitle">不用准备道具，也不需要标准答案。把手机放在两个人中间，就可以开始。</text>
   </view>
 
   <view class="section-heading">
-    <text class="section-title" aria-role="heading" aria-level="2">现在可以玩</text>
-    <text class="section-count">1 个游戏</text>
+    <view>
+      <text class="section-kicker">TONIGHT'S PICK</text>
+      <text class="section-title" aria-role="heading" aria-level="2">今晚先玩这个</text>
+    </view>
+    <text class="section-count">01 / 04</text>
   </view>
 
-  <button
-    class="featured-game"
-    data-game-id="{{featuredGame.id}}"
-    bindtap="onOpenGame"
-    hover-class="featured-game--pressed"
-    aria-label="进入是与否游戏"
-  >
-    <view class="featured-topline">
-      <text class="featured-index">01</text>
-      <text class="ready-badge">可以开始</text>
-    </view>
-    <text class="featured-category">{{featuredGame.category}}</text>
-    <text class="featured-title">{{featuredGame.title}}</text>
-    <text class="featured-description">{{featuredGame.description}}</text>
-
-    <view class="featured-meta">
-      <text>{{featuredGame.players}}</text>
-      <text class="meta-dot">·</text>
-      <text>{{featuredGame.duration}}</text>
-      <text class="featured-action">进入游戏 →</text>
-    </view>
-  </button>
-
-  <view class="section-heading section-heading--more">
-    <text class="section-title" aria-role="heading" aria-level="2">更多游戏</text>
-    <text class="section-note">陆续加入</text>
-  </view>
-
-  <view class="upcoming-list">
+  <view class="deck-stage">
+    <view class="deck-layer deck-layer--back"></view>
+    <view class="deck-layer deck-layer--middle"></view>
     <button
-      class="upcoming-game"
-      wx:for="{{upcomingGames}}"
-      wx:key="id"
-      data-game-id="{{item.id}}"
+      class="featured-game"
+      data-game-id="{{featuredGame.id}}"
       bindtap="onOpenGame"
-      hover-class="upcoming-game--pressed"
-      aria-label="{{item.title}}，即将开放"
+      hover-class="featured-game--pressed"
+      aria-label="进入是与否游戏"
     >
-      <view class="upcoming-copy">
-        <text class="upcoming-title">{{item.title}}</text>
-        <text class="upcoming-category">{{item.category}} · {{item.players}}</text>
+      <view class="featured-topline">
+        <view class="featured-index-wrap">
+          <text class="featured-index">01</text>
+          <text class="featured-category">{{featuredGame.category}}</text>
+        </view>
+        <text class="ready-badge">现在可玩</text>
       </view>
-      <text class="soon-badge">即将开放</text>
+
+      <view class="featured-body">
+        <text class="featured-title">{{featuredGame.title}}</text>
+        <text class="featured-description">{{featuredGame.description}}</text>
+      </view>
+
+      <view class="featured-footer">
+        <view class="featured-meta">
+          <text>{{featuredGame.players}}</text>
+          <text class="meta-dot">·</text>
+          <text>{{featuredGame.duration}}</text>
+        </view>
+        <view class="featured-cta">
+          <text>抽一张，开始聊</text>
+          <text class="featured-cta__arrow">→</text>
+        </view>
+      </view>
     </button>
   </view>
 
+  <view class="section-heading section-heading--more">
+    <view>
+      <text class="section-kicker">NEXT DECKS</text>
+      <text class="section-title" aria-role="heading" aria-level="2">牌桌还会继续长大</text>
+    </view>
+    <text class="section-note">横滑看看</text>
+  </view>
+
+  <scroll-view class="upcoming-scroll" scroll-x enhanced show-scrollbar="{{false}}">
+    <view class="upcoming-list">
+      <button
+        class="upcoming-game"
+        wx:for="{{upcomingGames}}"
+        wx:key="id"
+        data-game-id="{{item.id}}"
+        bindtap="onOpenGame"
+        hover-class="upcoming-game--pressed"
+        aria-label="{{item.title}}，即将开放"
+      >
+        <view class="upcoming-topline">
+          <text class="upcoming-index">0{{index + 2}}</text>
+          <text class="soon-badge">待解锁</text>
+        </view>
+        <view class="upcoming-copy">
+          <text class="upcoming-title">{{item.title}}</text>
+          <text class="upcoming-category">{{item.category}}</text>
+        </view>
+        <text class="upcoming-players">{{item.players}} · 即将开放</text>
+      </button>
+    </view>
+  </scroll-view>
+
   <view class="local-note">
     <text class="local-note__mark">✓</text>
-    <text class="local-note__text">题目保存在本机，不记录你们的回答。</text>
+    <text class="local-note__text">题目和收集进度留在本机，不记录你们的回答。</text>
   </view>
 </view>
