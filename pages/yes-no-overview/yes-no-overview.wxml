@@ -1,0 +1,55 @@
+<view class="overview-shell">
+  <view class="overview-intro">
+    <text class="overview-kicker">是与否 · 题目收集</text>
+    <text class="overview-title" aria-role="heading" aria-level="1">题库总览</text>
+    <text class="overview-subtitle">抽中过的题目会自动变绿并打钩，不需要手动标记。</text>
+  </view>
+
+  <view class="progress-card" aria-label="已看 {{seenCount}} 道，共 {{totalCount}} 道">
+    <view class="progress-heading">
+      <view>
+        <text class="progress-label">已看题目</text>
+        <text class="progress-hint">本机进度</text>
+      </view>
+      <view class="progress-count">
+        <text class="progress-count__seen">{{seenCount}}</text>
+        <text class="progress-count__total"> / {{totalCount}}</text>
+      </view>
+    </view>
+    <progress
+      class="progress-bar"
+      percent="{{seenPercent}}"
+      stroke-width="8"
+      activeColor="#245A43"
+      backgroundColor="#E3E7E2"
+    />
+  </view>
+
+  <view class="legend" aria-label="题目状态说明">
+    <view class="legend-item">
+      <view class="legend-swatch legend-swatch--seen"><text>✓</text></view>
+      <text>已看</text>
+    </view>
+    <view class="legend-item">
+      <view class="legend-swatch"></view>
+      <text>未看</text>
+    </view>
+  </view>
+
+  <view class="number-grid" aria-label="全部题目编号">
+    <view
+      class="number-card {{item.seen ? 'number-card--seen' : ''}}"
+      wx:for="{{cards}}"
+      wx:key="id"
+      aria-label="{{item.ariaLabel}}"
+    >
+      <text wx:if="{{item.seen}}" class="number-card__check" aria-hidden="true">✓</text>
+      <text class="number-card__number">{{item.number}}</text>
+    </view>
+  </view>
+
+  <view class="local-note">
+    <text class="local-note__mark">✓</text>
+    <text>进度仅保存在当前微信设备，清除小程序数据后会重新开始。</text>
+  </view>
+</view>

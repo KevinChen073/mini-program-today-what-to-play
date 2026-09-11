@@ -1,7 +1,8 @@
 {
   "pages": [
     "pages/index/index",
-    "pages/yes-no/yes-no"
+    "pages/yes-no/yes-no",
+    "pages/yes-no-overview/yes-no-overview"
   ],
   "window": {
     "navigationBarBackgroundColor": "#F4F5F2",
