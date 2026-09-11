@@ -3,7 +3,7 @@ const {
   DEFAULT_FILTERS,
   filterQuestions,
   getNextQuestion,
-  getRandomQuestion
+  getRandomUnseenQuestion
 } = require('../../utils/yes-no-game')
 const {
   SEEN_STORAGE_KEY,
@@ -48,6 +48,24 @@ function presentQuestion(question, questions) {
   }
 }
 
+function createFilterSummary(filters) {
+  const modeName = filters.mode === 'ALL'
+    ? '全部玩法'
+    : QUESTION_BANK.modes[filters.mode]
+  const stageName = QUESTION_BANK.relationship_stages[filters.stage]
+  const topicName = filters.topic === 'ALL'
+    ? '全部主题'
+    : QUESTION_BANK.topics[filters.topic]
+  const depthName = filters.depth === 'ALL'
+    ? '全部深度'
+    : QUESTION_BANK.depth_levels[filters.depth]
+
+  return {
+    filterSummary: `${modeName} · ${stageName}`,
+    filterDetail: `${topicName} · ${depthName}${filters.includeSensitive ? ' · 含敏感题' : ''}`
+  }
+}
+
 function createQuestionState(filters, preferredQuestionId) {
   const questions = filterQuestions(filters)
   const preferredQuestion = questions.find((question) => question.id === preferredQuestionId)
@@ -56,6 +74,7 @@ function createQuestionState(filters, preferredQuestionId) {
   return {
     questionCount: questions.length,
     currentQuestion: presentQuestion(currentQuestion, questions),
+    ...createFilterSummary(filters),
     modeOptions: createOptions(QUESTION_BANK.modes, filters.mode, '全部玩法'),
     stageOptions: createOptions(QUESTION_BANK.relationship_stages, filters.stage, '全部阶段'),
     topicOptions: createOptions(QUESTION_BANK.topics, filters.topic, '全部主题'),
@@ -69,7 +88,9 @@ const initialProgress = createProgressSummary(QUESTION_BANK.questions, [])
 Page({
   data: {
     gameMode: 'solo',
+    showFilterSheet: false,
     showAdvancedFilters: false,
+    showCollectionFeedback: false,
     selectedMode: DEFAULT_FILTERS.mode,
     selectedStage: DEFAULT_FILTERS.stage,
     selectedTopic: DEFAULT_FILTERS.topic,
@@ -86,6 +107,12 @@ Page({
     this.recordQuestionSeen(this.data.currentQuestion)
   },
 
+  onUnload() {
+    if (this.collectionFeedbackTimer) {
+      clearTimeout(this.collectionFeedbackTimer)
+    }
+  },
+
   readSeenQuestionIds() {
     try {
       return sanitizeSeenQuestionIds(wx.getStorageSync(SEEN_STORAGE_KEY))
@@ -96,11 +123,15 @@ Page({
 
   recordQuestionSeen(question) {
     const currentSeenIds = this.seenQuestionIds || this.readSeenQuestionIds()
+    const wasSeen = Boolean(question && currentSeenIds.includes(question.id))
     const seenQuestionIds = markQuestionSeen(
       currentSeenIds,
       question && question.id
     )
     const progress = createProgressSummary(QUESTION_BANK.questions, seenQuestionIds)
+    const isNewQuestion = Boolean(
+      question && !wasSeen && seenQuestionIds.includes(question.id)
+    )
 
     this.seenQuestionIds = seenQuestionIds
 
@@ -110,11 +141,35 @@ Page({
       // 存储不可用时仍更新本次打开期间的进度。
     }
 
-    this.setData({
+    const progressState = {
       seenCount: progress.seenCount,
       seenPercent: progress.percent,
       totalQuestionCount: progress.totalCount
-    })
+    }
+
+    if (isNewQuestion) {
+      progressState.showCollectionFeedback = true
+    }
+
+    this.setData(progressState)
+
+    if (isNewQuestion) {
+      this.scheduleCollectionFeedbackHide()
+    }
+  },
+
+  scheduleCollectionFeedbackHide() {
+    if (this.collectionFeedbackTimer) {
+      clearTimeout(this.collectionFeedbackTimer)
+    }
+
+    this.collectionFeedbackTimer = setTimeout(() => {
+      this.setData({ showCollectionFeedback: false })
+    }, 1400)
+
+    if (this.collectionFeedbackTimer && this.collectionFeedbackTimer.unref) {
+      this.collectionFeedbackTimer.unref()
+    }
   },
 
   getFilters() {
@@ -145,13 +200,30 @@ Page({
     const gameMode = event.currentTarget.dataset.mode
 
     if (gameMode === 'solo' || gameMode === 'online') {
-      this.setData({ gameMode })
+      this.setData({
+        gameMode,
+        showFilterSheet: gameMode === 'solo' && this.data.showFilterSheet
+      })
     }
   },
 
   onBackToSolo() {
     this.setData({ gameMode: 'solo' })
   },
+
+  onOpenFilterSheet() {
+    this.setData({ showFilterSheet: true })
+  },
+
+  onCloseFilterSheet() {
+    this.setData({ showFilterSheet: false })
+  },
+
+  onConfirmFilters() {
+    this.setData({ showFilterSheet: false })
+  },
+
+  onFilterSheetContentTap() {},
 
   onSelectFilter(event) {
     const filterKey = event.currentTarget.dataset.filterKey
@@ -194,10 +266,15 @@ Page({
   },
 
   onRandomQuestion() {
+    this.onDrawUnseenQuestion()
+  },
+
+  onDrawUnseenQuestion() {
     const questions = filterQuestions(this.getFilters())
-    const randomQuestion = getRandomQuestion(
+    const randomQuestion = getRandomUnseenQuestion(
       questions,
-      this.data.currentQuestion && this.data.currentQuestion.id
+      this.data.currentQuestion && this.data.currentQuestion.id,
+      this.seenQuestionIds || this.readSeenQuestionIds()
     )
 
     const currentQuestion = presentQuestion(randomQuestion, questions)
