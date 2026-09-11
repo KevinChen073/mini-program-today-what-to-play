@@ -5,10 +5,10 @@
     "pages/yes-no-overview/yes-no-overview"
   ],
   "window": {
-    "navigationBarBackgroundColor": "#F4F5F2",
+    "navigationBarBackgroundColor": "#F6F1E5",
     "navigationBarTextStyle": "black",
     "navigationBarTitleText": "游戏推荐器",
-    "backgroundColor": "#F4F5F2",
+    "backgroundColor": "#F6F1E5",
     "backgroundTextStyle": "light"
   },
   "style": "v2",
