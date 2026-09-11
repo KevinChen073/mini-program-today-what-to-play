@@ -16,10 +16,29 @@ function loadPageDefinition() {
   return pageDefinition
 }
 
-function createPageInstance() {
+function createPageInstance(storedSeenIds = []) {
   const definition = loadPageDefinition()
+  const storage = {
+    yesNoSeenQuestionIdsV1: structuredClone(storedSeenIds)
+  }
+  const navigations = []
+
+  global.wx = {
+    getStorageSync(key) {
+      return structuredClone(storage[key])
+    },
+    setStorageSync(key, value) {
+      storage[key] = structuredClone(value)
+    },
+    navigateTo(options) {
+      navigations.push(options)
+    }
+  }
+
   const instance = {
     data: structuredClone(definition.data),
+    storage,
+    navigations,
     setData(update) {
       Object.assign(this.data, update)
     }
@@ -98,4 +117,54 @@ test('可以在单机和联机入口之间切换', () => {
 
   page.onBackToSolo()
   assert.equal(page.data.gameMode, 'solo')
+})
+
+test('进入游戏时会恢复旧记录并把当前题标记为已看', () => {
+  const page = createPageInstance(['Q003', 'missing'])
+
+  page.onLoad()
+
+  assert.deepEqual(page.storage.yesNoSeenQuestionIdsV1, ['Q001', 'Q003'])
+  assert.equal(page.data.seenCount, 2)
+  assert.equal(page.data.totalQuestionCount, 65)
+  assert.equal(page.data.seenPercent, 3)
+})
+
+test('下一题、随机题和筛选后的首题都会被记录', () => {
+  const originalRandom = Math.random
+  const page = createPageInstance()
+
+  page.onLoad()
+  page.onNextQuestion()
+  try {
+    Math.random = () => 0.999999
+    page.onRandomQuestion()
+  } finally {
+    Math.random = originalRandom
+  }
+  const randomQuestionId = page.data.currentQuestion.id
+  page.onSelectFilter({
+    currentTarget: {
+      dataset: {
+        filterKey: 'mode',
+        value: 'NEVER'
+      }
+    }
+  })
+
+  assert.ok(page.storage.yesNoSeenQuestionIdsV1.includes('Q001'))
+  assert.ok(page.storage.yesNoSeenQuestionIdsV1.includes('Q002'))
+  assert.ok(page.storage.yesNoSeenQuestionIdsV1.includes(randomQuestionId))
+  assert.ok(page.storage.yesNoSeenQuestionIdsV1.includes('Q056'))
+  assert.equal(page.data.seenCount, 4)
+})
+
+test('可以从游戏页打开题库总览', () => {
+  const page = createPageInstance()
+
+  page.onOpenQuestionOverview()
+
+  assert.deepEqual(page.navigations, [{
+    url: '/pages/yes-no-overview/yes-no-overview'
+  }])
 })

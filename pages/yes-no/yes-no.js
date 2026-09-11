@@ -5,6 +5,12 @@ const {
   getNextQuestion,
   getRandomQuestion
 } = require('../../utils/yes-no-game')
+const {
+  SEEN_STORAGE_KEY,
+  sanitizeSeenQuestionIds,
+  markQuestionSeen,
+  createProgressSummary
+} = require('../../utils/yes-no-progress')
 
 const FILTER_KEYS = ['mode', 'stage', 'topic', 'depth']
 
@@ -58,6 +64,7 @@ function createQuestionState(filters, preferredQuestionId) {
 }
 
 const initialState = createQuestionState(DEFAULT_FILTERS)
+const initialProgress = createProgressSummary(QUESTION_BANK.questions, [])
 
 Page({
   data: {
@@ -68,7 +75,46 @@ Page({
     selectedTopic: DEFAULT_FILTERS.topic,
     selectedDepth: DEFAULT_FILTERS.depth,
     includeSensitive: DEFAULT_FILTERS.includeSensitive,
+    seenCount: initialProgress.seenCount,
+    seenPercent: initialProgress.percent,
+    totalQuestionCount: initialProgress.totalCount,
     ...initialState
+  },
+
+  onLoad() {
+    this.seenQuestionIds = this.readSeenQuestionIds()
+    this.recordQuestionSeen(this.data.currentQuestion)
+  },
+
+  readSeenQuestionIds() {
+    try {
+      return sanitizeSeenQuestionIds(wx.getStorageSync(SEEN_STORAGE_KEY))
+    } catch (error) {
+      return []
+    }
+  },
+
+  recordQuestionSeen(question) {
+    const currentSeenIds = this.seenQuestionIds || this.readSeenQuestionIds()
+    const seenQuestionIds = markQuestionSeen(
+      currentSeenIds,
+      question && question.id
+    )
+    const progress = createProgressSummary(QUESTION_BANK.questions, seenQuestionIds)
+
+    this.seenQuestionIds = seenQuestionIds
+
+    try {
+      wx.setStorageSync(SEEN_STORAGE_KEY, seenQuestionIds)
+    } catch (error) {
+      // 存储不可用时仍更新本次打开期间的进度。
+    }
+
+    this.setData({
+      seenCount: progress.seenCount,
+      seenPercent: progress.percent,
+      totalQuestionCount: progress.totalCount
+    })
   },
 
   getFilters() {
@@ -82,14 +128,17 @@ Page({
   },
 
   applyFilters(filters) {
+    const nextQuestionState = createQuestionState(filters)
+
     this.setData({
       selectedMode: filters.mode,
       selectedStage: filters.stage,
       selectedTopic: filters.topic,
       selectedDepth: filters.depth,
       includeSensitive: filters.includeSensitive,
-      ...createQuestionState(filters)
+      ...nextQuestionState
     })
+    this.recordQuestionSeen(nextQuestionState.currentQuestion)
   },
 
   onSelectGameMode(event) {
@@ -138,9 +187,10 @@ Page({
       this.data.currentQuestion && this.data.currentQuestion.id
     )
 
-    this.setData({
-      currentQuestion: presentQuestion(nextQuestion, questions)
-    })
+    const currentQuestion = presentQuestion(nextQuestion, questions)
+
+    this.setData({ currentQuestion })
+    this.recordQuestionSeen(currentQuestion)
   },
 
   onRandomQuestion() {
@@ -150,8 +200,15 @@ Page({
       this.data.currentQuestion && this.data.currentQuestion.id
     )
 
-    this.setData({
-      currentQuestion: presentQuestion(randomQuestion, questions)
+    const currentQuestion = presentQuestion(randomQuestion, questions)
+
+    this.setData({ currentQuestion })
+    this.recordQuestionSeen(currentQuestion)
+  },
+
+  onOpenQuestionOverview() {
+    wx.navigateTo({
+      url: '/pages/yes-no-overview/yes-no-overview'
     })
   },
 

@@ -119,6 +119,31 @@
       </view>
     </view>
 
+    <button
+      class="overview-entry"
+      bindtap="onOpenQuestionOverview"
+      aria-label="查看题库总览，已看 {{seenCount}} 道，共 {{totalQuestionCount}} 道"
+    >
+      <view class="overview-entry__top">
+        <view class="overview-entry__copy">
+          <text class="overview-entry__title">题库总览</text>
+          <text class="overview-entry__subtitle">用数字卡片查看收集进度</text>
+        </view>
+        <view class="overview-entry__count">
+          <text class="overview-entry__seen">{{seenCount}}</text>
+          <text class="overview-entry__total"> / {{totalQuestionCount}}</text>
+          <text class="overview-entry__arrow">›</text>
+        </view>
+      </view>
+      <progress
+        class="overview-progress"
+        percent="{{seenPercent}}"
+        stroke-width="6"
+        activeColor="#245A43"
+        backgroundColor="#E3E7E2"
+      />
+    </button>
+
     <block wx:if="{{currentQuestion}}">
       <view class="question-status">
         <text>第 {{currentQuestion.position}} / {{questionCount}} 题</text>
@@ -184,6 +209,6 @@
 
   <view class="privacy-note">
     <text class="privacy-mark">✓</text>
-    <text>小程序只负责出题，不保存你们的回答。</text>
+    <text>不保存你们的回答，只在本机记录已看题目。</text>
   </view>
 </view>
