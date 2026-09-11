@@ -71,8 +71,11 @@ test('完整筛选面板可以打开和关闭', () => {
 
   page.onOpenFilterSheet()
   assert.equal(page.data.showFilterSheet, true)
+  assert.equal(page.data.draftSelectedMode, 'COMMON')
+  assert.equal(page.data.draftSelectedStage, 'ALL')
+  assert.equal(page.data.draftQuestionCount, 18)
 
-  page.onConfirmFilters()
+  page.onCloseFilterSheet()
   assert.equal(page.data.showFilterSheet, false)
 })
 
@@ -86,10 +89,13 @@ test('点击下一题会在当前筛选题池中前进', () => {
   assert.equal(page.data.currentQuestion.position, 2)
 })
 
-test('选择玩法标签会重新建立对应题池', () => {
-  const page = createPageInstance()
+test('筛选选项先保存在草稿中，确认后才切换题库', () => {
+  const page = createPageInstance(['Q001'])
+  page.onLoad()
+  const originalQuestionId = page.data.currentQuestion.id
 
-  page.onSelectFilter({
+  page.onOpenFilterSheet()
+  page.onSelectDraftFilter({
     currentTarget: {
       dataset: {
         filterKey: 'mode',
@@ -98,16 +104,27 @@ test('选择玩法标签会重新建立对应题池', () => {
     }
   })
 
+  assert.equal(page.data.selectedMode, 'COMMON')
+  assert.equal(page.data.currentQuestion.id, originalQuestionId)
+  assert.deepEqual(page.storage.yesNoSeenQuestionIdsV1, ['Q001'])
+  assert.equal(page.data.draftSelectedMode, 'NEVER')
+  assert.equal(page.data.draftQuestionCount, 10)
+  assert.equal(page.data.draftFilterSummary, '我从来没有 · 全部阶段')
+
+  page.onConfirmFilters()
+
   assert.equal(page.data.selectedMode, 'NEVER')
   assert.equal(page.data.questionCount, 10)
   assert.equal(page.data.filterSummary, '我从来没有 · 全部阶段')
   assert.ok(page.data.currentQuestion.modeTags.includes('NEVER'))
+  assert.ok(page.storage.yesNoSeenQuestionIdsV1.includes('Q056'))
 })
 
-test('用户主动开启后敏感题才会增加到题池', () => {
+test('敏感题选择先更新预计题数，确认后才应用', () => {
   const page = createPageInstance()
 
-  page.onSelectFilter({
+  page.onOpenFilterSheet()
+  page.onSelectDraftFilter({
     currentTarget: {
       dataset: {
         filterKey: 'mode',
@@ -115,12 +132,40 @@ test('用户主动开启后敏感题才会增加到题池', () => {
       }
     }
   })
-  assert.equal(page.data.questionCount, 58)
+  assert.equal(page.data.draftQuestionCount, 58)
+  assert.equal(page.data.questionCount, 18)
 
-  page.onSensitiveChange({ detail: { value: true } })
+  page.onSensitiveDraftChange({ detail: { value: true } })
+
+  assert.equal(page.data.draftIncludeSensitive, true)
+  assert.equal(page.data.draftQuestionCount, 65)
+  assert.equal(page.data.includeSensitive, false)
+
+  page.onConfirmFilters()
 
   assert.equal(page.data.includeSensitive, true)
   assert.equal(page.data.questionCount, 65)
+})
+
+test('关闭筛选面板会丢弃未确认的修改', () => {
+  const page = createPageInstance()
+
+  page.onOpenFilterSheet()
+  page.onSelectDraftFilter({
+    currentTarget: {
+      dataset: {
+        filterKey: 'stage',
+        value: 'MARRIED'
+      }
+    }
+  })
+  assert.equal(page.data.draftSelectedStage, 'MARRIED')
+
+  page.onCloseFilterSheet()
+  page.onOpenFilterSheet()
+
+  assert.equal(page.data.draftSelectedStage, 'ALL')
+  assert.equal(page.data.selectedStage, 'ALL')
 })
 
 test('可以在单机和联机入口之间切换', () => {
@@ -157,7 +202,8 @@ test('下一题、抽未看和筛选后的首题都会被记录', () => {
     Math.random = originalRandom
   }
   const randomQuestionId = page.data.currentQuestion.id
-  page.onSelectFilter({
+  page.onOpenFilterSheet()
+  page.onSelectDraftFilter({
     currentTarget: {
       dataset: {
         filterKey: 'mode',
@@ -165,6 +211,7 @@ test('下一题、抽未看和筛选后的首题都会被记录', () => {
       }
     }
   })
+  page.onConfirmFilters()
 
   assert.ok(page.storage.yesNoSeenQuestionIdsV1.includes('Q001'))
   assert.ok(page.storage.yesNoSeenQuestionIdsV1.includes('Q002'))

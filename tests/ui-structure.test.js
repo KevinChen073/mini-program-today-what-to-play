@@ -17,6 +17,15 @@ test('游戏页以问题为核心并提供底部筛选面板和固定翻题操�
   assert.ok(template.indexOf('class="question-card"') < template.indexOf('class="filter-sheet"'))
 })
 
+test('筛选面板使用可见网格和确认应用，不依赖横向滑动', () => {
+  const template = readProjectFile('pages/yes-no/yes-no.wxml')
+
+  assert.ok(template.includes('class="filter-option-grid'))
+  assert.ok(template.includes('bindtap="onSelectDraftFilter"'))
+  assert.ok(template.includes('使用这组题库'))
+  assert.equal(template.includes('class="chip-scroll" scroll-x'), false)
+})
+
 test('联机入口会直接说明当前尚未开放', () => {
   const template = readProjectFile('pages/yes-no/yes-no.wxml')
 

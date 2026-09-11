@@ -13,11 +13,20 @@ const {
 } = require('../../utils/yes-no-progress')
 
 const FILTER_KEYS = ['mode', 'stage', 'topic', 'depth']
+const MODE_DESCRIPTIONS = {
+  COMMON: '自然聊天',
+  SYNC: '一起快速回答',
+  GUESS: '先猜对方答案',
+  ALIGN: '聊出彼此共识',
+  NIGHT: '适合安静深聊',
+  NEVER: '分享做过的事'
+}
 
-function createOptions(dictionary, selectedValue, allLabel) {
+function createOptions(dictionary, selectedValue, allLabel, descriptions = {}) {
   const options = Object.keys(dictionary).map((value) => ({
     value,
     label: dictionary[value],
+    description: descriptions[value] || '',
     active: value === selectedValue
   }))
 
@@ -25,6 +34,7 @@ function createOptions(dictionary, selectedValue, allLabel) {
     options.unshift({
       value: 'ALL',
       label: allLabel,
+      description: '不限定玩法',
       active: selectedValue === 'ALL'
     })
   }
@@ -74,15 +84,49 @@ function createQuestionState(filters, preferredQuestionId) {
   return {
     questionCount: questions.length,
     currentQuestion: presentQuestion(currentQuestion, questions),
-    ...createFilterSummary(filters),
-    modeOptions: createOptions(QUESTION_BANK.modes, filters.mode, '全部玩法'),
-    stageOptions: createOptions(QUESTION_BANK.relationship_stages, filters.stage, '全部阶段'),
-    topicOptions: createOptions(QUESTION_BANK.topics, filters.topic, '全部主题'),
-    depthOptions: createOptions(QUESTION_BANK.depth_levels, filters.depth, '全部深度')
+    ...createFilterSummary(filters)
+  }
+}
+
+function createDraftFilterState(filters) {
+  const questions = filterQuestions(filters)
+  const summary = createFilterSummary(filters)
+
+  return {
+    draftSelectedMode: filters.mode,
+    draftSelectedStage: filters.stage,
+    draftSelectedTopic: filters.topic,
+    draftSelectedDepth: filters.depth,
+    draftIncludeSensitive: filters.includeSensitive,
+    draftQuestionCount: questions.length,
+    draftFilterSummary: summary.filterSummary,
+    draftFilterDetail: summary.filterDetail,
+    draftModeOptions: createOptions(
+      QUESTION_BANK.modes,
+      filters.mode,
+      '全部玩法',
+      MODE_DESCRIPTIONS
+    ),
+    draftStageOptions: createOptions(
+      QUESTION_BANK.relationship_stages,
+      filters.stage,
+      '全部阶段'
+    ),
+    draftTopicOptions: createOptions(
+      QUESTION_BANK.topics,
+      filters.topic,
+      '全部主题'
+    ),
+    draftDepthOptions: createOptions(
+      QUESTION_BANK.depth_levels,
+      filters.depth,
+      '全部深度'
+    )
   }
 }
 
 const initialState = createQuestionState(DEFAULT_FILTERS)
+const initialDraftState = createDraftFilterState(DEFAULT_FILTERS)
 const initialProgress = createProgressSummary(QUESTION_BANK.questions, [])
 
 Page({
@@ -99,7 +143,8 @@ Page({
     seenCount: initialProgress.seenCount,
     seenPercent: initialProgress.percent,
     totalQuestionCount: initialProgress.totalCount,
-    ...initialState
+    ...initialState,
+    ...initialDraftState
   },
 
   onLoad() {
@@ -179,6 +224,16 @@ Page({
     }
   },
 
+  getDraftFilters() {
+    return {
+      mode: this.data.draftSelectedMode,
+      stage: this.data.draftSelectedStage,
+      topic: this.data.draftSelectedTopic,
+      depth: this.data.draftSelectedDepth,
+      includeSensitive: this.data.draftIncludeSensitive
+    }
+  },
+
   applyFilters(filters) {
     const nextQuestionState = createQuestionState(filters)
 
@@ -209,7 +264,10 @@ Page({
   },
 
   onOpenFilterSheet() {
-    this.setData({ showFilterSheet: true })
+    this.setData({
+      showFilterSheet: true,
+      ...createDraftFilterState(this.getFilters())
+    })
   },
 
   onCloseFilterSheet() {
@@ -217,12 +275,17 @@ Page({
   },
 
   onConfirmFilters() {
+    if (!this.data.draftQuestionCount) {
+      return
+    }
+
+    this.applyFilters(this.getDraftFilters())
     this.setData({ showFilterSheet: false })
   },
 
   onFilterSheetContentTap() {},
 
-  onSelectFilter(event) {
+  onSelectDraftFilter(event) {
     const filterKey = event.currentTarget.dataset.filterKey
     const value = event.currentTarget.dataset.value
 
@@ -230,10 +293,10 @@ Page({
       return
     }
 
-    this.applyFilters({
-      ...this.getFilters(),
+    this.setData(createDraftFilterState({
+      ...this.getDraftFilters(),
       [filterKey]: value
-    })
+    }))
   },
 
   onToggleAdvanced() {
@@ -242,11 +305,11 @@ Page({
     })
   },
 
-  onSensitiveChange(event) {
-    this.applyFilters({
-      ...this.getFilters(),
+  onSensitiveDraftChange(event) {
+    this.setData(createDraftFilterState({
+      ...this.getDraftFilters(),
       includeSensitive: event.detail.value
-    })
+    }))
   },
 
   onNextQuestion() {
@@ -288,6 +351,10 @@ Page({
 
   onResetFilters() {
     this.applyFilters({ ...DEFAULT_FILTERS })
+  },
+
+  onResetDraftFilters() {
+    this.setData(createDraftFilterState({ ...DEFAULT_FILTERS }))
   },
 
   onShareAppMessage() {

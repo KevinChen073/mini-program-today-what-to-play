@@ -161,79 +161,106 @@
       <view class="filter-sheet__heading">
         <view>
           <text class="filter-sheet__kicker">BUILD YOUR DECK</text>
-          <text class="filter-sheet__title">调整这副题库</text>
+          <text class="filter-sheet__title">选一组今晚的问题</text>
         </view>
         <button class="filter-sheet__close" bindtap="onCloseFilterSheet" aria-label="关闭筛选">×</button>
       </view>
 
+      <view class="filter-draft-preview" aria-live="polite">
+        <view class="filter-draft-preview__copy">
+          <text class="filter-draft-preview__label">待应用</text>
+          <text class="filter-draft-preview__title">{{draftFilterSummary}}</text>
+          <text class="filter-draft-preview__detail">{{draftFilterDetail}}</text>
+        </view>
+        <view class="filter-draft-preview__count">
+          <text class="filter-draft-preview__number">{{draftQuestionCount}}</text>
+          <text>道题</text>
+        </view>
+      </view>
+
       <scroll-view class="filter-sheet__scroll" scroll-y enhanced show-scrollbar="{{false}}">
-        <view class="filter-group">
+        <view class="filter-group filter-group--first">
           <view class="filter-label-row">
-            <text class="filter-label">玩法</text>
-            <text class="filter-help">可横向滑动</text>
-          </view>
-          <scroll-view class="chip-scroll" scroll-x enhanced show-scrollbar="{{false}}">
-            <view class="chip-row">
-              <button
-                class="filter-chip {{item.active ? 'filter-chip--active' : ''}}"
-                wx:for="{{modeOptions}}"
-                wx:key="value"
-                data-filter-key="mode"
-                data-value="{{item.value}}"
-                bindtap="onSelectFilter"
-                aria-label="玩法：{{item.label}}"
-              >{{item.label}}</button>
+            <view>
+              <text class="filter-step">01</text>
+              <text class="filter-label">你们现在是什么阶段？</text>
             </view>
-          </scroll-view>
+            <text class="filter-help">选一个</text>
+          </view>
+          <view class="filter-option-grid filter-option-grid--stage">
+            <button
+              class="filter-option filter-option--compact {{item.active ? 'filter-option--active' : ''}}"
+              wx:for="{{draftStageOptions}}"
+              wx:key="value"
+              data-filter-key="stage"
+              data-value="{{item.value}}"
+              bindtap="onSelectDraftFilter"
+              aria-label="关系阶段：{{item.label}}"
+            >
+              <text class="filter-option__indicator"></text>
+              <text class="filter-option__name">{{item.label}}</text>
+            </button>
+          </view>
         </view>
 
         <view class="filter-group">
           <view class="filter-label-row">
-            <text class="filter-label">关系阶段</text>
-            <text class="filter-help">可横向滑动</text>
-          </view>
-          <scroll-view class="chip-scroll" scroll-x enhanced show-scrollbar="{{false}}">
-            <view class="chip-row">
-              <button
-                class="filter-chip {{item.active ? 'filter-chip--active' : ''}}"
-                wx:for="{{stageOptions}}"
-                wx:key="value"
-                data-filter-key="stage"
-                data-value="{{item.value}}"
-                bindtap="onSelectFilter"
-                aria-label="关系阶段：{{item.label}}"
-              >{{item.label}}</button>
+            <view>
+              <text class="filter-step">02</text>
+              <text class="filter-label">今晚想怎么玩？</text>
             </view>
-          </scroll-view>
+            <text class="filter-help">选一个</text>
+          </view>
+          <view class="filter-option-grid filter-option-grid--mode">
+            <button
+              class="filter-option filter-option--mode {{item.active ? 'filter-option--active' : ''}}"
+              wx:for="{{draftModeOptions}}"
+              wx:key="value"
+              data-filter-key="mode"
+              data-value="{{item.value}}"
+              bindtap="onSelectDraftFilter"
+              aria-label="玩法：{{item.label}}，{{item.description}}"
+            >
+              <view class="filter-option__heading">
+                <text class="filter-option__indicator"></text>
+                <text class="filter-option__name">{{item.label}}</text>
+              </view>
+              <text class="filter-option__description">{{item.description}}</text>
+            </button>
+          </view>
         </view>
 
         <button class="advanced-toggle" bindtap="onToggleAdvanced" aria-label="展开或收起主题与深度筛选">
           <view>
-            <text class="advanced-toggle__title">主题、深度与敏感题</text>
-            <text class="advanced-toggle__detail">{{filterDetail}}</text>
+            <text class="advanced-toggle__title">精细筛选</text>
+            <text class="advanced-toggle__detail">{{draftFilterDetail}}</text>
           </view>
-          <text class="advanced-arrow">{{showAdvancedFilters ? '−' : '+'}}</text>
+          <view class="advanced-toggle__action">
+            <text>{{showAdvancedFilters ? '收起' : '展开'}}</text>
+            <text class="advanced-arrow">{{showAdvancedFilters ? '−' : '+'}}</text>
+          </view>
         </button>
 
         <view wx:if="{{showAdvancedFilters}}" class="advanced-filters">
           <view class="filter-group">
             <view class="filter-label-row">
               <text class="filter-label">主题</text>
-              <text class="filter-help">可横向滑动</text>
+              <text class="filter-help">可不选</text>
             </view>
-            <scroll-view class="chip-scroll" scroll-x enhanced show-scrollbar="{{false}}">
-              <view class="chip-row">
-                <button
-                  class="filter-chip {{item.active ? 'filter-chip--active' : ''}}"
-                  wx:for="{{topicOptions}}"
-                  wx:key="value"
-                  data-filter-key="topic"
-                  data-value="{{item.value}}"
-                  bindtap="onSelectFilter"
-                  aria-label="主题：{{item.label}}"
-                >{{item.label}}</button>
-              </view>
-            </scroll-view>
+            <view class="filter-option-grid filter-option-grid--topic">
+              <button
+                class="filter-option filter-option--compact {{item.active ? 'filter-option--active' : ''}}"
+                wx:for="{{draftTopicOptions}}"
+                wx:key="value"
+                data-filter-key="topic"
+                data-value="{{item.value}}"
+                bindtap="onSelectDraftFilter"
+                aria-label="主题：{{item.label}}"
+              >
+                <text class="filter-option__indicator"></text>
+                <text class="filter-option__name">{{item.label}}</text>
+              </button>
+            </view>
           </view>
 
           <view class="filter-group">
@@ -241,11 +268,11 @@
             <view class="depth-grid">
               <button
                 class="filter-chip depth-chip {{item.active ? 'filter-chip--active' : ''}}"
-                wx:for="{{depthOptions}}"
+                wx:for="{{draftDepthOptions}}"
                 wx:key="value"
                 data-filter-key="depth"
                 data-value="{{item.value}}"
-                bindtap="onSelectFilter"
+                bindtap="onSelectDraftFilter"
                 aria-label="问题深度：{{item.label}}"
               >{{item.label}}</button>
             </view>
@@ -257,9 +284,9 @@
               <text class="sensitive-note">可能涉及边界、财务或未来决定</text>
             </view>
             <switch
-              checked="{{includeSensitive}}"
+              checked="{{draftIncludeSensitive}}"
               color="#173F2F"
-              bindchange="onSensitiveChange"
+              bindchange="onSensitiveDraftChange"
               aria-label="允许敏感题"
             />
           </view>
@@ -267,8 +294,12 @@
       </scroll-view>
 
       <view class="filter-sheet__footer">
-        <button class="filter-reset" bindtap="onResetFilters">恢复默认</button>
-        <button class="filter-confirm" bindtap="onConfirmFilters">完成 · {{questionCount}} 道</button>
+        <button class="filter-reset" bindtap="onResetDraftFilters">恢复默认</button>
+        <button
+          class="filter-confirm"
+          bindtap="onConfirmFilters"
+          disabled="{{draftQuestionCount === 0}}"
+        >使用这组题库 · {{draftQuestionCount}} 道</button>
       </view>
     </view>
   </view>
