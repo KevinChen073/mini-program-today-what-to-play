@@ -4,13 +4,14 @@ const indexedGames = GAMES.map((game, index) => ({
   ...game,
   displayIndex: String(index + 1).padStart(2, '0')
 }))
+const playableGames = indexedGames.filter((game) => game.status === 'ready')
 
 Page({
   data: {
-    questionGames: indexedGames.filter((game) => game.group === 'question'),
-    otherGames: indexedGames.filter((game) => game.group !== 'question'),
-    readyGameCount: String(GAMES.filter((game) => game.status === 'ready').length).padStart(2, '0'),
-    gameCount: String(GAMES.length).padStart(2, '0')
+    questionGames: playableGames.filter((game) => game.group === 'question'),
+    otherGames: playableGames.filter((game) => game.group !== 'question'),
+    readyGameCount: String(playableGames.length).padStart(2, '0'),
+    gameCount: String(playableGames.length).padStart(2, '0')
   },
 
   onOpenGame(event) {

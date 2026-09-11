@@ -343,7 +343,9 @@
 
 .question-preview {
   width: 100%;
+  max-height: calc(100vh - 80rpx);
   padding: 18rpx 32rpx calc(36rpx + env(safe-area-inset-bottom));
+  overflow-y: auto;
   border-radius: 34rpx 34rpx 0 0;
   background: #fffaf0;
   box-shadow: 0 -18rpx 50rpx rgba(19, 37, 29, 0.16);

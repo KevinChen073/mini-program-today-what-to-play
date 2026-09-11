@@ -1,7 +1,7 @@
 .wheel-page {
   min-height: 100vh;
   padding: 40rpx 32rpx calc(64rpx + env(safe-area-inset-bottom));
-  overflow: hidden;
+  overflow-x: hidden;
   background:
     radial-gradient(circle at 8% 12%, rgba(241, 181, 86, 0.22) 0, rgba(241, 181, 86, 0) 220rpx),
     radial-gradient(circle at 96% 40%, rgba(78, 164, 166, 0.16) 0, rgba(78, 164, 166, 0) 260rpx),

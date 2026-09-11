@@ -51,34 +51,30 @@
       <text class="section-kicker">PARTY TOOLS</text>
       <text class="section-title" aria-role="heading" aria-level="2">再来点别的玩法</text>
     </view>
-    <text class="section-note">横滑看看</text>
+    <text class="section-note">直接开玩</text>
   </view>
 
-  <scroll-view class="other-games-scroll" scroll-x enhanced show-scrollbar="{{false}}">
-    <view class="other-games-list">
-      <button
-        class="other-game {{item.status === 'ready' ? 'other-game--ready' : ''}}"
-        wx:for="{{otherGames}}"
-        wx:key="id"
-        data-game-id="{{item.id}}"
-        bindtap="onOpenGame"
-        hover-class="other-game--pressed"
-        aria-label="{{item.title}}，{{item.status === 'ready' ? '现在可玩' : '即将开放'}}"
-      >
-        <view class="other-game__topline">
-          <text class="other-game__index">{{item.displayIndex}}</text>
-          <text class="{{item.status === 'ready' ? 'ready-badge' : 'soon-badge'}}">
-            {{item.status === 'ready' ? '现在可玩' : '待解锁'}}
-          </text>
-        </view>
-        <view>
-          <text class="other-game__title">{{item.title}}</text>
-          <text class="other-game__category">{{item.category}}</text>
-        </view>
-        <text class="other-game__meta">{{item.players}} · {{item.status === 'ready' ? '点击开始' : '即将开放'}}</text>
-      </button>
-    </view>
-  </scroll-view>
+  <view class="other-games-grid">
+    <button
+      class="other-game other-game--ready"
+      wx:for="{{otherGames}}"
+      wx:key="id"
+      data-game-id="{{item.id}}"
+      bindtap="onOpenGame"
+      hover-class="other-game--pressed"
+      aria-label="进入{{item.title}}"
+    >
+      <view class="other-game__topline">
+        <text class="other-game__index">{{item.displayIndex}}</text>
+        <text class="ready-badge">现在可玩</text>
+      </view>
+      <view>
+        <text class="other-game__title">{{item.title}}</text>
+        <text class="other-game__category">{{item.category}}</text>
+      </view>
+      <text class="other-game__meta">{{item.players}} · 点击开始</text>
+    </button>
+  </view>
 
   <view class="local-note">
     <text class="local-note__mark">✓</text>

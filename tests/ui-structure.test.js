@@ -53,12 +53,37 @@ test('首页用四张独立主题卡呈现四个问答游戏', () => {
   assert.ok(template.includes('{{item.shortDescription}}'))
 })
 
-test('首页会区分可玩游戏和待解锁游戏', () => {
+test('首页只展示可玩的游戏且不再使用容易遮挡卡片的横向列表', () => {
   const template = readProjectFile('pages/index/index.wxml')
 
-  assert.ok(template.includes("item.status === 'ready'"))
+  assert.ok(template.includes('class="other-games-grid"'))
   assert.ok(template.includes('现在可玩'))
-  assert.ok(template.includes('待解锁'))
+  assert.equal(template.includes('待解锁'), false)
+  assert.equal(template.includes('<scroll-view'), false)
+  assert.equal(template.includes("item.status === 'ready'"), false)
+})
+
+test('关键按钮的文字居中且装饰箭头不参与居中计算', () => {
+  const questionStyles = readProjectFile('pages/yes-no/yes-no.wxss')
+  const oldManStyles = readProjectFile('pages/old-man/old-man.wxss')
+
+  assert.match(questionStyles, /\.next-button\s*\{[^}]*position:\s*relative;[^}]*justify-content:\s*center;/s)
+  assert.match(questionStyles, /\.next-button__arrow\s*\{[^}]*position:\s*absolute;[^}]*right:/s)
+  assert.match(questionStyles, /\.reveal-button\s*\{[^}]*display:\s*flex;[^}]*align-items:\s*center;[^}]*justify-content:\s*center;/s)
+  assert.match(questionStyles, /\.help-sheet__start\s*\{[^}]*display:\s*flex;[^}]*align-items:\s*center;[^}]*justify-content:\s*center;/s)
+  assert.match(oldManStyles, /\.restart-button\s*\{[^}]*position:\s*relative;[^}]*justify-content:\s*center;/s)
+  assert.match(oldManStyles, /\.restart-button__arrow\s*\{[^}]*position:\s*absolute;[^}]*right:/s)
+})
+
+test('长卡片和底部弹层可以纵向滚动，不会被页面边界裁掉', () => {
+  const questionStyles = readProjectFile('pages/yes-no/yes-no.wxss')
+  const overviewStyles = readProjectFile('pages/yes-no-overview/yes-no-overview.wxss')
+  const wheelStyles = readProjectFile('pages/challenge-wheel/challenge-wheel.wxss')
+
+  assert.match(questionStyles, /\.game-page\s*\{[^}]*overflow-x:\s*hidden;/s)
+  assert.match(questionStyles, /\.help-sheet\s*\{[^}]*max-height:[^;}]+;[^}]*overflow-y:\s*auto;/s)
+  assert.match(overviewStyles, /\.question-preview\s*\{[^}]*max-height:[^;}]+;[^}]*overflow-y:\s*auto;/s)
+  assert.match(wheelStyles, /\.wheel-page\s*\{[^}]*overflow-x:\s*hidden;/s)
 })
 
 test('轮盘页面包含十二分区、中央启动按钮和结果卡片', () => {

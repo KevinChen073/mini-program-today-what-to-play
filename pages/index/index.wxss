@@ -2,7 +2,7 @@
   position: relative;
   min-height: 100vh;
   padding: 34rpx 28rpx calc(62rpx + env(safe-area-inset-bottom));
-  overflow: hidden;
+  overflow-x: hidden;
   background:
     radial-gradient(circle at 92% 0%, rgba(226, 194, 111, 0.25) 0, rgba(226, 194, 111, 0) 250rpx),
     #f6f1e7;
@@ -36,8 +36,7 @@
 .other-game__index,
 .other-game__category,
 .other-game__meta,
-.ready-badge,
-.soon-badge {
+.ready-badge {
   font-family: "DIN Alternate", "Arial Narrow", sans-serif;
   letter-spacing: 2rpx;
 }
@@ -274,21 +273,17 @@
   margin-top: 42rpx;
 }
 
-.other-games-scroll {
-  width: calc(100% + 28rpx);
-  white-space: nowrap;
-}
-
-.other-games-list {
-  display: inline-flex;
-  padding: 0 28rpx 18rpx 0;
+.other-games-grid {
+  display: flex;
+  flex-wrap: wrap;
+  margin: -7rpx;
 }
 
 .other-game {
-  display: inline-flex;
-  width: 248rpx;
+  display: flex;
+  width: calc(50% - 14rpx) !important;
   min-height: 236rpx;
-  margin: 0 13rpx 0 0;
+  margin: 7rpx;
   padding: 22rpx;
   flex-direction: column;
   justify-content: space-between;
@@ -331,11 +326,6 @@
 .ready-badge {
   background: #f0d36e;
   color: #244937;
-}
-
-.soon-badge {
-  background: #eae4d8;
-  color: #858279;
 }
 
 .other-game__title {

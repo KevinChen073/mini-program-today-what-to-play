@@ -2,7 +2,7 @@
   position: relative;
   min-height: 100vh;
   padding: 26rpx 30rpx calc(174rpx + env(safe-area-inset-bottom));
-  overflow: hidden;
+  overflow-x: hidden;
 }
 
 .game-page--black-gold {
@@ -558,15 +558,19 @@
 }
 
 .reveal-button {
+  display: flex;
   width: 100% !important;
   min-height: 92rpx;
   margin: 22rpx 0 0;
+  align-items: center;
+  justify-content: center;
   border-radius: 17rpx;
   background: #b8c9db;
   color: rgba(255, 255, 255, 0.84);
   font-size: 27rpx;
   font-weight: 800;
   letter-spacing: 2rpx;
+  line-height: normal;
 }
 
 .reveal-button[disabled] {
@@ -684,11 +688,14 @@
 }
 
 .next-button {
+  position: relative;
   flex: 1;
-  justify-content: space-between;
+  justify-content: center;
 }
 
 .next-button__arrow {
+  position: absolute;
+  right: 26rpx;
   font-size: 34rpx;
 }
 
@@ -767,7 +774,9 @@
 
 .help-sheet {
   width: 100%;
+  max-height: calc(100vh - 80rpx);
   padding: 18rpx 32rpx calc(34rpx + env(safe-area-inset-bottom));
+  overflow-y: auto;
   border-radius: 36rpx 36rpx 0 0;
   background: #fffaf0;
   color: #292721;
@@ -904,14 +913,18 @@
 }
 
 .help-sheet__start {
+  display: flex;
   width: 100% !important;
   min-height: 90rpx;
   margin: 26rpx 0 0;
+  align-items: center;
+  justify-content: center;
   border-radius: 17rpx;
   background: #213f32;
   color: #ffffff;
   font-size: 25rpx;
   font-weight: 800;
+  line-height: normal;
 }
 
 .help-sheet--black-gold .help-sheet__start {
