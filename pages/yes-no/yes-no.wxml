@@ -1,5 +1,189 @@
-<view class="loading-shell">
-  <text class="loading-kicker">是与否</text>
-  <text class="loading-title">题库正在准备</text>
-  <text class="loading-copy">65 道情侣问题已载入，单机筛选界面马上完成。</text>
+<view class="game-shell">
+  <view class="game-intro">
+    <text class="game-kicker">情侣问答题库 · 65 道</text>
+    <text class="game-title" aria-role="heading" aria-level="1">是与否</text>
+    <text class="game-subtitle">选好玩法和关系阶段，把屏幕放在两个人中间。</text>
+  </view>
+
+  <view class="mode-switch" aria-label="选择单机或联机模式">
+    <button
+      class="mode-button {{gameMode === 'solo' ? 'mode-button--active' : ''}}"
+      data-mode="solo"
+      bindtap="onSelectGameMode"
+      aria-label="切换到单机模式"
+    >单机</button>
+    <button
+      class="mode-button {{gameMode === 'online' ? 'mode-button--active' : ''}}"
+      data-mode="online"
+      bindtap="onSelectGameMode"
+      aria-label="查看联机模式"
+    >联机</button>
+  </view>
+
+  <block wx:if="{{gameMode === 'solo'}}">
+    <view class="filter-panel">
+      <view class="filter-heading">
+        <view>
+          <text class="filter-title" aria-role="heading" aria-level="2">选择题库</text>
+          <text class="filter-subtitle">标签会共同决定出现哪些题</text>
+        </view>
+        <text class="match-count">{{questionCount}} 道匹配</text>
+      </view>
+
+      <view class="filter-group">
+        <text class="filter-label">玩法</text>
+        <scroll-view class="chip-scroll" scroll-x enhanced show-scrollbar="{{false}}">
+          <view class="chip-row">
+            <button
+              class="filter-chip {{item.active ? 'filter-chip--active' : ''}}"
+              wx:for="{{modeOptions}}"
+              wx:key="value"
+              data-filter-key="mode"
+              data-value="{{item.value}}"
+              bindtap="onSelectFilter"
+              aria-label="玩法：{{item.label}}"
+            >{{item.label}}</button>
+          </view>
+        </scroll-view>
+      </view>
+
+      <view class="filter-group">
+        <text class="filter-label">关系阶段</text>
+        <scroll-view class="chip-scroll" scroll-x enhanced show-scrollbar="{{false}}">
+          <view class="chip-row">
+            <button
+              class="filter-chip {{item.active ? 'filter-chip--active' : ''}}"
+              wx:for="{{stageOptions}}"
+              wx:key="value"
+              data-filter-key="stage"
+              data-value="{{item.value}}"
+              bindtap="onSelectFilter"
+              aria-label="关系阶段：{{item.label}}"
+            >{{item.label}}</button>
+          </view>
+        </scroll-view>
+      </view>
+
+      <button class="advanced-toggle" bindtap="onToggleAdvanced" aria-label="展开或收起更多筛选">
+        <text>{{showAdvancedFilters ? '收起更多筛选' : '更多筛选：主题与深度'}}</text>
+        <text class="advanced-arrow">{{showAdvancedFilters ? '−' : '+'}}</text>
+      </button>
+
+      <view wx:if="{{showAdvancedFilters}}" class="advanced-filters">
+        <view class="filter-group">
+          <text class="filter-label">主题</text>
+          <scroll-view class="chip-scroll" scroll-x enhanced show-scrollbar="{{false}}">
+            <view class="chip-row">
+              <button
+                class="filter-chip {{item.active ? 'filter-chip--active' : ''}}"
+                wx:for="{{topicOptions}}"
+                wx:key="value"
+                data-filter-key="topic"
+                data-value="{{item.value}}"
+                bindtap="onSelectFilter"
+                aria-label="主题：{{item.label}}"
+              >{{item.label}}</button>
+            </view>
+          </scroll-view>
+        </view>
+
+        <view class="filter-group">
+          <text class="filter-label">问题深度</text>
+          <scroll-view class="chip-scroll" scroll-x enhanced show-scrollbar="{{false}}">
+            <view class="chip-row">
+              <button
+                class="filter-chip {{item.active ? 'filter-chip--active' : ''}}"
+                wx:for="{{depthOptions}}"
+                wx:key="value"
+                data-filter-key="depth"
+                data-value="{{item.value}}"
+                bindtap="onSelectFilter"
+                aria-label="问题深度：{{item.label}}"
+              >{{item.label}}</button>
+            </view>
+          </scroll-view>
+        </view>
+
+        <view class="sensitive-setting">
+          <view class="sensitive-copy">
+            <text class="sensitive-title">允许敏感题</text>
+            <text class="sensitive-note">S2 题目可能涉及边界、财务或未来决定</text>
+          </view>
+          <switch
+            checked="{{includeSensitive}}"
+            color="#173F2F"
+            bindchange="onSensitiveChange"
+            aria-label="允许敏感题"
+          />
+        </view>
+      </view>
+    </view>
+
+    <block wx:if="{{currentQuestion}}">
+      <view class="question-status">
+        <text>第 {{currentQuestion.position}} / {{questionCount}} 题</text>
+        <text>{{currentQuestion.topic_name}}</text>
+      </view>
+
+      <view class="question-card" aria-live="polite">
+        <view class="question-topline">
+          <text class="question-level">{{currentQuestion.depthName}}</text>
+          <text wx:if="{{currentQuestion.sensitivity !== 'S0'}}" class="question-sensitivity">
+            {{currentQuestion.sensitivityName}}
+          </text>
+        </view>
+
+        <text class="question-text" aria-role="heading" aria-level="2">{{currentQuestion.text}}</text>
+
+        <view class="question-modes">
+          <text class="question-mode" wx:for="{{currentQuestion.modeNames}}" wx:key="*this">{{item}}</text>
+        </view>
+
+        <view class="answer-guide">
+          <text class="answer-guide__label">回答方式</text>
+          <text class="answer-guide__value">{{currentQuestion.answerTypeName}}</text>
+        </view>
+      </view>
+
+      <view class="question-actions">
+        <button class="random-action" bindtap="onRandomQuestion" aria-label="从当前题库随机抽一题">随机一题</button>
+        <button class="next-action" bindtap="onNextQuestion" aria-label="查看当前题库的下一题">下一题</button>
+      </view>
+    </block>
+
+    <view wx:else class="empty-state" aria-live="polite">
+      <text class="empty-kicker">0 道匹配</text>
+      <text class="empty-title">这组标签暂时没有题</text>
+      <text class="empty-copy">换一个玩法或关系阶段，也可以直接恢复默认设置。</text>
+      <button class="reset-action" bindtap="onResetFilters">重置标签</button>
+    </view>
+  </block>
+
+  <view wx:else class="online-panel">
+    <text class="online-status">下一阶段</text>
+    <text class="online-title" aria-role="heading" aria-level="2">联机房间模式</text>
+    <text class="online-copy">联机会支持创建房间、邀请对方和同步翻题。当前版本先把单机题库体验打磨完整。</text>
+
+    <view class="online-feature">
+      <text class="online-number">01</text>
+      <view>
+        <text class="online-feature__title">创建双人房间</text>
+        <text class="online-feature__copy">一人创建，另一人通过房间码加入</text>
+      </view>
+    </view>
+    <view class="online-feature">
+      <text class="online-number">02</text>
+      <view>
+        <text class="online-feature__title">同步题目进度</text>
+        <text class="online-feature__copy">两台手机看到同一道题和相同题号</text>
+      </view>
+    </view>
+
+    <button class="back-solo-action" bindtap="onBackToSolo">先玩单机模式</button>
+  </view>
+
+  <view class="privacy-note">
+    <text class="privacy-mark">✓</text>
+    <text>小程序只负责出题，不保存你们的回答。</text>
+  </view>
 </view>
