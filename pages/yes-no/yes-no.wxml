@@ -1,0 +1,5 @@
+<view class="loading-shell">
+  <text class="loading-kicker">是与否</text>
+  <text class="loading-title">题库正在准备</text>
+  <text class="loading-copy">65 道情侣问题已载入，单机筛选界面马上完成。</text>
+</view>

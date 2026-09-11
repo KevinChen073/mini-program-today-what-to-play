@@ -13,6 +13,8 @@ test('游戏列表包含“是与否”回答小游戏', () => {
   assert.ok(yesNoGame)
   assert.equal(yesNoGame.title, '是与否')
   assert.equal(yesNoGame.steps.length, 3)
+  assert.equal(yesNoGame.status, 'ready')
+  assert.equal(yesNoGame.route, '/pages/yes-no/yes-no')
 })
 
 test('换一个游戏时不会连续推荐当前项目', () => {

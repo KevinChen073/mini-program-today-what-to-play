@@ -1,11 +1,13 @@
 const GAMES = [
   {
     id: 'yes-no',
-    category: '快速决定',
+    category: '双人问答',
     title: '是与否',
-    description: '说出一个只能用“是”或“否”回答的问题，把决定交给随机答案。',
-    players: '1 人以上',
-    duration: '1 分钟',
+    description: '根据关系阶段和玩法标签抽取问题，在一次次回答里更了解彼此。',
+    players: '2 人',
+    duration: '随时可玩',
+    status: 'ready',
+    route: '/pages/yes-no/yes-no',
     steps: [
       '想一个只能回答“是”或“否”的问题',
       '把问题输入下方的回答器',
@@ -19,6 +21,8 @@ const GAMES = [
     description: '一人画出题目，其余人抢答；不用画得好，越抽象往往越有趣。',
     players: '3 人以上',
     duration: '10 分钟',
+    status: 'soon',
+    route: '',
     steps: [
       '轮流选一件常见物品作为题目',
       '画画的人不能写字或说话',
@@ -32,6 +36,8 @@ const GAMES = [
     description: '主持人说一个词，其他人要快速说出意思相反的词。',
     players: '2 人以上',
     duration: '5 分钟',
+    status: 'soon',
+    route: '',
     steps: [
       '选一人担任本轮主持人',
       '主持人连续说出简单词语',
@@ -45,6 +51,8 @@ const GAMES = [
     description: '在不断缩小的数字范围里轮流猜数，看看谁会踩中“炸弹”。',
     players: '2 人以上',
     duration: '8 分钟',
+    status: 'soon',
+    route: '',
     steps: [
       '由一人秘密选定 1 到 100 的数字',
       '大家轮流猜数并缩小可选范围',

@@ -1,59 +1,29 @@
-const {
-  GAMES,
-  pickNextGame,
-  answerYesNoQuestion
-} = require('../../utils/game-recommender')
+const { GAMES } = require('../../utils/game-recommender')
 
 Page({
   data: {
-    game: GAMES[0],
-    recommendationCount: 1,
-    question: '',
-    latestQuestion: '',
-    answer: '',
-    answerTone: '',
-    error: ''
+    featuredGame: GAMES[0],
+    upcomingGames: GAMES.slice(1)
   },
 
-  onQuestionInput(event) {
-    this.setData({
-      question: event.detail.value,
-      latestQuestion: '',
-      answer: '',
-      answerTone: '',
-      error: ''
-    })
-  },
+  onOpenGame(event) {
+    const gameId = event.currentTarget.dataset.gameId
+    const game = GAMES.find((item) => item.id === gameId)
 
-  onAnswer() {
-    const result = answerYesNoQuestion(this.data.question)
+    if (game && game.status === 'ready' && game.route) {
+      wx.navigateTo({ url: game.route })
+      return
+    }
 
-    this.setData({
-      question: result.question || this.data.question,
-      latestQuestion: result.question,
-      answer: result.answer,
-      answerTone: result.answer === '是' ? 'yes' : 'no',
-      error: result.error
-    })
-  },
-
-  onRecommend() {
-    const game = pickNextGame(this.data.game.id)
-
-    this.setData({
-      game,
-      recommendationCount: this.data.recommendationCount + 1,
-      question: '',
-      latestQuestion: '',
-      answer: '',
-      answerTone: '',
-      error: ''
+    wx.showToast({
+      title: '这个游戏还在准备中',
+      icon: 'none'
     })
   },
 
   onShareAppMessage() {
     return {
-      title: '今天玩什么？让游戏推荐器帮你决定',
+      title: '今天玩什么？来挑一个双人小游戏',
       path: '/pages/index/index'
     }
   }

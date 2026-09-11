@@ -1,6 +1,7 @@
 {
   "pages": [
-    "pages/index/index"
+    "pages/index/index",
+    "pages/yes-no/yes-no"
   ],
   "window": {
     "navigationBarBackgroundColor": "#F4F5F2",
