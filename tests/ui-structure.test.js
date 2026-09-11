@@ -41,6 +41,30 @@ test('首页使用完整宽度的卡牌舞台和明确的开始入口', () => {
   assert.ok(template.includes('抽一张，开始聊'))
 })
 
+test('首页会区分可玩游戏和待解锁游戏', () => {
+  const template = readProjectFile('pages/index/index.wxml')
+
+  assert.ok(template.includes("item.status === 'ready'"))
+  assert.ok(template.includes('现在可玩'))
+  assert.ok(template.includes('待解锁'))
+})
+
+test('轮盘页面包含十二分区、中央启动按钮和结果卡片', () => {
+  const template = readProjectFile('pages/challenge-wheel/challenge-wheel.wxml')
+
+  assert.ok(template.includes('class="wheel-disc'))
+  assert.ok(template.includes('bindtap="onSpin"'))
+  assert.ok(template.includes('class="challenge-result'))
+})
+
+test('点老头页面包含四乘四棋盘和重新开局按钮', () => {
+  const template = readProjectFile('pages/old-man/old-man.wxml')
+
+  assert.ok(template.includes('class="old-man-grid"'))
+  assert.ok(template.includes('bindtap="onTapCell"'))
+  assert.ok(template.includes('bindtap="onRestart"'))
+})
+
 test('题库总览支持回看已收集题目和重置进度', () => {
   const template = readProjectFile('pages/yes-no-overview/yes-no-overview.wxml')
 

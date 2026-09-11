@@ -3,7 +3,9 @@ const { GAMES } = require('../../utils/game-recommender')
 Page({
   data: {
     featuredGame: GAMES[0],
-    upcomingGames: GAMES.slice(1)
+    upcomingGames: GAMES.slice(1),
+    readyGameCount: String(GAMES.filter((game) => game.status === 'ready').length).padStart(2, '0'),
+    gameCount: String(GAMES.length).padStart(2, '0')
   },
 
   onOpenGame(event) {

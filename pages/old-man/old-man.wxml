@@ -1,0 +1,52 @@
+<view class="old-man-page">
+  <view class="old-man-header">
+    <view>
+      <text class="old-man-kicker">ONE BOMB · SIXTEEN TILES</text>
+      <text class="old-man-title" aria-role="heading" aria-level="1">点老头</text>
+    </view>
+    <view class="round-counter">
+      <text class="round-counter__number">{{safeCount}}</text>
+      <text class="round-counter__label">/ 15 安全</text>
+    </view>
+  </view>
+
+  <view class="status-card status-card--{{gameStatus}}">
+    <view class="status-card__mark">{{gameStatus === 'lost' ? '!' : gameStatus === 'won' ? '✓' : '?'}}</view>
+    <view class="status-card__copy">
+      <text class="status-card__title">{{statusTitle}}</text>
+      <text class="status-card__text">{{statusText}}</text>
+    </view>
+  </view>
+
+  <view class="old-man-grid" aria-label="四乘四点老头棋盘">
+    <button
+      class="old-man-cell old-man-cell--{{item.stateClass}}"
+      wx:for="{{cells}}"
+      wx:key="id"
+      data-index="{{index}}"
+      bindtap="onTapCell"
+      hover-class="old-man-cell--pressed"
+      disabled="{{gameStatus !== 'playing' || item.stateClass !== 'hidden'}}"
+      aria-label="{{item.label}}"
+    >
+      <text class="old-man-cell__icon">{{item.icon}}</text>
+      <text class="old-man-cell__number">{{item.id < 10 ? '0' + item.id : item.id}}</text>
+    </button>
+  </view>
+
+  <view class="game-legend">
+    <view class="legend-item">
+      <text class="legend-dot legend-dot--safe"></text>
+      <text>点开安全格，继续下一位</text>
+    </view>
+    <view class="legend-item">
+      <text class="legend-dot legend-dot--mine"></text>
+      <text>点到唯一地雷，本轮结束</text>
+    </view>
+  </view>
+
+  <button class="restart-button" bindtap="onRestart" hover-class="restart-button--pressed">
+    <text>重新开局</text>
+    <text class="restart-button__arrow">↻</text>
+  </button>
+</view>

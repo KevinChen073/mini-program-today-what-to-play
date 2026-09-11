@@ -15,6 +15,36 @@ const GAMES = [
     ]
   },
   {
+    id: 'challenge-wheel',
+    category: '聚会挑战',
+    title: '小游戏轮盘',
+    description: '转动彩色轮盘，随机抽取一项轻量的线下聚会挑战。',
+    players: '2 人以上',
+    duration: '随时可玩',
+    status: 'ready',
+    route: '/pages/challenge-wheel/challenge-wheel',
+    steps: [
+      '把手机放在大家都看得见的位置',
+      '点击中央按钮转动轮盘',
+      '按停下后的提示完成挑战'
+    ]
+  },
+  {
+    id: 'old-man',
+    category: '运气挑战',
+    title: '点老头',
+    description: '16 个方格里藏着 1 个地雷，轮流点击，看看谁会踩中。',
+    players: '2 人以上',
+    duration: '3 分钟',
+    status: 'ready',
+    route: '/pages/old-man/old-man',
+    steps: [
+      '每局随机藏入一个地雷',
+      '玩家轮流点开一个老头方格',
+      '点到地雷的人本轮失败'
+    ]
+  },
+  {
     id: 'draw-and-guess',
     category: '聚会热场',
     title: '你画我猜',

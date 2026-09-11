@@ -2,7 +2,9 @@
   "pages": [
     "pages/index/index",
     "pages/yes-no/yes-no",
-    "pages/yes-no-overview/yes-no-overview"
+    "pages/yes-no-overview/yes-no-overview",
+    "pages/challenge-wheel/challenge-wheel",
+    "pages/old-man/old-man"
   ],
   "window": {
     "navigationBarBackgroundColor": "#F6F1E5",

@@ -17,6 +17,21 @@ test('游戏列表包含“是与否”回答小游戏', () => {
   assert.equal(yesNoGame.route, '/pages/yes-no/yes-no')
 })
 
+test('游戏列表包含两个可直接进入的聚会小游戏', () => {
+  const wheelGame = GAMES.find((game) => game.id === 'challenge-wheel')
+  const oldManGame = GAMES.find((game) => game.id === 'old-man')
+
+  assert.ok(wheelGame)
+  assert.equal(wheelGame.title, '小游戏轮盘')
+  assert.equal(wheelGame.status, 'ready')
+  assert.equal(wheelGame.route, '/pages/challenge-wheel/challenge-wheel')
+
+  assert.ok(oldManGame)
+  assert.equal(oldManGame.title, '点老头')
+  assert.equal(oldManGame.status, 'ready')
+  assert.equal(oldManGame.route, '/pages/old-man/old-man')
+})
+
 test('换一个游戏时不会连续推荐当前项目', () => {
   const currentId = 'yes-no'
 

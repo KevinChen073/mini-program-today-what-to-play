@@ -1,0 +1,61 @@
+<view class="wheel-page">
+  <view class="wheel-header">
+    <text class="wheel-kicker">PARTY CHALLENGE</text>
+    <text class="wheel-title" aria-role="heading" aria-level="1">小游戏轮盘</text>
+    <text class="wheel-subtitle">把手机放在桌面中央，转一下，看看这一轮要做什么。</text>
+  </view>
+
+  <view class="wheel-stage">
+    <view class="wheel-pointer">
+      <view class="wheel-pointer__head"></view>
+      <view class="wheel-pointer__stem"></view>
+    </view>
+
+    <view
+      class="wheel-disc {{isSpinning ? 'wheel-disc--spinning' : ''}}"
+      style="transform: rotate({{wheelRotation}}deg);"
+      aria-label="十二格小游戏轮盘"
+    >
+      <view
+        class="wheel-label"
+        wx:for="{{wheelItems}}"
+        wx:key="id"
+        style="{{item.labelStyle}}"
+      >
+        <text class="wheel-label__number" style="{{item.numberStyle}}">{{item.number}}</text>
+      </view>
+      <view class="wheel-ring"></view>
+    </view>
+
+    <button
+      class="spin-button {{isSpinning ? 'spin-button--disabled' : ''}}"
+      bindtap="onSpin"
+      disabled="{{isSpinning}}"
+      hover-class="spin-button--pressed"
+      aria-label="{{isSpinning ? '轮盘转动中' : '开始转动轮盘'}}"
+    >
+      <text class="spin-button__main">{{isSpinning ? '…' : 'GO'}}</text>
+      <text class="spin-button__sub">{{isSpinning ? '转动中' : '点我开始'}}</text>
+    </button>
+  </view>
+
+  <view class="challenge-result {{selectedChallenge ? 'challenge-result--active' : ''}}">
+    <view wx:if="{{selectedChallenge}}">
+      <text class="result-kicker">本轮挑战</text>
+      <text class="result-title">{{selectedChallenge.title}}</text>
+      <text class="result-content">{{selectedChallenge.content}}</text>
+    </view>
+    <view wx:else class="result-placeholder">
+      <text class="result-placeholder__number">12</text>
+      <view>
+        <text class="result-placeholder__title">十二项轻量挑战</text>
+        <text class="result-placeholder__copy">点击 GO，让轮盘替大家做决定。</text>
+      </view>
+    </view>
+  </view>
+
+  <view class="responsible-note">
+    <text class="responsible-note__mark">!</text>
+    <text class="responsible-note__text">所有“喝”都可替换为水或其他饮料。未成年人请勿饮酒，成年人也请量力而行。</text>
+  </view>
+</view>

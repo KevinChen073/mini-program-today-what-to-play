@@ -37,6 +37,7 @@
 .ready-badge,
 .upcoming-index,
 .soon-badge,
+.mini-ready-badge,
 .upcoming-category,
 .upcoming-players {
   font-family: "DIN Alternate", "Arial Narrow", sans-serif;
@@ -194,7 +195,8 @@
 }
 
 .ready-badge,
-.soon-badge {
+.soon-badge,
+.mini-ready-badge {
   padding: 10rpx 16rpx;
   border-radius: 999rpx;
   font-size: 18rpx;
@@ -302,6 +304,24 @@
   background: #eae4d8;
   color: #858279;
   font-size: 16rpx;
+}
+
+.mini-ready-badge {
+  padding: 7rpx 12rpx;
+  background: #f0d36e;
+  color: #2c5944;
+  font-size: 16rpx;
+}
+
+.upcoming-game--ready {
+  border-color: rgba(31, 76, 58, 0.28);
+  background:
+    linear-gradient(145deg, rgba(220, 234, 224, 0.9), rgba(255, 253, 247, 0.94));
+  box-shadow: 0 14rpx 34rpx rgba(44, 82, 63, 0.12);
+}
+
+.upcoming-game--ready .upcoming-index {
+  color: #3d7c5d;
 }
 
 .upcoming-copy {
