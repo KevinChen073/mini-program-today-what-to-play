@@ -144,11 +144,8 @@ Page({
     const progressState = {
       seenCount: progress.seenCount,
       seenPercent: progress.percent,
-      totalQuestionCount: progress.totalCount
-    }
-
-    if (isNewQuestion) {
-      progressState.showCollectionFeedback = true
+      totalQuestionCount: progress.totalCount,
+      showCollectionFeedback: isNewQuestion
     }
 
     this.setData(progressState)

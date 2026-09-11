@@ -194,6 +194,9 @@ test('只有第一次看到新题时才显示收集反馈', () => {
   firstVisit.onLoad()
   assert.equal(firstVisit.data.showCollectionFeedback, true)
 
+  firstVisit.recordQuestionSeen(firstVisit.data.currentQuestion)
+  assert.equal(firstVisit.data.showCollectionFeedback, false)
+
   const repeatVisit = createPageInstance(['Q001'])
   repeatVisit.onLoad()
   assert.equal(repeatVisit.data.showCollectionFeedback, false)
