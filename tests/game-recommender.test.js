@@ -7,14 +7,16 @@ const {
   answerYesNoQuestion
 } = require('../utils/game-recommender')
 
-test('游戏列表包含“是与否”回答小游戏', () => {
-  const yesNoGame = GAMES.find((game) => game.id === 'yes-no')
+test('游戏列表把四种问答拆成四个可直接进入的入口', () => {
+  const questionGames = GAMES.filter((game) => game.group === 'question')
 
-  assert.ok(yesNoGame)
-  assert.equal(yesNoGame.title, '是与否')
-  assert.equal(yesNoGame.steps.length, 3)
-  assert.equal(yesNoGame.status, 'ready')
-  assert.equal(yesNoGame.route, '/pages/yes-no/yes-no')
+  assert.equal(questionGames.length, 4)
+  assert.deepEqual(
+    questionGames.map((game) => game.title),
+    ['喝酒', '情侣聊天', '百科问答', '快问快答']
+  )
+  assert.ok(questionGames.every((game) => game.status === 'ready'))
+  assert.ok(questionGames.every((game) => game.route.includes('?game=')))
 })
 
 test('游戏列表包含两个可直接进入的聚会小游戏', () => {
@@ -33,7 +35,7 @@ test('游戏列表包含两个可直接进入的聚会小游戏', () => {
 })
 
 test('换一个游戏时不会连续推荐当前项目', () => {
-  const currentId = 'yes-no'
+  const currentId = 'drinking'
 
   const recommendation = pickNextGame(currentId, () => 0)
 

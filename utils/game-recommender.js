@@ -1,19 +1,11 @@
+const { QUESTION_GAMES } = require('../data/question-games')
+
 const GAMES = [
-  {
-    id: 'yes-no',
-    category: '场景问答',
-    title: '是与否',
-    description: '从酒局、默契、交心和百科四组题库中抽题，让每次聚会都有话可聊。',
-    players: '2 人以上',
-    duration: '随时可玩',
-    status: 'ready',
-    route: '/pages/yes-no/yes-no',
-    steps: [
-      '选择适合当下关系和人数的场景',
-      '按刺激度、抽象程度与三观题筛选',
-      '轮流选择答案，百科题还会揭晓解释'
-    ]
-  },
+  ...QUESTION_GAMES.map((game) => ({
+    ...game,
+    description: game.shortDescription,
+    steps: game.helpSteps
+  })),
   {
     id: 'challenge-wheel',
     category: '聚会挑战',

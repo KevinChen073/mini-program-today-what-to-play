@@ -64,9 +64,18 @@ test('普通题选择后只标记当前选项且不生成正确答案反馈', ()
   assert.equal(answerState.options.find((option) => option.value === 'B').stateClass, 'selected')
 })
 
-test('百科题选择后标出正误、正确答案和解释', () => {
+test('百科题选择后先保持待揭晓状态', () => {
   const question = QUESTION_BANK.questions.find((item) => item.id === 'Q226')
   const answerState = createAnswerState(question, 'B')
+
+  assert.equal(answerState.answerRevealed, false)
+  assert.equal(answerState.answerFeedback, null)
+  assert.equal(answerState.options.find((option) => option.value === 'B').stateClass, 'selected')
+})
+
+test('百科题手动揭晓后标出正误、正确答案和解释', () => {
+  const question = QUESTION_BANK.questions.find((item) => item.id === 'Q226')
+  const answerState = createAnswerState(question, 'B', true)
 
   assert.equal(answerState.answerRevealed, true)
   assert.equal(answerState.answerFeedback.isCorrect, false)

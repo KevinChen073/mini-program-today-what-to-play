@@ -78,13 +78,13 @@ function createAnswerOptions(question) {
     .filter((option) => option.text)
 }
 
-function createAnswerState(question, requestedOption) {
+function createAnswerState(question, requestedOption, revealAnswer = false) {
   const baseOptions = createAnswerOptions(question)
   const selectedOption = baseOptions.some((option) => option.value === requestedOption)
     ? requestedOption
     : ''
   const isTrivia = Boolean(question && question.answer_type === 'MULTIPLE_CHOICE_4')
-  const answerRevealed = Boolean(isTrivia && selectedOption)
+  const answerRevealed = Boolean(isTrivia && selectedOption && revealAnswer)
   const isCorrect = Boolean(answerRevealed && selectedOption === question.correct_option)
   const options = baseOptions.map((option) => {
     let stateClass = 'idle'
