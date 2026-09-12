@@ -34,7 +34,7 @@ function createPageInstance() {
   return instance
 }
 
-test('轮盘转动期间忽略重复点击，结束后展示抽中的挑战', () => {
+test('轮盘保持十二格展示，转动结束后展示题库中的完整游戏', () => {
   const page = createPageInstance()
   const originalRandom = Math.random
   const originalSetTimeout = global.setTimeout
@@ -50,15 +50,19 @@ test('轮盘转动期间忽略重复点击，结束后展示抽中的挑战', ()
     page.onSpin()
     const firstRotation = page.data.wheelRotation
 
+    assert.equal(page.data.wheelItems.length, 12)
+    assert.equal(page.data.gameCount, 72)
     assert.equal(page.data.isSpinning, true)
-    assert.equal(page.data.selectedChallenge, null)
+    assert.equal(page.data.selectedGame, null)
 
     page.onSpin()
     assert.equal(page.data.wheelRotation, firstRotation)
 
     finishSpin()
     assert.equal(page.data.isSpinning, false)
-    assert.equal(page.data.selectedChallenge.id, 'together')
+    assert.equal(page.data.selectedGame.id, 'DG001')
+    assert.equal(page.data.selectedGame.title, '逢7必过')
+    assert.ok(page.data.selectedGame.steps.length > 0)
   } finally {
     Math.random = originalRandom
     global.setTimeout = originalSetTimeout

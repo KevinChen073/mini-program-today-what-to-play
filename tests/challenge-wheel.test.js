@@ -2,37 +2,41 @@ const test = require('node:test')
 const assert = require('node:assert/strict')
 
 const {
-  CHALLENGES,
-  pickChallengeIndex,
-  createSpin
+  DRINKING_GAMES,
+  WHEEL_SEGMENT_COUNT,
+  pickGameIndex,
+  createGameSpin
 } = require('../utils/challenge-wheel')
 
-test('轮盘提供 12 条可替换为非酒精饮料的本地挑战', () => {
-  assert.equal(CHALLENGES.length, 12)
-  assert.equal(new Set(CHALLENGES.map((item) => item.id)).size, 12)
-  assert.ok(CHALLENGES.every((item) => item.title && item.content))
-  assert.ok(CHALLENGES.every((item) => !/一杯|干杯|喝完/.test(item.content)))
+test('轮盘接入 72 条结构完整且不重复的本地游戏', () => {
+  assert.equal(WHEEL_SEGMENT_COUNT, 12)
+  assert.equal(DRINKING_GAMES.length, 72)
+  assert.equal(new Set(DRINKING_GAMES.map((item) => item.id)).size, 72)
+  assert.equal(new Set(DRINKING_GAMES.map((item) => item.title)).size, 72)
+  assert.ok(DRINKING_GAMES.every((item) => item.title && item.summary))
+  assert.ok(DRINKING_GAMES.every((item) => item.steps.length && item.tags.length && item.tips.length))
 })
 
-test('随机值落在首尾边界时会选中正确分区', () => {
-  assert.equal(pickChallengeIndex(12, () => 0), 0)
-  assert.equal(pickChallengeIndex(12, () => 0.999999), 11)
-  assert.equal(pickChallengeIndex(12, () => Number.NaN), 0)
+test('随机值落在首尾边界时会选中正确游戏', () => {
+  assert.equal(pickGameIndex(72, () => 0), 0)
+  assert.equal(pickGameIndex(72, () => 0.999999), 71)
+  assert.equal(pickGameIndex(72, () => Number.NaN), 0)
 })
 
-test('转动结果至少前进五圈并让目标分区停在指针处', () => {
-  const firstSpin = createSpin(12, 0, () => 0.25)
+test('72 项结果映射到 12 格视觉轮盘并至少前进五圈', () => {
+  const firstSpin = createGameSpin(72, 0, () => 0.25)
 
-  assert.equal(firstSpin.challengeIndex, 3)
+  assert.equal(firstSpin.gameIndex, 18)
+  assert.equal(firstSpin.segmentIndex, 6)
   assert.ok(firstSpin.rotation >= 5 * 360)
-  assert.equal(firstSpin.rotation % 360, 270)
+  assert.equal(firstSpin.rotation % 360, 180)
 
-  const secondSpin = createSpin(12, firstSpin.rotation, () => 0)
+  const secondSpin = createGameSpin(72, firstSpin.rotation, () => 0)
   assert.ok(secondSpin.rotation > firstSpin.rotation + 4 * 360)
   assert.equal(secondSpin.rotation % 360, 0)
 })
 
-test('分区数量必须是正整数', () => {
-  assert.throws(() => pickChallengeIndex(0, () => 0), /分区/)
-  assert.throws(() => createSpin(2.5, 0, () => 0), /分区/)
+test('题库数量必须是正整数', () => {
+  assert.throws(() => pickGameIndex(0, () => 0), /题库/)
+  assert.throws(() => createGameSpin(2.5, 0, () => 0), /题库/)
 })

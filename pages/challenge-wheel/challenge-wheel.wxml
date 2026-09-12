@@ -2,7 +2,7 @@
   <view class="wheel-header">
     <text class="wheel-kicker">PARTY CHALLENGE</text>
     <text class="wheel-title" aria-role="heading" aria-level="1">小游戏轮盘</text>
-    <text class="wheel-subtitle">把手机放在桌面中央，转一下，看看这一轮要做什么。</text>
+    <text class="wheel-subtitle">把手机放在桌面中央，转一下，从 {{gameCount}} 种聚会游戏里决定下一局。</text>
   </view>
 
   <view class="wheel-stage">
@@ -14,7 +14,7 @@
     <view
       class="wheel-disc {{isSpinning ? 'wheel-disc--spinning' : ''}}"
       style="transform: rotate({{wheelRotation}}deg);"
-      aria-label="十二格小游戏轮盘"
+      aria-label="十二格抽签轮盘，题库共 {{gameCount}} 项"
     >
       <view
         class="wheel-label"
@@ -39,23 +39,48 @@
     </button>
   </view>
 
-  <view class="challenge-result {{selectedChallenge ? 'challenge-result--active' : ''}}">
-    <view wx:if="{{selectedChallenge}}">
-      <text class="result-kicker">本轮挑战</text>
-      <text class="result-title">{{selectedChallenge.title}}</text>
-      <text class="result-content">{{selectedChallenge.content}}</text>
+  <view class="challenge-result {{selectedGame ? 'challenge-result--active' : ''}}">
+    <view wx:if="{{selectedGame}}">
+      <view class="result-heading">
+        <view>
+          <text class="result-kicker">本轮游戏 · {{selectedGame.id}}</text>
+          <text class="result-title">{{selectedGame.title}}</text>
+        </view>
+        <text class="result-count">题库 {{gameCount}}</text>
+      </view>
+      <text class="result-content">{{selectedGame.summary}}</text>
+
+      <view class="result-tags">
+        <text class="result-tag" wx:for="{{selectedGame.tags}}" wx:key="*this">{{item}}</text>
+      </view>
+
+      <view class="result-section">
+        <text class="result-section__title">怎么玩</text>
+        <view class="result-step" wx:for="{{selectedGame.steps}}" wx:key="*this">
+          <text class="result-step__number">{{index + 1}}</text>
+          <text class="result-step__text">{{item}}</text>
+        </view>
+      </view>
+
+      <view class="result-section result-section--tips">
+        <text class="result-section__title">现场提示</text>
+        <view class="result-tip" wx:for="{{selectedGame.tips}}" wx:key="*this">
+          <text class="result-tip__dot">·</text>
+          <text class="result-tip__text">{{item}}</text>
+        </view>
+      </view>
     </view>
     <view wx:else class="result-placeholder">
-      <text class="result-placeholder__number">12</text>
+      <text class="result-placeholder__number">{{gameCount}}</text>
       <view>
-        <text class="result-placeholder__title">十二项轻量挑战</text>
-        <text class="result-placeholder__copy">点击 GO，让轮盘替大家做决定。</text>
+        <text class="result-placeholder__title">七十二种聚会游戏</text>
+        <text class="result-placeholder__copy">12 格负责抽签，完整玩法会在停下后出现。</text>
       </view>
     </view>
   </view>
 
   <view class="responsible-note">
     <text class="responsible-note__mark">!</text>
-    <text class="responsible-note__text">所有“喝”都可替换为水或其他饮料。未成年人请勿饮酒，成年人也请量力而行。</text>
+    <text class="responsible-note__text">所有“喝”都可替换为水、动作、真心话或计分；任何人都可以跳过。未成年人请勿饮酒，成年人也请量力而行。</text>
   </view>
 </view>
