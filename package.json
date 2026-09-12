@@ -1,6 +1,6 @@
 {
   "name": "wechat-game-recommender",
-  "version": "1.4.0",
+  "version": "1.5.0",
   "private": true,
   "description": "一个最小可运行的微信小游戏推荐器",
   "scripts": {
