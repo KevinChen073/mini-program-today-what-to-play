@@ -1,13 +1,27 @@
 <view class="old-man-page">
   <view class="old-man-header">
     <view>
-      <text class="old-man-kicker">ONE BOMB · SIXTEEN TILES</text>
+      <text class="old-man-kicker">{{modeKicker}}</text>
       <text class="old-man-title" aria-role="heading" aria-level="1">点老头</text>
     </view>
     <view class="round-counter">
       <text class="round-counter__number">{{safeCount}}</text>
-      <text class="round-counter__label">/ 15 安全</text>
+      <text class="round-counter__label">/ {{safeTarget}} 已翻</text>
     </view>
+  </view>
+
+  <view class="mode-switch" aria-label="选择棋盘模式">
+    <button
+      class="mode-switch__button {{mode.id === item.id ? 'mode-switch__button--active' : ''}}"
+      wx:for="{{modes}}"
+      wx:key="id"
+      data-mode-id="{{item.id}}"
+      bindtap="onSelectMode"
+      hover-class="mode-switch__button--pressed"
+      aria-label="切换到{{item.label}}"
+    >
+      {{item.label}}
+    </button>
   </view>
 
   <view class="status-card status-card--{{gameStatus}}">
@@ -18,7 +32,7 @@
     </view>
   </view>
 
-  <view class="old-man-grid" aria-label="四乘四点老头棋盘">
+  <view class="old-man-grid old-man-grid--{{mode.id}}" aria-label="{{boardLabel}}">
     <button
       class="old-man-cell old-man-cell--{{item.stateClass}}"
       wx:for="{{cells}}"
@@ -41,7 +55,11 @@
     </view>
     <view class="legend-item">
       <text class="legend-dot legend-dot--mine"></text>
-      <text>点到唯一地雷，本轮结束</text>
+      <text>点到地雷，本轮结束（共 {{mode.mineCount}} 个）</text>
+    </view>
+    <view class="legend-item" wx:if="{{mode.kingCount}}">
+      <text class="legend-dot legend-dot--king"></text>
+      <text>点到国王，指定别人接受惩罚后继续</text>
     </view>
   </view>
 

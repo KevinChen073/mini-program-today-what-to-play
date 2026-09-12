@@ -47,22 +47,25 @@ test('帮助层承载玩法说明与酒精安全提示', () => {
   assert.ok(template.includes('bindtap="onCloseHelp"'))
 })
 
-test('首页用四张独立主题卡呈现四个问答游戏', () => {
+test('首页用同一套卡片呈现全部六个游戏', () => {
   const template = readProjectFile('pages/index/index.wxml')
 
-  assert.ok(template.includes('wx:for="{{questionGames}}"'))
-  assert.ok(template.includes('class="question-game-card question-game-card--{{item.theme}}"'))
+  assert.ok(template.includes('wx:for="{{games}}"'))
+  assert.ok(template.includes('class="game-card game-card--{{item.theme}}"'))
   assert.ok(template.includes('{{item.title}}'))
   assert.ok(template.includes('{{item.shortDescription}}'))
+  assert.equal((template.match(/wx:for="\{\{games\}\}"/g) || []).length, 1)
 })
 
-test('首页只展示可玩的游戏且不再使用容易遮挡卡片的横向列表', () => {
+test('首页只展示一组可玩游戏且不再分问答和聚会工具', () => {
   const template = readProjectFile('pages/index/index.wxml')
 
-  assert.ok(template.includes('class="other-games-grid"'))
-  assert.ok(template.includes('现在可玩'))
+  assert.ok(template.includes('class="game-grid"'))
   assert.equal(template.includes('待解锁'), false)
   assert.equal(template.includes('<scroll-view'), false)
+  assert.equal(template.includes('questionGames'), false)
+  assert.equal(template.includes('otherGames'), false)
+  assert.equal(template.includes('PARTY TOOLS'), false)
   assert.equal(template.includes("item.status === 'ready'"), false)
 })
 
@@ -91,20 +94,26 @@ test('长卡片和底部弹层可以纵向滚动，不会被页面边界裁掉',
   assert.match(wheelStyles, /\.wheel-page\s*\{[^}]*overflow-x:\s*hidden;/s)
 })
 
-test('轮盘页面包含十二分区、中央启动按钮和结果卡片', () => {
+test('轮盘页面包含十二分区、七十二项题库和完整玩法卡片', () => {
   const template = readProjectFile('pages/challenge-wheel/challenge-wheel.wxml')
 
   assert.ok(template.includes('class="wheel-disc'))
   assert.ok(template.includes('bindtap="onSpin"'))
   assert.ok(template.includes('class="challenge-result'))
+  assert.ok(template.includes('{{gameCount}}'))
+  assert.ok(template.includes('selectedGame.steps'))
+  assert.ok(template.includes('selectedGame.tags'))
+  assert.ok(template.includes('selectedGame.tips'))
 })
 
-test('点老头页面包含四乘四棋盘和重新开局按钮', () => {
+test('点老头页面支持模式切换、动态棋盘和国王牌说明', () => {
   const template = readProjectFile('pages/old-man/old-man.wxml')
 
-  assert.ok(template.includes('class="old-man-grid"'))
+  assert.ok(template.includes('bindtap="onSelectMode"'))
+  assert.ok(template.includes('old-man-grid--{{mode.id}}'))
   assert.ok(template.includes('bindtap="onTapCell"'))
   assert.ok(template.includes('bindtap="onRestart"'))
+  assert.ok(template.includes('legend-dot--king'))
 })
 
 test('题库总览支持回看已收集题目和重置进度', () => {

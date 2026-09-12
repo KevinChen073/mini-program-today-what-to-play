@@ -14,6 +14,38 @@
   align-items: center;
 }
 
+.mode-switch {
+  display: flex;
+  margin-top: 28rpx;
+  padding: 7rpx;
+  border: 2rpx solid rgba(31, 76, 58, 0.14);
+  border-radius: 23rpx;
+  background: rgba(255, 253, 247, 0.72);
+}
+
+.mode-switch__button {
+  width: 50% !important;
+  height: 74rpx;
+  margin: 0;
+  padding: 0 12rpx;
+  border-radius: 17rpx;
+  background: transparent;
+  color: #758078;
+  font-size: 22rpx;
+  font-weight: 700;
+  line-height: 74rpx;
+}
+
+.mode-switch__button--active {
+  background: #204c3b;
+  box-shadow: 0 8rpx 18rpx rgba(31, 76, 58, 0.2);
+  color: #f4d677;
+}
+
+.mode-switch__button--pressed {
+  opacity: 0.82;
+}
+
 .old-man-header {
   justify-content: space-between;
 }
@@ -68,7 +100,7 @@
 }
 
 .status-card {
-  margin-top: 34rpx;
+  margin-top: 24rpx;
   padding: 24rpx;
   border-radius: 26rpx;
   background: #1f4c3a;
@@ -123,9 +155,17 @@
 
 .old-man-grid {
   display: grid;
-  margin-top: 34rpx;
-  grid-template-columns: repeat(4, 1fr);
+  margin-top: 28rpx;
   gap: 16rpx;
+}
+
+.old-man-grid--classic {
+  grid-template-columns: repeat(4, 1fr);
+}
+
+.old-man-grid--expanded {
+  grid-template-columns: repeat(6, 1fr);
+  gap: 11rpx;
 }
 
 .old-man-cell {
@@ -162,6 +202,28 @@
   border-color: #d98275;
   background: #f6d8d3;
   color: #a6463d;
+}
+
+.old-man-cell--king {
+  border-color: #dab64f;
+  background: linear-gradient(145deg, #fff2b9, #efd072);
+  color: #765019;
+  box-shadow: 0 10rpx 24rpx rgba(167, 118, 30, 0.18);
+}
+
+.old-man-grid--expanded .old-man-cell {
+  height: 102rpx;
+  border-radius: 19rpx;
+}
+
+.old-man-grid--expanded .old-man-cell__icon {
+  font-size: 37rpx;
+}
+
+.old-man-grid--expanded .old-man-cell__number {
+  right: 8rpx;
+  bottom: 7rpx;
+  font-size: 14rpx;
 }
 
 .old-man-cell--pressed {
@@ -219,6 +281,11 @@
 
 .legend-dot--mine {
   background: #d66558;
+}
+
+.legend-dot--king {
+  background: #d6aa34;
+  box-shadow: 0 0 0 4rpx rgba(214, 170, 52, 0.16);
 }
 
 .restart-button {

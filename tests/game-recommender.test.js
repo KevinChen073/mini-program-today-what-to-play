@@ -26,11 +26,13 @@ test('游戏列表包含两个可直接进入的聚会小游戏', () => {
   assert.ok(wheelGame)
   assert.equal(wheelGame.title, '小游戏轮盘')
   assert.equal(wheelGame.status, 'ready')
+  assert.equal(wheelGame.theme, 'wheel')
   assert.equal(wheelGame.route, '/pages/challenge-wheel/challenge-wheel')
 
   assert.ok(oldManGame)
   assert.equal(oldManGame.title, '点老头')
   assert.equal(oldManGame.status, 'ready')
+  assert.equal(oldManGame.theme, 'king')
   assert.equal(oldManGame.route, '/pages/old-man/old-man')
 })
 

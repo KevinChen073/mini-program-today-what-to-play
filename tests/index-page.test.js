@@ -18,14 +18,17 @@ function loadPageDefinition() {
 
 test('首页数据只包含六个当前可玩游戏', () => {
   const page = loadPageDefinition()
-  const displayedGames = [...page.data.questionGames, ...page.data.otherGames]
+  const displayedGames = page.data.games
 
-  assert.equal(page.data.questionGames.length, 4)
+  assert.equal(displayedGames.length, 6)
   assert.deepEqual(
-    page.data.otherGames.map((game) => game.title),
-    ['小游戏轮盘', '点老头']
+    displayedGames.map((game) => game.title),
+    ['喝酒', '情侣聊天', '百科问答', '快问快答', '小游戏轮盘', '点老头']
   )
   assert.ok(displayedGames.every((game) => game.status === 'ready'))
+  assert.ok(displayedGames.every((game) => game.theme))
   assert.equal(page.data.readyGameCount, '06')
   assert.equal(page.data.gameCount, '06')
+  assert.equal(page.data.questionGames, undefined)
+  assert.equal(page.data.otherGames, undefined)
 })

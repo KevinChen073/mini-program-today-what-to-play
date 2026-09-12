@@ -8,8 +8,7 @@ const playableGames = indexedGames.filter((game) => game.status === 'ready')
 
 Page({
   data: {
-    questionGames: playableGames.filter((game) => game.group === 'question'),
-    otherGames: playableGames.filter((game) => game.group !== 'question'),
+    games: playableGames,
     readyGameCount: String(playableGames.length).padStart(2, '0'),
     gameCount: String(playableGames.length).padStart(2, '0')
   },

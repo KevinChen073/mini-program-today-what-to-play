@@ -17,62 +17,32 @@
 
   <view class="section-heading">
     <view>
-      <text class="section-kicker">QUESTION GAMES</text>
-      <text class="section-title" aria-role="heading" aria-level="2">四种问答，四种气氛</text>
+      <text class="section-kicker">ALL GAMES</text>
+      <text class="section-title" aria-role="heading" aria-level="2">六种游戏，一桌开玩</text>
     </view>
-    <text class="section-note">各自独立</text>
+    <text class="section-note">点击即玩</text>
   </view>
 
-  <view class="question-game-grid">
+  <view class="game-grid">
     <button
-      class="question-game-card question-game-card--{{item.theme}}"
-      wx:for="{{questionGames}}"
+      class="game-card game-card--{{item.theme}}"
+      wx:for="{{games}}"
       wx:key="id"
       data-game-id="{{item.id}}"
       bindtap="onOpenGame"
-      hover-class="question-game-card--pressed"
+      hover-class="game-card--pressed"
       aria-label="进入{{item.title}}"
     >
-      <view class="question-game-card__topline">
-        <text class="question-game-card__index">{{item.displayIndex}}</text>
-        <text class="question-game-card__arrow">↗</text>
+      <view class="game-card__topline">
+        <text class="game-card__index">{{item.displayIndex}}</text>
+        <text class="game-card__arrow">↗</text>
       </view>
-      <view class="question-game-card__copy">
-        <text class="question-game-card__category">{{item.category}}</text>
-        <text class="question-game-card__title">{{item.title}}</text>
-        <text class="question-game-card__description">{{item.shortDescription}}</text>
+      <view class="game-card__copy">
+        <text class="game-card__category">{{item.category}}</text>
+        <text class="game-card__title">{{item.title}}</text>
+        <text class="game-card__description">{{item.shortDescription}}</text>
       </view>
-      <text class="question-game-card__meta">{{item.players}}</text>
-    </button>
-  </view>
-
-  <view class="section-heading section-heading--more">
-    <view>
-      <text class="section-kicker">PARTY TOOLS</text>
-      <text class="section-title" aria-role="heading" aria-level="2">再来点别的玩法</text>
-    </view>
-    <text class="section-note">直接开玩</text>
-  </view>
-
-  <view class="other-games-grid">
-    <button
-      class="other-game other-game--ready"
-      wx:for="{{otherGames}}"
-      wx:key="id"
-      data-game-id="{{item.id}}"
-      bindtap="onOpenGame"
-      hover-class="other-game--pressed"
-      aria-label="进入{{item.title}}"
-    >
-      <view class="other-game__topline">
-        <text class="other-game__index">{{item.displayIndex}}</text>
-        <text class="ready-badge">现在可玩</text>
-      </view>
-      <view>
-        <text class="other-game__title">{{item.title}}</text>
-        <text class="other-game__category">{{item.category}}</text>
-      </view>
-      <text class="other-game__meta">{{item.players}} · 点击开始</text>
+      <text class="game-card__meta">{{item.players}} · {{item.duration}}</text>
     </button>
   </view>
 

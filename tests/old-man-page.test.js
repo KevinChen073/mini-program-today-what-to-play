@@ -42,7 +42,7 @@ function createPageInstance() {
   return instance
 }
 
-test('点老头页面开局显示十六个未翻开方格', () => {
+test('点老头页面默认显示三十个未翻开方格', () => {
   const page = createPageInstance()
   const originalRandom = Math.random
   Math.random = () => 0
@@ -53,7 +53,9 @@ test('点老头页面开局显示十六个未翻开方格', () => {
     Math.random = originalRandom
   }
 
-  assert.equal(page.data.cells.length, 16)
+  assert.equal(page.data.mode.id, 'expanded')
+  assert.equal(page.data.cells.length, 30)
+  assert.equal(page.data.safeTarget, 28)
   assert.equal(page.data.safeCount, 0)
   assert.equal(page.data.gameStatus, 'playing')
   assert.ok(page.data.cells.every((cell) => cell.icon === '👴'))
@@ -76,4 +78,35 @@ test('点到地雷会结束本局并弹出提醒', () => {
   assert.equal(page.data.cells[0].icon, '💣')
   assert.equal(page.modals.length, 1)
   assert.match(page.modals[0].title, /地雷/)
+})
+
+test('点到国王牌会提示指定别人惩罚且继续本局', () => {
+  const page = createPageInstance()
+  const originalRandom = Math.random
+  Math.random = () => 0
+
+  try {
+    page.onLoad()
+  } finally {
+    Math.random = originalRandom
+  }
+
+  page.onTapCell({ currentTarget: { dataset: { index: 2 } } })
+
+  assert.equal(page.data.gameStatus, 'playing')
+  assert.equal(page.data.cells[2].icon, '♛')
+  assert.equal(page.modals.length, 1)
+  assert.match(page.modals[0].title, /国王/)
+  assert.equal(page.modals[0].showCancel, false)
+})
+
+test('可切回经典 4 × 4 模式并立即重新开局', () => {
+  const page = createPageInstance()
+  page.onLoad()
+
+  page.onSelectMode({ currentTarget: { dataset: { modeId: 'classic' } } })
+
+  assert.equal(page.data.mode.id, 'classic')
+  assert.equal(page.data.cells.length, 16)
+  assert.equal(page.data.safeTarget, 15)
 })
