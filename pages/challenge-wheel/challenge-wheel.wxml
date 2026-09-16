@@ -1,8 +1,7 @@
 <view class="wheel-page">
   <view class="wheel-header">
-    <text class="wheel-kicker">PARTY CHALLENGE</text>
     <text class="wheel-title" aria-role="heading" aria-level="1">小游戏轮盘</text>
-    <text class="wheel-subtitle">把手机放在桌面中央，转一下，从 {{gameCount}} 种聚会游戏里决定下一局。</text>
+    <text class="wheel-subtitle">{{gameCount}} 种玩法，转到哪个玩哪个。</text>
   </view>
 
   <view class="wheel-stage">
@@ -35,7 +34,7 @@
       aria-label="{{isSpinning ? '轮盘转动中' : '开始转动轮盘'}}"
     >
       <text class="spin-button__main">{{isSpinning ? '…' : 'GO'}}</text>
-      <text class="spin-button__sub">{{isSpinning ? '转动中' : '点我开始'}}</text>
+      <text class="spin-button__sub">{{isSpinning ? '转动中' : '开始'}}</text>
     </button>
   </view>
 
@@ -43,16 +42,11 @@
     <view wx:if="{{selectedGame}}">
       <view class="result-heading">
         <view>
-          <text class="result-kicker">本轮游戏 · {{selectedGame.id}}</text>
+          <text class="result-kicker">本轮游戏</text>
           <text class="result-title">{{selectedGame.title}}</text>
         </view>
-        <text class="result-count">题库 {{gameCount}}</text>
       </view>
       <text class="result-content">{{selectedGame.summary}}</text>
-
-      <view class="result-tags">
-        <text class="result-tag" wx:for="{{selectedGame.tags}}" wx:key="*this">{{item}}</text>
-      </view>
 
       <view class="result-section">
         <text class="result-section__title">怎么玩</text>
@@ -73,14 +67,10 @@
     <view wx:else class="result-placeholder">
       <text class="result-placeholder__number">{{gameCount}}</text>
       <view>
-        <text class="result-placeholder__title">七十二种聚会游戏</text>
-        <text class="result-placeholder__copy">12 格负责抽签，完整玩法会在停下后出现。</text>
+        <text class="result-placeholder__title">种聚会游戏</text>
+        <text class="result-placeholder__copy">点击 GO 开始</text>
       </view>
     </view>
   </view>
 
-  <view class="responsible-note">
-    <text class="responsible-note__mark">!</text>
-    <text class="responsible-note__text">所有“喝”都可替换为水、动作、真心话或计分；任何人都可以跳过。未成年人请勿饮酒，成年人也请量力而行。</text>
-  </view>
 </view>

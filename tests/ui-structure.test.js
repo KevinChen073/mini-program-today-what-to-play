@@ -32,19 +32,23 @@ test('答案区分别提供是与否图形、A VS B 双卡和百科揭晓', () =
   assert.ok(template.includes('class="trivia-option'))
   assert.ok(template.includes('bindtap="onRevealAnswer"'))
   assert.ok(template.includes('揭晓谜底'))
-  assert.ok(template.includes('class="host-mode-note"'))
+  assert.equal(template.includes('class="host-mode-note"'), false)
+  assert.equal(template.includes('class="binary-answer__caption"'), false)
+  assert.equal(template.includes('class="versus-card__pick"'), false)
   assert.equal(template.includes('bindtap="onSelectAnswer"'), false)
   assert.equal(template.includes('data-option="{{item.value}}"'), false)
 })
 
-test('帮助层承载玩法说明与酒精安全提示', () => {
+test('帮助层承载玩法说明且不显示已移除的饮酒提示', () => {
   const template = readProjectFile('pages/yes-no/yes-no.wxml')
+  const wheelTemplate = readProjectFile('pages/challenge-wheel/challenge-wheel.wxml')
 
   assert.ok(template.includes('wx:if="{{showHelp}}"'))
   assert.ok(template.includes('class="help-sheet '))
   assert.ok(template.includes('game.helpSteps'))
   assert.ok(template.includes('game.safetyNote'))
   assert.ok(template.includes('bindtap="onCloseHelp"'))
+  assert.equal(wheelTemplate.includes('未成年人请勿饮酒'), false)
 })
 
 test('首页用同一套卡片呈现全部六个游戏', () => {
@@ -55,6 +59,35 @@ test('首页用同一套卡片呈现全部六个游戏', () => {
   assert.ok(template.includes('{{item.title}}'))
   assert.ok(template.includes('{{item.shortDescription}}'))
   assert.equal((template.match(/wx:for="\{\{games\}\}"/g) || []).length, 1)
+})
+
+test('首页、导航与项目元数据统一使用今晚玩什么', () => {
+  const template = readProjectFile('pages/index/index.wxml')
+  const appConfig = JSON.parse(readProjectFile('app.json'))
+  const pageConfig = JSON.parse(readProjectFile('pages/index/index.json'))
+  const projectConfig = JSON.parse(readProjectFile('project.config.json'))
+  const packageConfig = JSON.parse(readProjectFile('package.json'))
+  const appSource = readProjectFile('app.js')
+
+  assert.ok(template.includes('/assets/brand/logo-penggeju.png'))
+  assert.ok(template.includes('今晚玩什么'))
+  assert.ok(template.includes('今晚玩什么？'))
+  assert.ok(template.includes('选个游戏'))
+  assert.equal(template.includes('线下聚会助手'), false)
+  assert.equal(template.includes('点击即玩'), false)
+  assert.equal(template.includes('不用登录'), false)
+  assert.equal(template.includes('不用建房'), false)
+  assert.equal(template.includes('class="game-counter"'), false)
+  assert.equal(template.includes('class="game-card__category"'), false)
+  assert.equal(template.includes('class="local-note"'), false)
+  assert.equal(template.includes('碰个局'), false)
+  assert.equal(appConfig.window.navigationBarTitleText, '今晚玩什么')
+  assert.equal(pageConfig.navigationBarTitleText, '今晚玩什么')
+  assert.equal(projectConfig.description, '今晚玩什么')
+  assert.equal(projectConfig.projectname, '今晚玩什么')
+  assert.equal(packageConfig.description, '今晚玩什么')
+  assert.ok(appSource.includes("appName: '今晚玩什么'"))
+  assert.ok(fs.existsSync(path.join(__dirname, '..', 'assets', 'brand', 'logo-penggeju.png')))
 })
 
 test('首页只展示一组可玩游戏且不再分问答和聚会工具', () => {
@@ -102,18 +135,44 @@ test('轮盘页面包含十二分区、七十二项题库和完整玩法卡片',
   assert.ok(template.includes('class="challenge-result'))
   assert.ok(template.includes('{{gameCount}}'))
   assert.ok(template.includes('selectedGame.steps'))
-  assert.ok(template.includes('selectedGame.tags'))
   assert.ok(template.includes('selectedGame.tips'))
+  assert.equal(template.includes('PARTY CHALLENGE'), false)
+  assert.equal(template.includes('selectedGame.tags'), false)
+  assert.equal(template.includes('selectedGame.id'), false)
+  assert.equal(template.includes('class="result-count"'), false)
 })
 
-test('点老头页面支持模式切换、动态棋盘和国王牌说明', () => {
+test('点老头页面使用精简说明和林肯图片弹层', () => {
   const template = readProjectFile('pages/old-man/old-man.wxml')
+  const imagePath = path.join(__dirname, '..', 'assets', 'old-man', 'lincoln-watching-512.png')
 
   assert.ok(template.includes('bindtap="onSelectMode"'))
   assert.ok(template.includes('old-man-grid--{{mode.id}}'))
   assert.ok(template.includes('bindtap="onTapCell"'))
   assert.ok(template.includes('bindtap="onRestart"'))
-  assert.ok(template.includes('legend-dot--king'))
+  assert.ok(template.includes('手气爆棚！'))
+  assert.ok(template.includes('点一张，没点中就消失。'))
+  assert.ok(template.includes('wx:if="{{showOldManAlert}}"'))
+  assert.ok(template.includes('src="{{oldManAlertImage}}"'))
+  assert.ok(template.includes('{{oldManAlertText}}'))
+  assert.ok(template.includes('bindtap="onRestartFromAlert"'))
+  assert.equal(template.includes('class="status-card'), false)
+  assert.equal(template.includes('class="game-legend"'), false)
+  assert.equal(template.includes('modeKicker'), false)
+  assert.ok(fs.existsSync(imagePath))
+})
+
+test('点老头卡片消失和命中弹层提供短动画', () => {
+  const styles = readProjectFile('pages/old-man/old-man.wxss')
+
+  assert.match(styles, /\.old-man-cell--gone\s*\{[^}]*animation:\s*old-man-card-vanish/s)
+  assert.ok(styles.includes('@keyframes old-man-card-vanish'))
+  assert.match(styles, /\.old-man-alert\s*\{[^}]*animation:\s*old-man-alert-fade-in/s)
+  assert.match(styles, /\.old-man-alert__card\s*\{[^}]*animation:\s*old-man-alert-pop-in/s)
+  assert.match(styles, /\.old-man-alert__image\s*\{[^}]*animation:\s*old-man-image-watch/s)
+  assert.ok(styles.includes('@keyframes old-man-alert-fade-in'))
+  assert.ok(styles.includes('@keyframes old-man-alert-pop-in'))
+  assert.ok(styles.includes('@keyframes old-man-image-watch'))
 })
 
 test('题库总览支持回看已收集题目和重置进度', () => {
@@ -122,6 +181,10 @@ test('题库总览支持回看已收集题目和重置进度', () => {
   assert.ok(template.includes('bindtap="onOpenQuestionPreview"'))
   assert.ok(template.includes('bindtap="onResetProgress"'))
   assert.ok(template.includes('class="question-preview"'))
+  assert.equal(template.includes('COLLECTION · 300'), false)
+  assert.equal(template.includes('本机收集'), false)
+  assert.equal(template.includes('YOUR PROGRESS'), false)
+  assert.equal(template.includes('class="local-note"'), false)
 })
 
 test('V3 题库总览按四个场景分组并展示运行选项', () => {

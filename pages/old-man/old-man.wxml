@@ -1,12 +1,12 @@
 <view class="old-man-page">
   <view class="old-man-header">
     <view>
-      <text class="old-man-kicker">{{modeKicker}}</text>
       <text class="old-man-title" aria-role="heading" aria-level="1">点老头</text>
+      <text class="old-man-subtitle">手气爆棚！</text>
     </view>
     <view class="round-counter">
       <text class="round-counter__number">{{safeCount}}</text>
-      <text class="round-counter__label">/ {{safeTarget}} 已翻</text>
+      <text class="round-counter__label">/ {{safeTarget}} 已消失</text>
     </view>
   </view>
 
@@ -24,13 +24,7 @@
     </button>
   </view>
 
-  <view class="status-card status-card--{{gameStatus}}">
-    <view class="status-card__mark">{{gameStatus === 'lost' ? '!' : gameStatus === 'won' ? '✓' : '?'}}</view>
-    <view class="status-card__copy">
-      <text class="status-card__title">{{statusTitle}}</text>
-      <text class="status-card__text">{{statusText}}</text>
-    </view>
-  </view>
+  <text class="old-man-hint">点一张，没点中就消失。</text>
 
   <view class="old-man-grid old-man-grid--{{mode.id}}" aria-label="{{boardLabel}}">
     <button
@@ -48,23 +42,27 @@
     </button>
   </view>
 
-  <view class="game-legend">
-    <view class="legend-item">
-      <text class="legend-dot legend-dot--safe"></text>
-      <text>点开安全格，继续下一位</text>
-    </view>
-    <view class="legend-item">
-      <text class="legend-dot legend-dot--mine"></text>
-      <text>点到地雷，本轮结束（共 {{mode.mineCount}} 个）</text>
-    </view>
-    <view class="legend-item" wx:if="{{mode.kingCount}}">
-      <text class="legend-dot legend-dot--king"></text>
-      <text>点到国王，指定别人接受惩罚后继续</text>
-    </view>
-  </view>
-
   <button class="restart-button" bindtap="onRestart" hover-class="restart-button--pressed">
     <text>重新开局</text>
     <text class="restart-button__arrow">↻</text>
   </button>
+
+  <view
+    wx:if="{{showOldManAlert}}"
+    class="old-man-alert"
+    catchtouchmove="onAlertTouchMove"
+    aria-role="dialog"
+    aria-label="{{oldManAlertText}}"
+  >
+    <view class="old-man-alert__card">
+      <image
+        class="old-man-alert__image"
+        src="{{oldManAlertImage}}"
+        mode="aspectFit"
+        aria-label="林肯卡通图"
+      ></image>
+      <text class="old-man-alert__title">{{oldManAlertText}}</text>
+      <button class="old-man-alert__button" bindtap="onRestartFromAlert">再来一局</button>
+    </view>
+  </view>
 </view>

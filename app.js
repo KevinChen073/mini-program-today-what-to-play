@@ -1,5 +1,5 @@
 App({
   globalData: {
-    appName: '今天玩什么'
+    appName: '今晚玩什么'
   }
 })

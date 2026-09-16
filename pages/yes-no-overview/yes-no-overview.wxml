@@ -1,20 +1,11 @@
 <view class="overview-shell">
   <view class="overview-intro">
-    <view class="intro-topline">
-      <text class="overview-kicker">COLLECTION · 300</text>
-      <view class="collection-stamp">
-        <text class="collection-stamp__check">✓</text>
-        <text>本机收集</text>
-      </view>
-    </view>
-    <text class="overview-title" aria-role="heading" aria-level="1">题库总览</text>
-    <text class="overview-subtitle">四个场景各 75 道。每次抽到新题，就点亮对应场景里的一张编号卡。</text>
+    <text class="overview-title" aria-role="heading" aria-level="1">题库</text>
   </view>
 
   <view class="progress-card" aria-label="已看 {{seenCount}} 道，共 {{totalCount}} 道">
     <view class="progress-heading">
       <view>
-        <text class="progress-kicker">YOUR PROGRESS</text>
         <text class="progress-message">{{progressMessage}}</text>
       </view>
       <view class="progress-count">
@@ -82,10 +73,6 @@
     </view>
   </view>
 
-  <view class="local-note">
-    <text class="local-note__mark">i</text>
-    <text>轻触绿色编号可以回看题目；收集进度只留在当前微信设备。</text>
-  </view>
 </view>
 
 <view
@@ -98,8 +85,7 @@
     <view class="preview-handle"></view>
     <view class="preview-topline">
       <view>
-        <text class="preview-kicker">COLLECTED CARD</text>
-        <text class="preview-number">NO. {{selectedQuestion.number}}</text>
+        <text class="preview-number">#{{selectedQuestion.number}}</text>
       </view>
       <button
         class="preview-close"

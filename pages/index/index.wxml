@@ -1,26 +1,14 @@
 <view class="home-shell">
   <view class="home-hero">
-    <view class="brand-row">
-      <text class="brand-mark">PLAY TOGETHER</text>
-      <view class="brand-line"></view>
-      <text class="eyebrow">线下聚会助手</text>
+    <view class="brand-lockup">
+      <image class="brand-logo" src="/assets/brand/logo-penggeju.png" mode="aspectFit" aria-label="今晚玩什么 Logo"></image>
+      <text class="brand-name">今晚玩什么</text>
     </view>
-    <view class="hero-heading">
-      <text class="home-title" aria-role="heading" aria-level="1">今晚，玩哪一局</text>
-      <view class="game-counter">
-        <text class="game-counter__ready">{{readyGameCount}}</text>
-        <text class="game-counter__total">/ {{gameCount}}</text>
-      </view>
-    </view>
-    <text class="home-subtitle">不用登录，不用建房。选一个游戏，把手机放在大家中间。</text>
+    <text class="home-title" aria-role="heading" aria-level="1">今晚玩什么？</text>
   </view>
 
   <view class="section-heading">
-    <view>
-      <text class="section-kicker">ALL GAMES</text>
-      <text class="section-title" aria-role="heading" aria-level="2">六种游戏，一桌开玩</text>
-    </view>
-    <text class="section-note">点击即玩</text>
+    <text class="section-title" aria-role="heading" aria-level="2">选个游戏</text>
   </view>
 
   <view class="game-grid">
@@ -38,7 +26,6 @@
         <text class="game-card__arrow">↗</text>
       </view>
       <view class="game-card__copy">
-        <text class="game-card__category">{{item.category}}</text>
         <text class="game-card__title">{{item.title}}</text>
         <text class="game-card__description">{{item.shortDescription}}</text>
       </view>
@@ -46,8 +33,4 @@
     </button>
   </view>
 
-  <view class="local-note">
-    <text class="local-note__mark">✓</text>
-    <text class="local-note__text">游戏和收集进度留在本机，选择的答案不会保存。</text>
-  </view>
 </view>

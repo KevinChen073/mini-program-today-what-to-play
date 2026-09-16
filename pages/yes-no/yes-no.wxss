@@ -99,7 +99,6 @@
 .question-card__footer,
 .versus-card__letter,
 .trivia-option__letter,
-.help-sheet__kicker,
 .help-step__number {
   font-family: "DIN Alternate", "Arial Narrow", sans-serif;
   letter-spacing: 2rpx;
@@ -311,44 +310,6 @@
   color: #111111;
 }
 
-.host-mode-note {
-  display: flex;
-  min-height: 58rpx;
-  margin-top: 22rpx;
-  padding: 11rpx 16rpx;
-  align-items: center;
-  border: 2rpx solid currentColor;
-  border-radius: 999rpx;
-  font-size: 19rpx;
-  font-weight: 700;
-  line-height: 1.35;
-  opacity: 0.72;
-}
-
-.host-mode-note__icon {
-  margin-right: 12rpx;
-  font-size: 13rpx;
-}
-
-.game-page--black-gold .host-mode-note {
-  background: rgba(214, 173, 85, 0.08);
-  color: #efd792;
-}
-
-.game-page--pink .host-mode-note {
-  background: rgba(255, 255, 255, 0.54);
-  color: #9d4d66;
-}
-
-.game-page--blue .host-mode-note {
-  background: rgba(255, 255, 255, 0.58);
-  color: #16578f;
-}
-
-.game-page--black .host-mode-note {
-  color: #c8ff31;
-}
-
 .binary-answer {
   margin-top: 22rpx;
   justify-content: center;
@@ -398,14 +359,6 @@
   text-overflow: ellipsis;
   white-space: nowrap;
   opacity: 0.68;
-}
-
-.binary-answer__caption {
-  margin-top: 10rpx;
-  font-size: 16rpx;
-  font-weight: 800;
-  letter-spacing: 2rpx;
-  opacity: 0.55;
 }
 
 .game-page--black-gold .binary-answer__cue--A {
@@ -475,13 +428,6 @@
   font-size: 32rpx;
   font-weight: 900;
   line-height: 1.35;
-}
-
-.versus-card__pick {
-  font-size: 18rpx;
-  font-weight: 800;
-  letter-spacing: 1rpx;
-  opacity: 0.56;
 }
 
 .versus-badge {
@@ -822,17 +768,9 @@
   justify-content: space-between;
 }
 
-.help-sheet__kicker,
 .help-sheet__title,
 .help-sheet__audience {
   display: block;
-}
-
-.help-sheet__kicker {
-  margin-bottom: 9rpx;
-  color: #9a7145;
-  font-size: 17rpx;
-  font-weight: 800;
 }
 
 .help-sheet__title {

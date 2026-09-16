@@ -34,6 +34,17 @@ test('缺少或无效游戏参数时兼容旧链接并进入快问快答', () =>
   assert.equal(getQuestionGame('drinking').scene, '酒局')
 })
 
+test('原酒局入口改为熟人冒犯并去除饮酒提示', () => {
+  const friendQuestions = getQuestionGame('drinking')
+
+  assert.equal(friendQuestions.title, '熟人‘冒犯’')
+  assert.equal(friendQuestions.category, '朋友问答')
+  assert.equal(friendQuestions.kicker, '朋友问答')
+  assert.equal(friendQuestions.helpAudience, '适合熟人朋友聚会。')
+  assert.equal(friendQuestions.safetyNote, '')
+  assert.doesNotMatch(JSON.stringify(friendQuestions), /未成年人|饮酒|喝酒/)
+})
+
 test('每个问答游戏都提供首页信息和按需帮助内容', () => {
   for (const game of QUESTION_GAMES) {
     assert.ok(game.title)

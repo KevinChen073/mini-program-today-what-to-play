@@ -7,8 +7,6 @@
 }
 
 .old-man-header,
-.status-card,
-.legend-item,
 .restart-button {
   display: flex;
   align-items: center;
@@ -50,24 +48,23 @@
   justify-content: space-between;
 }
 
-.old-man-kicker {
-  display: block;
-  color: #9b7347;
-  font-family: "DIN Alternate", "Arial Narrow", sans-serif;
-  font-size: 18rpx;
-  font-weight: 700;
-  letter-spacing: 2rpx;
-}
-
 .old-man-title {
   display: block;
-  margin-top: 10rpx;
   color: #173c2e;
   font-family: "Songti SC", "STSong", serif;
   font-size: 54rpx;
   font-weight: 700;
   letter-spacing: 3rpx;
   line-height: 1.2;
+}
+
+.old-man-subtitle {
+  display: block;
+  margin-top: 8rpx;
+  color: #9b7347;
+  font-size: 22rpx;
+  font-weight: 700;
+  letter-spacing: 2rpx;
 }
 
 .round-counter {
@@ -99,58 +96,12 @@
   letter-spacing: 1rpx;
 }
 
-.status-card {
-  margin-top: 24rpx;
-  padding: 24rpx;
-  border-radius: 26rpx;
-  background: #1f4c3a;
-  box-shadow: 0 18rpx 40rpx rgba(31, 76, 58, 0.14);
-  color: #fffdf7;
-}
-
-.status-card--lost {
-  background: #a6463d;
-}
-
-.status-card--won {
-  background: #2f7254;
-}
-
-.status-card__mark {
-  display: flex;
-  width: 64rpx;
-  height: 64rpx;
-  margin-right: 20rpx;
-  align-items: center;
-  justify-content: center;
-  flex: 0 0 auto;
-  border: 3rpx solid rgba(255, 255, 255, 0.46);
-  border-radius: 50%;
-  color: #f1d16c;
-  font-family: "DIN Alternate", "Arial Narrow", sans-serif;
-  font-size: 34rpx;
-  font-weight: 700;
-}
-
-.status-card__copy {
-  flex: 1;
-}
-
-.status-card__title,
-.status-card__text {
+.old-man-hint {
   display: block;
-}
-
-.status-card__title {
-  font-size: 27rpx;
-  font-weight: 700;
-}
-
-.status-card__text {
-  margin-top: 7rpx;
-  color: rgba(255, 253, 247, 0.7);
-  font-size: 21rpx;
-  line-height: 1.5;
+  margin-top: 24rpx;
+  color: #65736b;
+  font-size: 22rpx;
+  text-align: center;
 }
 
 .old-man-grid {
@@ -192,13 +143,12 @@
     #fffdf7;
 }
 
-.old-man-cell--safe {
-  border-color: #9ac3a8;
-  background: #dfece3;
-  color: #2f7254;
+.old-man-cell--gone {
+  animation: old-man-card-vanish 260ms ease-out forwards;
+  pointer-events: none;
 }
 
-.old-man-cell--mine {
+.old-man-cell--caught {
   border-color: #d98275;
   background: #f6d8d3;
   color: #a6463d;
@@ -250,44 +200,6 @@
   font-weight: 700;
 }
 
-.game-legend {
-  margin-top: 28rpx;
-  padding: 24rpx 26rpx;
-  border-top: 2rpx solid rgba(53, 75, 64, 0.12);
-  border-bottom: 2rpx solid rgba(53, 75, 64, 0.12);
-}
-
-.legend-item {
-  color: #6d756e;
-  font-size: 21rpx;
-  line-height: 1.5;
-}
-
-.legend-item + .legend-item {
-  margin-top: 12rpx;
-}
-
-.legend-dot {
-  width: 15rpx;
-  height: 15rpx;
-  margin-right: 14rpx;
-  flex: 0 0 auto;
-  border-radius: 50%;
-}
-
-.legend-dot--safe {
-  background: #5c9d74;
-}
-
-.legend-dot--mine {
-  background: #d66558;
-}
-
-.legend-dot--king {
-  background: #d6aa34;
-  box-shadow: 0 0 0 4rpx rgba(214, 170, 52, 0.16);
-}
-
 .restart-button {
   position: relative;
   width: 100% !important;
@@ -312,4 +224,120 @@
   position: absolute;
   right: 32rpx;
   font-size: 34rpx;
+}
+
+.old-man-alert {
+  position: fixed;
+  top: 0;
+  right: 0;
+  bottom: 0;
+  left: 0;
+  z-index: 20;
+  display: flex;
+  padding: 40rpx;
+  align-items: center;
+  justify-content: center;
+  background: rgba(12, 29, 22, 0.78);
+  animation: old-man-alert-fade-in 180ms ease-out both;
+}
+
+.old-man-alert__card {
+  width: 100%;
+  max-width: 590rpx;
+  padding: 26rpx 34rpx 34rpx;
+  border: 3rpx solid rgba(239, 204, 103, 0.8);
+  border-radius: 36rpx;
+  background: #fffaf0;
+  box-shadow: 0 30rpx 80rpx rgba(0, 0, 0, 0.3);
+  text-align: center;
+  animation: old-man-alert-pop-in 380ms cubic-bezier(0.2, 0.9, 0.25, 1.18) both;
+}
+
+.old-man-alert__image {
+  width: 420rpx;
+  height: 420rpx;
+  animation: old-man-image-watch 520ms 80ms cubic-bezier(0.18, 0.82, 0.28, 1.08) both;
+}
+
+.old-man-alert__title {
+  display: block;
+  margin-top: 8rpx;
+  color: #173c2e;
+  font-family: "Songti SC", "STSong", serif;
+  font-size: 42rpx;
+  font-weight: 700;
+  letter-spacing: 2rpx;
+}
+
+.old-man-alert__button {
+  width: 100% !important;
+  height: 88rpx;
+  margin: 28rpx 0 0;
+  border-radius: 24rpx;
+  background: #efcc67;
+  color: #264b3a;
+  font-size: 25rpx;
+  font-weight: 700;
+  line-height: 88rpx;
+}
+
+@keyframes old-man-card-vanish {
+  0% {
+    opacity: 1;
+    transform: scale(1) rotate(0deg);
+  }
+
+  42% {
+    opacity: 0.86;
+    transform: scale(1.04) rotate(-2deg);
+  }
+
+  100% {
+    opacity: 0;
+    transform: scale(0.62) rotate(5deg);
+  }
+}
+
+@keyframes old-man-alert-fade-in {
+  from {
+    opacity: 0;
+  }
+
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes old-man-alert-pop-in {
+  0% {
+    opacity: 0;
+    transform: translateY(34rpx) scale(0.82);
+  }
+
+  72% {
+    opacity: 1;
+    transform: translateY(-6rpx) scale(1.025);
+  }
+
+  100% {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+@keyframes old-man-image-watch {
+  0% {
+    opacity: 0;
+    transform: translateY(22rpx) scale(0.76) rotate(-3deg);
+  }
+
+  68% {
+    opacity: 1;
+    transform: translateY(-5rpx) scale(1.045) rotate(1deg);
+  }
+
+  100% {
+    opacity: 1;
+    transform: translateY(0) scale(1) rotate(0deg);
+  }
 }

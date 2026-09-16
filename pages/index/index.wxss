@@ -12,51 +12,37 @@
   padding: 10rpx 6rpx 32rpx;
 }
 
-.brand-row,
-.hero-heading,
+.brand-lockup,
 .section-heading,
-.game-counter,
-.game-card__topline,
-.local-note {
+.game-card__topline {
   display: flex;
   align-items: center;
 }
 
-.brand-row {
-  margin-bottom: 25rpx;
+.brand-lockup {
+  margin-bottom: 34rpx;
 }
 
-.brand-mark,
-.section-kicker,
-.section-note,
+.brand-logo {
+  width: 76rpx;
+  height: 76rpx;
+  margin-right: 18rpx;
+  flex: 0 0 auto;
+  border-radius: 20rpx;
+}
+
+.brand-name {
+  color: #18392d;
+  font-family: "Songti SC", "STSong", serif;
+  font-size: 30rpx;
+  font-weight: 800;
+  letter-spacing: 3rpx;
+}
+
 .game-card__index,
-.game-card__category,
 .game-card__meta {
   font-family: "DIN Alternate", "Arial Narrow", sans-serif;
   letter-spacing: 2rpx;
-}
-
-.brand-mark {
-  color: #1b4434;
-  font-size: 18rpx;
-  font-weight: 800;
-}
-
-.brand-line {
-  width: 38rpx;
-  height: 2rpx;
-  margin: 0 14rpx;
-  background: rgba(27, 68, 52, 0.35);
-}
-
-.eyebrow {
-  color: #777970;
-  font-size: 21rpx;
-}
-
-.hero-heading {
-  justify-content: space-between;
-  align-items: flex-end;
 }
 
 .home-title,
@@ -74,61 +60,18 @@
   letter-spacing: 2rpx;
 }
 
-.game-counter {
-  margin-bottom: 5rpx;
-  align-items: baseline;
-  color: #2c5f49;
-  font-family: "DIN Alternate", sans-serif;
-}
-
-.game-counter__ready {
-  font-size: 37rpx;
-  font-weight: 900;
-}
-
-.game-counter__total {
-  margin-left: 4rpx;
-  color: #8c9189;
-  font-size: 18rpx;
-  font-weight: 700;
-}
-
-.home-subtitle {
-  display: block;
-  max-width: 610rpx;
-  margin-top: 15rpx;
-  color: #6e756d;
-  font-size: 24rpx;
-  line-height: 1.62;
-}
-
 .section-heading {
-  justify-content: space-between;
-  padding: 0 6rpx 16rpx;
+  padding: 0 6rpx 18rpx;
 }
 
-.section-kicker,
 .section-title {
   display: block;
-}
-
-.section-kicker {
-  margin-bottom: 5rpx;
-  color: #9a7145;
-  font-size: 16rpx;
-  font-weight: 800;
 }
 
 .section-title {
   color: #24382f;
   font-size: 29rpx;
   line-height: 1.28;
-}
-
-.section-note {
-  color: #888d85;
-  font-size: 18rpx;
-  font-weight: 700;
 }
 
 .game-grid {
@@ -141,7 +84,7 @@
   position: relative;
   display: flex;
   width: calc(50% - 14rpx) !important;
-  min-height: 316rpx;
+  min-height: 282rpx;
   margin: 7rpx;
   padding: 22rpx;
   flex-direction: column;
@@ -189,14 +132,6 @@
   position: relative;
   z-index: 1;
   margin: 25rpx 0 20rpx;
-}
-
-.game-card__category {
-  display: block;
-  margin-bottom: 9rpx;
-  font-size: 15rpx;
-  font-weight: 800;
-  opacity: 0.64;
 }
 
 .game-card__title {
@@ -281,34 +216,6 @@
     #173d30;
   color: #f4df94;
   box-shadow: 0 16rpx 34rpx rgba(21, 58, 45, 0.2);
-}
-
-.local-note {
-  margin: 28rpx 6rpx 0;
-  padding-top: 20rpx;
-  align-items: flex-start;
-  border-top: 2rpx solid rgba(53, 75, 64, 0.12);
-}
-
-.local-note__mark {
-  display: flex;
-  width: 32rpx;
-  height: 32rpx;
-  margin: 2rpx 11rpx 0 0;
-  align-items: center;
-  justify-content: center;
-  border-radius: 50%;
-  background: #dce8df;
-  color: #32704f;
-  font-size: 18rpx;
-  font-weight: 800;
-}
-
-.local-note__text {
-  flex: 1;
-  color: #737a72;
-  font-size: 20rpx;
-  line-height: 1.5;
 }
 
 @media (prefers-reduced-motion: reduce) {

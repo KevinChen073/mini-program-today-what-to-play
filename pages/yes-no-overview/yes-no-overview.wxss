@@ -10,59 +10,27 @@
   padding: 10rpx 8rpx 30rpx;
 }
 
-.intro-topline,
-.collection-stamp,
 .progress-heading,
 .grid-toolbar,
 .legend,
 .legend-item,
 .preview-topline,
 .preview-tags,
-.preview-answer,
-.local-note {
+.preview-answer {
   display: flex;
   align-items: center;
 }
 
-.intro-topline,
 .progress-heading,
 .grid-toolbar,
 .preview-topline {
   justify-content: space-between;
 }
 
-.overview-kicker,
-.progress-kicker,
-.preview-kicker,
 .preview-number,
 .number-card__number {
   font-family: "DIN Alternate", "Arial Narrow", sans-serif;
   letter-spacing: 2rpx;
-}
-
-.overview-kicker {
-  color: #9a7145;
-  font-size: 19rpx;
-  font-weight: 700;
-}
-
-.collection-stamp {
-  color: #567061;
-  font-size: 19rpx;
-  font-weight: 600;
-}
-
-.collection-stamp__check {
-  display: flex;
-  width: 30rpx;
-  height: 30rpx;
-  margin-right: 9rpx;
-  align-items: center;
-  justify-content: center;
-  border-radius: 50%;
-  background: #dfe9e2;
-  color: #2f6a4d;
-  font-size: 18rpx;
 }
 
 .overview-title,
@@ -74,20 +42,10 @@
 }
 
 .overview-title {
-  margin-top: 18rpx;
   color: #193e31;
   font-size: 56rpx;
   line-height: 1.2;
   letter-spacing: 2rpx;
-}
-
-.overview-subtitle {
-  display: block;
-  max-width: 630rpx;
-  margin-top: 14rpx;
-  color: #6c736c;
-  font-size: 25rpx;
-  line-height: 1.65;
 }
 
 .progress-card {
@@ -100,14 +58,6 @@
 
 .progress-heading {
   align-items: flex-start;
-}
-
-.progress-kicker {
-  display: block;
-  margin-bottom: 8rpx;
-  color: #9a7145;
-  font-size: 17rpx;
-  font-weight: 700;
 }
 
 .progress-message {
@@ -301,33 +251,6 @@
   font-weight: 700;
 }
 
-.local-note {
-  margin-top: 28rpx;
-  padding: 22rpx 24rpx;
-  align-items: flex-start;
-  border-radius: 18rpx;
-  background: #e5ece7;
-  color: #5e6b63;
-  font-size: 21rpx;
-  line-height: 1.55;
-}
-
-.local-note__mark {
-  display: flex;
-  width: 30rpx;
-  height: 30rpx;
-  margin: 2rpx 10rpx 0 0;
-  align-items: center;
-  justify-content: center;
-  flex: 0 0 auto;
-  border-radius: 50%;
-  background: #2f6a4d;
-  color: #ffffff;
-  font-family: serif;
-  font-size: 18rpx;
-  font-weight: 700;
-}
-
 .preview-overlay {
   position: fixed;
   z-index: 30;
@@ -360,16 +283,8 @@
   background: #d7cfc0;
 }
 
-.preview-kicker {
-  display: block;
-  color: #9a7145;
-  font-size: 17rpx;
-  font-weight: 700;
-}
-
 .preview-number {
   display: block;
-  margin-top: 6rpx;
   color: #2f6a4d;
   font-size: 26rpx;
   font-weight: 700;

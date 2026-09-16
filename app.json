@@ -9,7 +9,7 @@
   "window": {
     "navigationBarBackgroundColor": "#F6F1E5",
     "navigationBarTextStyle": "black",
-    "navigationBarTitleText": "游戏推荐器",
+    "navigationBarTitleText": "今晚玩什么",
     "backgroundColor": "#F6F1E5",
     "backgroundTextStyle": "light"
   },

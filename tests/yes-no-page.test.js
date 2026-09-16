@@ -128,13 +128,13 @@ test('问号帮助层按需打开和关闭', () => {
   assert.equal(page.data.showHelp, false)
   page.onOpenHelp()
   assert.equal(page.data.showHelp, true)
-  assert.match(page.data.game.safetyNote, /未成年人不得饮酒/)
+  assert.equal(page.data.game.safetyNote, '')
 
   page.onCloseHelp()
   assert.equal(page.data.showHelp, false)
 })
 
-test('喝酒和情侣聊天只呈现是与否两个答案', () => {
+test('朋友问答和情侣聊天只呈现是与否两个答案', () => {
   const drinking = createPageInstance('drinking')
   const relationship = createPageInstance('relationship')
 

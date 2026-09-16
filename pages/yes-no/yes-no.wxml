@@ -36,11 +36,6 @@
       </view>
     </view>
 
-    <view class="host-mode-note">
-      <text class="host-mode-note__icon">●</text>
-      <text>{{game.hostPrompt}}</text>
-    </view>
-
     <view wx:if="{{game.interaction === 'binary'}}" class="binary-answer" aria-label="现场回答是或否">
       <view
         class="binary-answer__cue binary-answer__cue--{{item.value}}"
@@ -51,7 +46,6 @@
         <text class="binary-answer__symbol">{{item.value === 'A' ? '✓' : '×'}}</text>
         <text class="binary-answer__label">{{item.shortLabel}}</text>
         <text wx:if="{{item.text !== item.shortLabel}}" class="binary-answer__copy">{{item.text}}</text>
-        <text class="binary-answer__caption">现场回答</text>
       </view>
     </view>
 
@@ -64,7 +58,6 @@
       >
         <text class="versus-card__letter">{{item.value}}</text>
         <text class="versus-card__text">{{item.text}}</text>
-        <text class="versus-card__pick">现场亮出 {{item.value}}</text>
       </view>
       <view class="versus-badge" aria-hidden="true">VS</view>
     </view>
@@ -127,7 +120,6 @@
     <view class="help-sheet__handle"></view>
     <view class="help-sheet__topline">
       <view>
-        <text class="help-sheet__kicker">HOW TO PLAY</text>
         <text class="help-sheet__title">{{game.helpTitle}}</text>
       </view>
       <button class="help-sheet__close" bindtap="onCloseHelp" aria-label="关闭玩法说明">×</button>
@@ -147,6 +139,6 @@
       <text>{{game.safetyNote}}</text>
     </view>
 
-    <button class="help-sheet__start" bindtap="onCloseHelp">知道了，开始玩</button>
+    <button class="help-sheet__start" bindtap="onCloseHelp">开始</button>
   </view>
 </view>
