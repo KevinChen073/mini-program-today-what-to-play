@@ -1,36 +1,40 @@
-<view class="home-shell">
-  <view class="home-hero">
-    <view class="brand-lockup">
-      <image class="brand-logo" src="/assets/brand/logo-penggeju.png" mode="aspectFit" aria-label="今晚玩什么 Logo"></image>
-      <text class="brand-name">今晚玩什么</text>
+<view class="home-shell theme-pop" style="padding-top: {{navigation.totalHeight}}px;">
+  <view class="home-navigation" style="height: {{navigation.totalHeight}}px;">
+    <view class="brand-lockup" style="top: {{navigation.top}}px; height: {{navigation.height}}px; right: {{navigation.rightInset}}px;">
+      <image class="brand-logo" src="/assets/doodles/cheers.png" mode="aspectFit" aria-hidden="true"></image>
+      <view class="brand-copy">
+        <text class="brand-name">好游戏 · 好朋友 · 好故事</text>
+        <text wx:if="{{!navigation.compact}}" class="brand-kicker">GOOD GAMES. BETTER TOGETHER.</text>
+      </view>
     </view>
-    <text class="home-title" aria-role="heading" aria-level="1">今晚玩什么？</text>
   </view>
-
+  <view class="home-hero">
+    <view class="hero-stage">
+      <image class="hero-brush" src="/assets/doodles/brush.png" mode="scaleToFill" aria-hidden="true"></image>
+      <view class="home-title" aria-role="heading" aria-level="1">
+        <text class="home-title__line">今晚</text>
+        <text class="home-title__line">玩什么？</text>
+      </view>
+      <image class="hero-art" src="/assets/doodles/cheers.png" mode="aspectFit" aria-hidden="true"></image>
+      <text class="hero-cheers" aria-hidden="true">LET’S PLAY!</text>
+      <text class="home-motto">让每一次相聚，都有有趣的开始。</text>
+    </view>
+  </view>
   <view class="section-heading">
     <text class="section-title" aria-role="heading" aria-level="2">选个游戏</text>
+    <text class="section-caption">06 种玩法 · 好玩不设限 ↘</text>
   </view>
-
   <view class="game-grid">
-    <button
-      class="game-card game-card--{{item.theme}}"
-      wx:for="{{games}}"
-      wx:key="id"
-      data-game-id="{{item.id}}"
-      bindtap="onOpenGame"
-      hover-class="game-card--pressed"
-      aria-label="进入{{item.title}}"
-    >
-      <view class="game-card__topline">
-        <text class="game-card__index">{{item.displayIndex}}</text>
-        <text class="game-card__arrow">↗</text>
-      </view>
+    <button class="game-card game-card--{{item.theme}}" wx:for="{{games}}" wx:key="id"
+      data-game-id="{{item.id}}" bindtap="onOpenGame" hover-class="game-card--pressed" aria-label="进入{{item.title}}，{{item.shortDescription}}">
+      <text class="game-card__index">{{item.displayIndex}}</text>
+      <image class="game-card__art" src="/assets/doodles/{{item.id}}.png" mode="aspectFit" aria-hidden="true"></image>
       <view class="game-card__copy">
         <text class="game-card__title">{{item.title}}</text>
         <text class="game-card__description">{{item.shortDescription}}</text>
       </view>
-      <text class="game-card__meta">{{item.players}} · {{item.duration}}</text>
+      <text class="game-card__arrow" aria-hidden="true">↗</text>
     </button>
   </view>
-
+  <view class="home-signoff" aria-hidden="true"><text>好朋友，下一局见。</text><text class="home-signoff__smile">☺</text></view>
 </view>

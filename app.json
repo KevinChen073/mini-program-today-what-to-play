@@ -4,13 +4,14 @@
     "pages/yes-no/yes-no",
     "pages/yes-no-overview/yes-no-overview",
     "pages/challenge-wheel/challenge-wheel",
+    "pages/challenge-library/challenge-library",
     "pages/old-man/old-man"
   ],
   "window": {
-    "navigationBarBackgroundColor": "#F6F1E5",
+    "navigationBarBackgroundColor": "#F7F3EA",
     "navigationBarTextStyle": "black",
     "navigationBarTitleText": "今晚玩什么",
-    "backgroundColor": "#F6F1E5",
+    "backgroundColor": "#F7F3EA",
     "backgroundTextStyle": "light"
   },
   "style": "v2",

@@ -17,11 +17,9 @@ const {
   createProgressSummary
 } = require('../../utils/yes-no-progress')
 
-const NAVIGATION_THEMES = Object.freeze({
-  'black-gold': { backgroundColor: '#11100E', frontColor: '#ffffff' },
-  pink: { backgroundColor: '#FFF0F3', frontColor: '#000000' },
-  blue: { backgroundColor: '#EAF3FF', frontColor: '#000000' },
-  black: { backgroundColor: '#111111', frontColor: '#ffffff' }
+const POP_NAVIGATION_THEME = Object.freeze({
+  backgroundColor: '#F7F3EA',
+  frontColor: '#000000'
 })
 
 function getGameQuestions(game) {
@@ -128,17 +126,12 @@ Page({
   },
 
   configureNavigation(game) {
-    const theme = NAVIGATION_THEMES[game.theme] || NAVIGATION_THEMES.black
-
     try {
       if (wx.setNavigationBarTitle) {
         wx.setNavigationBarTitle({ title: game.title })
       }
       if (wx.setNavigationBarColor) {
-        wx.setNavigationBarColor({
-          backgroundColor: theme.backgroundColor,
-          frontColor: theme.frontColor
-        })
+        wx.setNavigationBarColor(POP_NAVIGATION_THEME)
       }
     } catch (error) {
       // 导航栏设置失败时不影响游戏本身。

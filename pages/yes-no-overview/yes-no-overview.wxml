@@ -1,6 +1,7 @@
-<view class="overview-shell">
+<view class="overview-shell theme-pop">
   <view class="overview-intro">
     <text class="overview-title" aria-role="heading" aria-level="1">题库</text>
+    <image class="overview-doodle" src="/assets/doodles/trivia.png" mode="aspectFit" aria-hidden="true" />
   </view>
 
   <view class="progress-card" aria-label="已看 {{seenCount}} 道，共 {{totalCount}} 道">
@@ -17,8 +18,8 @@
       class="progress-bar"
       percent="{{seenPercent}}"
       stroke-width="8"
-      activeColor="#2F6A4D"
-      backgroundColor="#DED8CB"
+      activeColor="#101114"
+      backgroundColor="#FFFDF8"
     />
   </view>
 
@@ -57,7 +58,7 @@
 
     <view class="number-grid" aria-label="{{group.scene}}题目编号">
       <button
-        class="number-card {{card.seen ? 'number-card--seen' : ''}}"
+        class="number-card {{card.seen ? 'number-card--seen' : 'number-card--unseen'}}"
         wx:for="{{group.cards}}"
         wx:key="id"
         wx:for-item="card"
@@ -77,7 +78,7 @@
 
 <view
   wx:if="{{showPreview && selectedQuestion}}"
-  class="preview-overlay"
+  class="preview-overlay theme-pop"
   catchtouchmove="onPreviewContentTap"
   bindtap="onCloseQuestionPreview"
 >

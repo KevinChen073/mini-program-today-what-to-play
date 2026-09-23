@@ -1,8 +1,10 @@
+@import "./styles/design-tokens.wxss";
+
 page {
   min-height: 100%;
-  background: #f6f1e5;
-  color: #17231c;
-  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  background: #f7f3ea;
+  color: #101114;
+  font-family: "PingFang SC", "Microsoft YaHei", system-ui, sans-serif;
 }
 
 view,
@@ -10,6 +12,11 @@ text,
 button,
 input {
   box-sizing: border-box;
+}
+
+button,
+input {
+  font: inherit;
 }
 
 button::after {

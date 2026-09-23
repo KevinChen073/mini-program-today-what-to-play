@@ -92,6 +92,10 @@ test('四个入口会锁定各自的 75 题场景与界面主题', () => {
     assert.equal(page.data.questionCount, 75)
     assert.equal(page.data.currentQuestion.id, questionId)
     assert.equal(page.navigationTitles.at(-1).title, page.data.game.title)
+    assert.deepEqual(page.navigationColors.at(-1), {
+      backgroundColor: '#F7F3EA',
+      frontColor: '#000000'
+    })
   }
 })
 

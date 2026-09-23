@@ -38,12 +38,14 @@ function presentBoard(board) {
 function getModeCopy(mode) {
   if (mode.id === 'classic') {
     return {
-      boardLabel: '四乘四点老头棋盘'
+      boardLabel: '四乘四点老头棋盘',
+      modeHint: '点一张，没点中就消失。'
     }
   }
 
   return {
-    boardLabel: '五乘六点老头棋盘'
+    boardLabel: '五乘六点老头棋盘',
+    modeHint: '一张国王老头和两个真老头。'
   }
 }
 
@@ -55,11 +57,18 @@ Page({
     modes: Object.values(GAME_MODES),
     mode: defaultMode,
     boardLabel: defaultCopy.boardLabel,
+    modeHint: defaultCopy.modeHint,
     cells: [],
     safeCount: 0,
     safeTarget: defaultMode.rows * defaultMode.columns - defaultMode.mineCount,
     gameStatus: 'playing',
     showOldManAlert: false,
+    showKingNotice: false,
+    showKingReveal: false,
+    kingImageFailed: false,
+    kingRevealImage: '/assets/old-man/king-wish.png',
+    kingRevealTitle: '你选中了国王',
+    kingRevealText: '国王允许你许一个愿望。',
     oldManAlertImage: '/assets/old-man/lincoln-watching-512.png',
     oldManAlertText: '你惊扰了老头'
   },
@@ -75,11 +84,15 @@ Page({
     this.setData({
       mode,
       boardLabel: copy.boardLabel,
+      modeHint: copy.modeHint,
       cells: presentBoard(this.board),
       safeCount: 0,
       safeTarget: mode.rows * mode.columns - mode.mineCount,
       gameStatus: 'playing',
-      showOldManAlert: false
+      showOldManAlert: false,
+      showKingNotice: false,
+      showKingReveal: false,
+      kingImageFailed: false
     })
   },
 
@@ -88,7 +101,7 @@ Page({
   },
 
   onTapCell(event) {
-    if (this.data.gameStatus !== 'playing') {
+    if (this.data.gameStatus !== 'playing' || this.data.showKingReveal) {
       return
     }
 
@@ -108,22 +121,21 @@ Page({
 
     if (result.outcome === 'mine') {
       update.showOldManAlert = true
+      update.showKingNotice = false
+    } else if (result.outcome === 'king') {
+      update.showKingNotice = true
+      update.showKingReveal = true
     }
 
     this.setData(update)
-
-    if (result.outcome === 'king') {
-      this.showKingModal()
-    }
   },
 
-  showKingModal() {
-    wx.showModal({
-      title: '翻到国王牌',
-      content: '你可以指定一位其他玩家接受惩罚。完成后继续下一位，本局不会结束。',
-      confirmText: '继续游戏',
-      showCancel: false
-    })
+  onCloseKingReveal() {
+    this.setData({ showKingReveal: false })
+  },
+
+  onKingImageError() {
+    this.setData({ kingImageFailed: true })
   },
 
   onRestart() {

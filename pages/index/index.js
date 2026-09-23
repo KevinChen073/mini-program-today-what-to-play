@@ -1,4 +1,5 @@
 const { GAMES } = require('../../utils/game-recommender')
+const { getHomeNavigationLayout, readHomeNavigation } = require('../../utils/home-navigation')
 
 const indexedGames = GAMES.map((game, index) => ({
   ...game,
@@ -8,7 +9,20 @@ const playableGames = indexedGames.filter((game) => game.status === 'ready')
 
 Page({
   data: {
-    games: playableGames
+    games: playableGames,
+    navigation: getHomeNavigationLayout()
+  },
+
+  onShow() {
+    this.updateNavigation()
+  },
+
+  onResize() {
+    this.updateNavigation()
+  },
+
+  updateNavigation() {
+    this.setData({ navigation: readHomeNavigation(wx) })
   },
 
   onOpenGame(event) {
