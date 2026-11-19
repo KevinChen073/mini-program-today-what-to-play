@@ -3,25 +3,28 @@ const QUESTION_GAMES = Object.freeze([
     id: 'drinking',
     group: 'question',
     scene: '酒局',
-    title: '喝酒',
-    category: '黑金酒局',
-    shortDescription: '把真心话留给今晚，任何问题都可以跳过。',
+    title: '熟人‘冒犯’',
+    category: '朋友问答',
+    shortDescription: '匿名出牌，猜红牌数',
     players: '线下聚会',
     duration: '即抽即玩',
     status: 'ready',
     route: '/pages/yes-no/yes-no?game=drinking',
     theme: 'black-gold',
     interaction: 'binary',
-    kicker: 'AFTER DARK',
-    hostPrompt: '主持人读题，大家现场说“是”或“否”',
-    helpTitle: '今晚只负责问，不负责劝',
-    helpAudience: '适合成年朋友聚会，所有饮品都可以换成水或无酒精饮料。',
+    answerStyle: 'red-black',
+    kicker: '朋友问答',
+    hostPrompt: '盖住出牌，再猜红牌数',
+    helpTitle: '建议玩法',
+    helpAudience: '匿名出牌，猜猜有多少人回答“是”。',
+    helpPreparation: '每人准备若干红牌和黑牌，卡背保持一致；每轮只出一张。',
     helpSteps: Object.freeze([
-      '抽一张题，由当前玩家读出来',
-      '每个人在现场说“是”或“否”，手机不记录选择',
-      '不想回答就直接下一题，不追问也不惩罚'
+      '抽题：主持人抽取一道题，并读给所有人听。',
+      '出牌：回答“是”出红牌，回答“否”出黑牌。将牌背面朝上盖好，不让别人看到。',
+      '猜数：所有人出牌后，各自猜一猜：这一轮一共有几张红牌？',
+      '揭晓：主持人收齐盖好的牌，洗匀后统一翻开，公布红牌数量，不公开每个人的选择。'
     ]),
-    safetyNote: '未成年人不得饮酒；成年人请量力而行。任何玩家都可以跳过问题。'
+    safetyNote: ''
   }),
   Object.freeze({
     id: 'relationship',
@@ -29,7 +32,7 @@ const QUESTION_GAMES = Object.freeze([
     scene: '交心细聊',
     title: '情侣聊天',
     category: '柔粉私语',
-    shortDescription: '少一点猜测，多听一句真实想法。',
+    shortDescription: '认真聊聊彼此',
     players: '两个人',
     duration: '慢慢聊',
     status: 'ready',
@@ -38,7 +41,7 @@ const QUESTION_GAMES = Object.freeze([
     interaction: 'binary',
     kicker: 'BETWEEN US',
     hostPrompt: '轮流读题，两个人现场说“是”或“否”',
-    helpTitle: '答案不是结论，是聊天的开头',
+    helpTitle: '建议玩法',
     helpAudience: '适合伴侣或正在了解彼此的两个人。',
     helpSteps: Object.freeze([
       '一起看完问题，各自先想一想',
@@ -53,7 +56,7 @@ const QUESTION_GAMES = Object.freeze([
     scene: '百科竞猜',
     title: '百科问答',
     category: '蓝色知识台',
-    shortDescription: '大家现场作答，主持人再揭晓冷知识。',
+    shortDescription: '四选一冷知识',
     players: '线下聚会',
     duration: '即答即玩',
     status: 'ready',
@@ -62,12 +65,12 @@ const QUESTION_GAMES = Object.freeze([
     interaction: 'trivia',
     kicker: 'QUIZ LAB',
     hostPrompt: '大家先现场作答，再由主持人揭晓',
-    helpTitle: '选定以后，再揭晓谜底',
+    helpTitle: '建议玩法',
     helpAudience: '适合朋友、情侣或家庭聚会，由一人拿手机读题和揭晓。',
     helpSteps: Object.freeze([
       '主持人读题，大家口头或用手势选择 A、B、C、D',
       '确认所有人都选好后点击“揭晓谜底”',
-      '看正确答案和解释，再进入下一题'
+      '选错的人接受惩罚'
     ]),
     safetyNote: ''
   }),
@@ -77,7 +80,7 @@ const QUESTION_GAMES = Object.freeze([
     scene: '快问快答找默契',
     title: '快问快答',
     category: '黑白对决',
-    shortDescription: 'A 还是 B？别想太久，一起亮答案。',
+    shortDescription: 'A / B 默契局',
     players: '线下聚会',
     duration: '快速热场',
     status: 'ready',
@@ -86,12 +89,12 @@ const QUESTION_GAMES = Object.freeze([
     interaction: 'versus',
     kicker: 'PICK A SIDE',
     hostPrompt: '手机只负责出题，大家同时亮出 A 或 B',
-    helpTitle: '第一反应，才是这一局的答案',
+    helpTitle: '建议玩法',
     helpAudience: '适合朋友或情侣快速热场。',
     helpSteps: Object.freeze([
       '读完题目后不要讨论，也不要拖太久',
-      '每个人在现场选 A 或 B，手机不记录选择',
-      '一起亮出答案，看这一题有没有默契'
+      '先在心里确定选择 A 还是 B，暂时不要亮出答案',
+      '所有人同时亮出答案：选 A 举左手，选 B 举右手'
     ]),
     safetyNote: ''
   })

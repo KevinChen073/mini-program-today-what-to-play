@@ -1,58 +1,50 @@
-<view class="game-page game-page--{{game.theme}}">
-  <view class="theme-orbit theme-orbit--one"></view>
-  <view class="theme-orbit theme-orbit--two"></view>
+<view class="game-page theme-pop game-page--{{game.theme}}">
 
   <view class="game-toolbar">
     <view class="game-identity">
-      <text class="game-kicker">{{game.kicker}}</text>
-      <text class="game-name">{{game.title}}</text>
+      <text class="game-name">{{currentQuestion.position}}<text class="game-position-total"> / {{questionCount}}</text></text>
+      <view class="deck-progress" aria-label="当前第 {{currentQuestion.position}} 题，共 {{questionCount}} 题"><view class="deck-progress__fill" style="width: {{currentQuestion.position / questionCount * 100}}%;"></view></view>
     </view>
     <view class="toolbar-actions">
       <button
         class="collection-button"
         bindtap="onOpenQuestionOverview"
+        hover-class="button--pressed"
         aria-label="查看题库总览，已收集 {{seenCount}} 道"
       >
-        <text class="collection-button__number">{{seenCount}}</text>
+        <text class="collection-button__number">已收集 {{seenCount}}</text>
         <text class="collection-button__total">/ {{totalQuestionCount}}</text>
       </button>
-      <button class="help-button" bindtap="onOpenHelp" aria-label="查看玩法说明">?</button>
+      <button class="help-button" bindtap="onOpenHelp" hover-class="button--pressed" aria-label="查看建议玩法">?</button>
     </view>
   </view>
 
   <view class="play-area" wx:if="{{currentQuestion}}">
-    <view class="question-index">
-      <text class="question-index__id">{{currentQuestion.id}}</text>
-      <view class="question-index__line"></view>
-      <text class="question-index__position">{{currentQuestion.position}} / {{questionCount}}</text>
-    </view>
-
-    <view class="question-card">
-      <view class="question-card__mark">{{game.interaction === 'trivia' ? '?' : '“'}}</view>
+    <view class="question-card" wx:for="{{[currentQuestion]}}" wx:for-item="card" wx:key="id">
+      <view class="question-card__topline">
+        <text class="question-card__badge"># {{game.title}}</text>
+        <text class="question-index__id">{{currentQuestion.id}}</text>
+      </view>
       <text class="question-card__text" aria-role="heading" aria-level="1">{{currentQuestion.text}}</text>
       <view class="question-card__footer">
-        <text>{{currentQuestion.spiceName}}</text>
-        <text wx:if="{{currentQuestion.values_question}}">三观题</text>
+        <view class="question-card__signature" aria-hidden="true"><text>GOOD TIMES,</text><text>GREAT STORIES.</text><text class="question-card__spark">✧</text></view>
+        <image class="question-card__doodle" src="/assets/doodles/{{game.id}}.png" mode="aspectFit" aria-hidden="true"></image>
       </view>
     </view>
 
-    <view class="host-mode-note">
-      <text class="host-mode-note__icon">●</text>
-      <text>{{game.hostPrompt}}</text>
-    </view>
-
-    <view wx:if="{{game.interaction === 'binary'}}" class="binary-answer" aria-label="现场回答是或否">
+    <view wx:if="{{game.interaction === 'binary'}}" class="binary-answer {{game.answerStyle === 'red-black' ? 'binary-answer--red-black' : ''}}" aria-label="{{game.answerStyle === 'red-black' ? '线下出牌提示：是出红牌，否出黑牌' : '现场回答是或否'}}">
       <view
         class="binary-answer__cue binary-answer__cue--{{item.value}}"
         wx:for="{{currentQuestion.answerOptions}}"
         wx:key="value"
-        aria-label="现场回答{{item.shortLabel}}"
+        aria-label="{{game.answerStyle === 'red-black' ? (item.value === 'A' ? '回答是，出红牌' : '回答否，出黑牌') : '现场回答' + item.shortLabel}}"
       >
         <text class="binary-answer__symbol">{{item.value === 'A' ? '✓' : '×'}}</text>
         <text class="binary-answer__label">{{item.shortLabel}}</text>
+        <text wx:if="{{game.answerStyle === 'red-black'}}" class="binary-answer__card-color">{{item.value === 'A' ? '出红牌' : '出黑牌'}}</text>
         <text wx:if="{{item.text !== item.shortLabel}}" class="binary-answer__copy">{{item.text}}</text>
-        <text class="binary-answer__caption">现场回答</text>
       </view>
+      <text wx:if="{{game.answerStyle === 'red-black'}}" class="binary-answer__table-note">{{game.hostPrompt}}</text>
     </view>
 
     <view wx:elif="{{game.interaction === 'versus'}}" class="versus-answer" aria-label="现场选择 A 或 B">
@@ -64,7 +56,6 @@
       >
         <text class="versus-card__letter">{{item.value}}</text>
         <text class="versus-card__text">{{item.text}}</text>
-        <text class="versus-card__pick">现场亮出 {{item.value}}</text>
       </view>
       <view class="versus-badge" aria-hidden="true">VS</view>
     </view>
@@ -84,8 +75,9 @@
       </view>
 
       <button
-        class="reveal-button {{!currentQuestion.answerRevealed ? 'reveal-button--ready' : ''}}"
+        class="reveal-button {{!currentQuestion.answerRevealed ? 'reveal-button--ready' : 'reveal-button--done'}}"
         bindtap="onRevealAnswer"
+        hover-class="button--pressed"
         disabled="{{currentQuestion.answerRevealed}}"
       >{{currentQuestion.answerRevealed ? '谜底已揭晓' : '揭晓谜底'}}</button>
 
@@ -106,11 +98,11 @@
   </view>
 
   <view class="game-actions">
-    <button class="shuffle-button" bindtap="onDrawUnseenQuestion" aria-label="随机抽一道优先未看题">
+    <button class="shuffle-button" bindtap="onDrawUnseenQuestion" hover-class="button--pressed" aria-label="随机抽一道优先未看题">
       <text class="shuffle-button__icon">↻</text>
       <text>随机</text>
     </button>
-    <button class="next-button" bindtap="onNextQuestion">
+    <button class="next-button" bindtap="onNextQuestion" hover-class="button--pressed">
       <text>下一题</text>
       <text class="next-button__arrow">→</text>
     </button>
@@ -119,21 +111,25 @@
 
 <view
   wx:if="{{showHelp}}"
-  class="help-backdrop"
+  class="help-backdrop theme-pop"
   bindtap="onCloseHelp"
   catchtouchmove="onHelpContentTap"
 >
-  <view class="help-sheet help-sheet--{{game.theme}}" catchtap="onHelpContentTap">
+  <view class="help-sheet theme-pop help-sheet--{{game.theme}}" catchtap="onHelpContentTap">
     <view class="help-sheet__handle"></view>
     <view class="help-sheet__topline">
       <view>
-        <text class="help-sheet__kicker">HOW TO PLAY</text>
         <text class="help-sheet__title">{{game.helpTitle}}</text>
       </view>
-      <button class="help-sheet__close" bindtap="onCloseHelp" aria-label="关闭玩法说明">×</button>
+      <button class="help-sheet__close" bindtap="onCloseHelp" hover-class="button--pressed" aria-label="关闭建议玩法">×</button>
     </view>
 
     <text class="help-sheet__audience">{{game.helpAudience}}</text>
+
+    <view wx:if="{{game.helpPreparation}}" class="help-preparation">
+      <text class="help-preparation__title">开始前准备</text>
+      <text>{{game.helpPreparation}}</text>
+    </view>
 
     <view class="help-steps">
       <view class="help-step" wx:for="{{game.helpSteps}}" wx:key="*this">
@@ -147,6 +143,6 @@
       <text>{{game.safetyNote}}</text>
     </view>
 
-    <button class="help-sheet__start" bindtap="onCloseHelp">知道了，开始玩</button>
+    <button class="help-sheet__start" bindtap="onCloseHelp" hover-class="button--pressed">开始</button>
   </view>
 </view>

@@ -1,53 +1,40 @@
-<view class="home-shell">
+<view class="home-shell theme-pop" style="padding-top: {{navigation.totalHeight}}px;">
+  <view class="home-navigation" style="height: {{navigation.totalHeight}}px;">
+    <view class="brand-lockup" style="top: {{navigation.top}}px; height: {{navigation.height}}px; right: {{navigation.rightInset}}px;">
+      <image class="brand-logo" src="/assets/doodles/cheers.png" mode="aspectFit" aria-hidden="true"></image>
+      <view class="brand-copy">
+        <text class="brand-name">好游戏 · 好朋友 · 好故事</text>
+        <text wx:if="{{!navigation.compact}}" class="brand-kicker">GOOD GAMES. BETTER TOGETHER.</text>
+      </view>
+    </view>
+  </view>
   <view class="home-hero">
-    <view class="brand-row">
-      <text class="brand-mark">PLAY TOGETHER</text>
-      <view class="brand-line"></view>
-      <text class="eyebrow">线下聚会助手</text>
-    </view>
-    <view class="hero-heading">
-      <text class="home-title" aria-role="heading" aria-level="1">今晚，玩哪一局</text>
-      <view class="game-counter">
-        <text class="game-counter__ready">{{readyGameCount}}</text>
-        <text class="game-counter__total">/ {{gameCount}}</text>
+    <view class="hero-stage">
+      <image class="hero-brush" src="/assets/doodles/brush.png" mode="scaleToFill" aria-hidden="true"></image>
+      <view class="home-title" aria-role="heading" aria-level="1">
+        <text class="home-title__line">今晚</text>
+        <text class="home-title__line">玩什么？</text>
       </view>
+      <image class="hero-art" src="/assets/doodles/cheers.png" mode="aspectFit" aria-hidden="true"></image>
+      <text class="hero-cheers" aria-hidden="true">LET’S PLAY!</text>
+      <text class="home-motto">让每一次相聚，都有有趣的开始。</text>
     </view>
-    <text class="home-subtitle">不用登录，不用建房。选一个游戏，把手机放在大家中间。</text>
   </view>
-
   <view class="section-heading">
-    <view>
-      <text class="section-kicker">ALL GAMES</text>
-      <text class="section-title" aria-role="heading" aria-level="2">六种游戏，一桌开玩</text>
-    </view>
-    <text class="section-note">点击即玩</text>
+    <text class="section-title" aria-role="heading" aria-level="2">选个游戏</text>
+    <text class="section-caption">06 种玩法 · 好玩不设限 ↘</text>
   </view>
-
   <view class="game-grid">
-    <button
-      class="game-card game-card--{{item.theme}}"
-      wx:for="{{games}}"
-      wx:key="id"
-      data-game-id="{{item.id}}"
-      bindtap="onOpenGame"
-      hover-class="game-card--pressed"
-      aria-label="进入{{item.title}}"
-    >
-      <view class="game-card__topline">
-        <text class="game-card__index">{{item.displayIndex}}</text>
-        <text class="game-card__arrow">↗</text>
-      </view>
+    <button class="game-card game-card--{{item.theme}}" wx:for="{{games}}" wx:key="id"
+      data-game-id="{{item.id}}" bindtap="onOpenGame" hover-class="game-card--pressed" aria-label="进入{{item.title}}，{{item.shortDescription}}">
+      <text class="game-card__index">{{item.displayIndex}}</text>
+      <image class="game-card__art" src="/assets/doodles/{{item.id}}.png" mode="aspectFit" aria-hidden="true"></image>
       <view class="game-card__copy">
-        <text class="game-card__category">{{item.category}}</text>
         <text class="game-card__title">{{item.title}}</text>
         <text class="game-card__description">{{item.shortDescription}}</text>
       </view>
-      <text class="game-card__meta">{{item.players}} · {{item.duration}}</text>
+      <text class="game-card__arrow" aria-hidden="true">↗</text>
     </button>
   </view>
-
-  <view class="local-note">
-    <text class="local-note__mark">✓</text>
-    <text class="local-note__text">游戏和收集进度留在本机，选择的答案不会保存。</text>
-  </view>
+  <view class="home-signoff" aria-hidden="true"><text>好朋友，下一局见。</text><text class="home-signoff__smile">☺</text></view>
 </view>

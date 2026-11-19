@@ -1,4 +1,5 @@
 const { GAMES } = require('../../utils/game-recommender')
+const { getHomeNavigationLayout, readHomeNavigation } = require('../../utils/home-navigation')
 
 const indexedGames = GAMES.map((game, index) => ({
   ...game,
@@ -9,8 +10,19 @@ const playableGames = indexedGames.filter((game) => game.status === 'ready')
 Page({
   data: {
     games: playableGames,
-    readyGameCount: String(playableGames.length).padStart(2, '0'),
-    gameCount: String(playableGames.length).padStart(2, '0')
+    navigation: getHomeNavigationLayout()
+  },
+
+  onShow() {
+    this.updateNavigation()
+  },
+
+  onResize() {
+    this.updateNavigation()
+  },
+
+  updateNavigation() {
+    this.setData({ navigation: readHomeNavigation(wx) })
   },
 
   onOpenGame(event) {
@@ -30,7 +42,7 @@ Page({
 
   onShareAppMessage() {
     return {
-      title: '今天玩什么？来挑一个桌面小游戏',
+      title: '今晚玩什么｜选一个游戏',
       path: '/pages/index/index'
     }
   }

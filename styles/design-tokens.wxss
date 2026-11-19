@@ -1,0 +1,89 @@
+/* Physical card colors have the same meaning in either theme. */
+.theme-pop, .theme-midnight {
+  --answer-card-red: #c93434;
+  --answer-card-black: #101114;
+  --answer-card-text: #fffdf8;
+}
+
+/*
+ * UI / VI Design System v1.0 runtime tokens.
+ * Source: D:\AI\小程序配置\ui\tokens\*.json
+ * Business pages consume semantic names instead of brand HEX values.
+ */
+.theme-pop {
+  --surface-page: #f7f3ea;
+  --surface-card: #fffdf8;
+  --surface-elevated: #ffffff;
+  --surface-scrim: rgba(16, 17, 20, 0.56);
+  --text-primary: #101114;
+  --text-secondary: #61646b;
+  --text-tertiary: #999b9f;
+  --text-inverse: #ffffff;
+  --border-default: #ddd8ce;
+  --border-strong: #101114;
+  --action-primary: #ffd84a;
+  --action-primary-pressed: #e8bb16;
+  --action-primary-text: #101114;
+  --action-secondary: transparent;
+  --action-secondary-pressed: rgba(16, 17, 20, 0.08);
+  --action-secondary-text: #101114;
+  --focus-ring: #4169f6;
+  --status-success: #187a5a;
+  --status-error: #c93434;
+  --toast-surface: #101114;
+  --toast-text: #ffffff;
+  --category-icebreaker: #42dfb4;
+  --category-icebreaker-text: #101114;
+  --category-friends: #4169f6;
+  --category-friends-text: #ffffff;
+  --category-adult: #ff853d;
+  --category-adult-text: #101114;
+  --category-couple: #ff5da5;
+  --category-couple-text: #101114;
+  --category-challenge: #4169f6;
+  --category-challenge-text: #ffffff;
+  --category-general: #ffd84a;
+  --category-general-text: #101114;
+  --shadow-card: 0 4rpx 0 rgba(16, 17, 20, 0.08), 0 12rpx 32rpx rgba(16, 17, 20, 0.05);
+  --shadow-emphasized: 0 6rpx 0 rgba(0, 0, 0, 0.12), 0 20rpx 48rpx rgba(0, 0, 0, 0.08);
+  --shadow-modal: 0 32rpx 96rpx rgba(16, 17, 20, 0.18);
+}
+
+.theme-midnight {
+  --surface-page: #0c1220;
+  --surface-card: #151d2d;
+  --surface-elevated: #1c2638;
+  --surface-scrim: rgba(0, 0, 0, 0.64);
+  --text-primary: #f8f9fb;
+  --text-secondary: #b4bcc9;
+  --text-tertiary: #747e8e;
+  --text-inverse: #101114;
+  --border-default: #293448;
+  --border-strong: #b4bcc9;
+  --action-primary: #ffd64a;
+  --action-primary-pressed: #e7b915;
+  --action-primary-text: #101114;
+  --action-secondary: #3882f6;
+  --action-secondary-pressed: #2368d6;
+  --action-secondary-text: #101114;
+  --focus-ring: #ffd64a;
+  --status-success: #52d6a5;
+  --status-error: #ff7777;
+  --toast-surface: #f8f9fb;
+  --toast-text: #101114;
+  --category-icebreaker: #4ed7c5;
+  --category-icebreaker-text: #101114;
+  --category-friends: #3882f6;
+  --category-friends-text: #101114;
+  --category-adult: #ff873e;
+  --category-adult-text: #101114;
+  --category-couple: #ff668e;
+  --category-couple-text: #101114;
+  --category-challenge: #9c7cf4;
+  --category-challenge-text: #101114;
+  --category-general: #ffd64a;
+  --category-general-text: #101114;
+  --shadow-card: none;
+  --shadow-emphasized: 0 24rpx 64rpx rgba(0, 0, 0, 0.24);
+  --shadow-modal: 0 36rpx 112rpx rgba(0, 0, 0, 0.48);
+}

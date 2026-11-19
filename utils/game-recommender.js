@@ -10,7 +10,7 @@ const GAMES = [
     id: 'challenge-wheel',
     category: '聚会挑战',
     title: '小游戏轮盘',
-    shortDescription: '转动轮盘，从 72 种线下小游戏里抽出今晚这一局。',
+    shortDescription: '72 种聚会玩法',
     description: '转动轮盘，从 72 种线下小游戏里抽出今晚这一局。',
     players: '2 人以上',
     duration: '随时可玩',
@@ -27,17 +27,17 @@ const GAMES = [
     id: 'old-man',
     category: '运气挑战',
     title: '点老头',
-    shortDescription: '30 格藏着 2 个雷和 1 张国王牌，轮流翻开拼运气。',
-    description: '30 格藏着 2 个雷和 1 张国王牌，轮流翻开拼运气。',
+    shortDescription: '手气爆棚！',
+    description: '经典 4×4，点一张试试手气。',
     players: '2 人以上',
     duration: '3 分钟',
     theme: 'king',
     status: 'ready',
     route: '/pages/old-man/old-man',
     steps: [
-      '默认在 30 格中随机藏入两个地雷和一张国王牌',
-      '玩家轮流点开一个老头方格',
-      '点到地雷的人本轮失败；点到国王可指定别人受罚'
+      '轮流点开一张卡牌',
+      '没点中，卡牌直接消失',
+      '点中老头，本轮结束'
     ]
   },
   {

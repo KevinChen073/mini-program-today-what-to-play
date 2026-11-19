@@ -1,5 +1,5 @@
-// 由 V3 JSON 自动生成，请勿直接编辑。
-// 来源文件：couple_game_questions_v3.json
+// 由统一内容 JSON 自动生成，请勿直接编辑。
+// 来源文件：data/content-bank.json（question_bank）
 module.exports = {
   "schema_version": "3.0.0",
   "content_version": "3.0.1",
@@ -49,7 +49,7 @@ module.exports = {
     "correct_option",
     "explanation"
   ],
-  "safety_note": "酒局题默认成年人已经饮酒，但题目不劝酒、不规定饮酒量、不设置强迫惩罚；任何玩家均可跳过。",
+  "safety_note": "",
   "questions": [
     {
       "id": "Q001",

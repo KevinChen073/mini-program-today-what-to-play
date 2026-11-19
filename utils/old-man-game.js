@@ -17,7 +17,7 @@ const GAME_MODES = Object.freeze({
   })
 })
 
-const DEFAULT_MODE_ID = 'expanded'
+const DEFAULT_MODE_ID = 'classic'
 
 function normalizeRandomValue(randomSource) {
   const value = Number((randomSource || Math.random)())
@@ -74,13 +74,8 @@ function countSafeCells(board) {
   return board.filter((cell) => cell.revealed && !cell.isMine).length
 }
 
-function getSafeTarget(board) {
-  return board.filter((cell) => !cell.isMine).length
-}
-
 function isFinished(board) {
-  return board.some((cell) => cell.revealed && cell.isMine) ||
-    countSafeCells(board) === getSafeTarget(board)
+  return board.some((cell) => cell.revealed && cell.isMine)
 }
 
 function revealCell(board, index) {
@@ -107,14 +102,6 @@ function revealCell(board, index) {
     return {
       board: nextBoard,
       outcome: 'mine',
-      safeCount: nextSafeCount
-    }
-  }
-
-  if (nextSafeCount === getSafeTarget(nextBoard)) {
-    return {
-      board: nextBoard,
-      outcome: 'cleared',
       safeCount: nextSafeCount
     }
   }

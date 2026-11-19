@@ -1,5 +1,5 @@
-// 由轮盘 JSON 自动生成，请勿直接编辑。
-// 来源文件：xiaohongshu_drinking_games_mvp.json
+// 由统一内容 JSON 自动生成，请勿直接编辑。
+// 来源文件：data/content-bank.json（wheel_bank）
 module.exports = {
   "contentVersion": "1.0.0",
   "description": "MVP内容整理：标签体系 + 玩法本质分类 + 已整理的小红书高频/常见酒桌与聚会游戏。喝酒惩罚可替换为喝水、动作、真心话或计分。",

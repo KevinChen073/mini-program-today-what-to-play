@@ -43,7 +43,7 @@ function assertSameList(actual, expected, fieldName) {
 function validateQuestionBank(questionBank) {
   assert(questionBank && typeof questionBank === 'object', '题库根节点必须是对象')
   assert(questionBank.schema_version === '3.0.0', 'schema_version 必须为 3.0.0')
-  assert(questionBank.content_version === '3.0.1', 'content_version 必须为 3.0.1')
+  assert(/^3\.\d+\.\d+$/.test(questionBank.content_version), 'content_version 必须是 3.x.x 语义化版本')
   assertSameList(questionBank.lookup_fields, EXPECTED_LOOKUP_FIELDS, 'lookup_fields')
   assertSameList(questionBank.runtime_fields, EXPECTED_RUNTIME_FIELDS, 'runtime_fields')
   assert(Array.isArray(questionBank.questions), 'questions 必须是数组')

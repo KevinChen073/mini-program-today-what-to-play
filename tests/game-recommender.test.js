@@ -13,7 +13,7 @@ test('游戏列表把四种问答拆成四个可直接进入的入口', () => {
   assert.equal(questionGames.length, 4)
   assert.deepEqual(
     questionGames.map((game) => game.title),
-    ['喝酒', '情侣聊天', '百科问答', '快问快答']
+    ['熟人‘冒犯’', '情侣聊天', '百科问答', '快问快答']
   )
   assert.ok(questionGames.every((game) => game.status === 'ready'))
   assert.ok(questionGames.every((game) => game.route.includes('?game=')))
@@ -31,6 +31,7 @@ test('游戏列表包含两个可直接进入的聚会小游戏', () => {
 
   assert.ok(oldManGame)
   assert.equal(oldManGame.title, '点老头')
+  assert.equal(oldManGame.shortDescription, '手气爆棚！')
   assert.equal(oldManGame.status, 'ready')
   assert.equal(oldManGame.theme, 'king')
   assert.equal(oldManGame.route, '/pages/old-man/old-man')

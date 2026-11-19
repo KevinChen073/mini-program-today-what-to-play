@@ -1,12 +1,12 @@
-<view class="old-man-page">
+<view class="old-man-page theme-pop">
   <view class="old-man-header">
     <view>
-      <text class="old-man-kicker">{{modeKicker}}</text>
       <text class="old-man-title" aria-role="heading" aria-level="1">点老头</text>
+      <text class="old-man-subtitle">手气爆棚！</text>
     </view>
     <view class="round-counter">
       <text class="round-counter__number">{{safeCount}}</text>
-      <text class="round-counter__label">/ {{safeTarget}} 已翻</text>
+      <text class="round-counter__label">/ {{safeTarget}} 已消失</text>
     </view>
   </view>
 
@@ -24,12 +24,15 @@
     </button>
   </view>
 
-  <view class="status-card status-card--{{gameStatus}}">
-    <view class="status-card__mark">{{gameStatus === 'lost' ? '!' : gameStatus === 'won' ? '✓' : '?'}}</view>
-    <view class="status-card__copy">
-      <text class="status-card__title">{{statusTitle}}</text>
-      <text class="status-card__text">{{statusText}}</text>
+  <view class="round-notice round-notice--{{mode.id}}">
+    <view wx:if="{{showKingNotice}}" class="king-notice" aria-role="status">
+      <image class="king-notice__crown" src="/assets/doodles/crown.png" mode="aspectFit" aria-hidden="true" />
+      <view>
+        <text class="king-notice__title">国王驾到，许个愿望！</text>
+        <text class="king-notice__copy">许愿后继续翻牌，本局不会结束。</text>
+      </view>
     </view>
+    <text wx:else class="old-man-hint">{{modeHint}}</text>
   </view>
 
   <view class="old-man-grid old-man-grid--{{mode.id}}" aria-label="{{boardLabel}}">
@@ -40,31 +43,47 @@
       data-index="{{index}}"
       bindtap="onTapCell"
       hover-class="old-man-cell--pressed"
-      disabled="{{gameStatus !== 'playing' || item.stateClass !== 'hidden'}}"
+      disabled="{{gameStatus !== 'playing' || showKingReveal || item.stateClass !== 'hidden'}}"
       aria-label="{{item.label}}"
     >
-      <text class="old-man-cell__icon">{{item.icon}}</text>
+      <image wx:if="{{item.stateClass === 'hidden' || item.stateClass === 'gone'}}" class="old-man-cell__art" src="/assets/doodles/old-man.png" mode="aspectFit" aria-hidden="true" />
+      <image wx:elif="{{item.stateClass === 'king'}}" class="old-man-cell__art old-man-cell__crown" src="/assets/doodles/crown.png" mode="aspectFit" aria-hidden="true" />
+      <text wx:else class="old-man-cell__icon">{{item.icon}}</text>
       <text class="old-man-cell__number">{{item.id < 10 ? '0' + item.id : item.id}}</text>
     </button>
-  </view>
-
-  <view class="game-legend">
-    <view class="legend-item">
-      <text class="legend-dot legend-dot--safe"></text>
-      <text>点开安全格，继续下一位</text>
-    </view>
-    <view class="legend-item">
-      <text class="legend-dot legend-dot--mine"></text>
-      <text>点到地雷，本轮结束（共 {{mode.mineCount}} 个）</text>
-    </view>
-    <view class="legend-item" wx:if="{{mode.kingCount}}">
-      <text class="legend-dot legend-dot--king"></text>
-      <text>点到国王，指定别人接受惩罚后继续</text>
-    </view>
   </view>
 
   <button class="restart-button" bindtap="onRestart" hover-class="restart-button--pressed">
     <text>重新开局</text>
     <text class="restart-button__arrow">↻</text>
   </button>
+
+  <view wx:if="{{showKingReveal}}" class="king-reveal" bindtap="onCloseKingReveal" catchtouchmove="onAlertTouchMove" aria-role="dialog" aria-label="{{kingRevealTitle}}，{{kingRevealText}}">
+    <view class="king-reveal__scene" catchtap="onAlertTouchMove">
+      <image wx:if="{{!kingImageFailed}}" class="king-reveal__image" src="{{kingRevealImage}}" mode="aspectFit" binderror="onKingImageError" aria-label="戴着歪皇冠、竖起一根手指的搞怪国王老头" />
+      <image wx:else class="king-reveal__image king-reveal__image--fallback" src="/assets/doodles/crown.png" mode="aspectFit" aria-label="国王的皇冠" />
+      <text class="king-reveal__title">{{kingRevealTitle}}</text>
+      <text class="king-reveal__copy">{{kingRevealText}}</text>
+      <button class="king-reveal__continue" bindtap="onCloseKingReveal" hover-class="restart-button--pressed">继续翻牌</button>
+    </view>
+  </view>
+
+  <view
+    wx:if="{{showOldManAlert}}"
+    class="old-man-alert"
+    catchtouchmove="onAlertTouchMove"
+    aria-role="dialog"
+    aria-label="{{oldManAlertText}}"
+  >
+    <view class="old-man-alert__card">
+      <image
+        class="old-man-alert__image"
+        src="{{oldManAlertImage}}"
+        mode="aspectFit"
+        aria-label="林肯卡通图"
+      ></image>
+      <text class="old-man-alert__title">{{oldManAlertText}}</text>
+      <button class="old-man-alert__button" bindtap="onRestartFromAlert">再来一局</button>
+    </view>
+  </view>
 </view>
