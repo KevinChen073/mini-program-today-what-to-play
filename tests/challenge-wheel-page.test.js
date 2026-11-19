@@ -1,3 +1,4 @@
+const { DRINKING_GAMES } = require('../utils/challenge-wheel')
 const test = require('node:test')
 const assert = require('node:assert/strict')
 
@@ -56,7 +57,7 @@ test('轮盘只显示装饰符号，转动时轮播名称，结束后展示完�
 
     assert.equal(page.data.wheelItems.length, 12)
     assert.ok(page.data.wheelItems.every((item) => item.symbol && !('number' in item)))
-    assert.equal(page.data.gameCount, 72)
+    assert.equal(page.data.gameCount, DRINKING_GAMES.length)
     assert.equal(page.data.isSpinning, true)
     assert.equal(page.data.selectedGame, null)
     const firstPreview = page.data.previewTitle

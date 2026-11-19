@@ -1,0 +1,4 @@
+interface:
+  display_name: "同步聚会问答题库"
+  short_description: "读取候选题来源，去重、校验并增量导入今晚玩什么小程序问答题库"
+  default_prompt: "同步今晚玩什么的小程序问答题库，按来源读取候选题，先预检再导入。"

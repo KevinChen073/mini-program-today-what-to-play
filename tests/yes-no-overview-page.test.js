@@ -1,3 +1,4 @@
+const { questions } = require('../data/couple-game-question-bank-v3')
 const test = require('node:test')
 const assert = require('node:assert/strict')
 
@@ -53,25 +54,25 @@ function getSceneCards(page) {
   return page.data.sceneGroups.flatMap((group) => group.cards)
 }
 
-test('题库总览读取 V3 记录并按四个场景生成 300 张数字卡片', () => {
+test('题库总览读取 V3 记录并按四个场景生成数字卡片', () => {
   const page = createPageInstance(['Q077', 'missing', 'Q076', 'Q077'])
 
   page.onShow()
 
   const cards = getSceneCards(page)
 
-  assert.equal(cards.length, 300)
+  assert.equal(cards.length, questions.length)
   assert.equal(page.data.cards, undefined)
   assert.equal(page.data.sceneGroups.length, 4)
-  assert.ok(page.data.sceneGroups.every((group) => group.cards.length === 75))
+  assert.ok(page.data.sceneGroups.every((group) => group.cards.length === questions.filter((question) => question.scene === group.scene).length))
   assert.equal(page.data.seenCount, 2)
-  assert.equal(page.data.totalCount, 300)
+  assert.equal(page.data.totalCount, questions.length)
   assert.equal(page.data.seenPercent, 1)
-  assert.equal(page.data.progressMessage, '还差 298 道，完成整套收集')
+  assert.equal(page.data.progressMessage, '还差 ' + (questions.length - 2) + ' 道，完成整套收集')
   assert.equal(cards[0].number, '001')
   assert.equal(cards[0].seen, false)
-  assert.equal(cards[75].seen, true)
-  assert.equal(cards[76].seen, true)
+  assert.equal(cards.find((card) => card.id === 'Q076').seen, true)
+  assert.equal(cards.find((card) => card.id === 'Q077').seen, true)
   assert.equal(page.data.sceneGroups[1].scene, '快问快答找默契')
   assert.equal(page.data.sceneGroups[1].seenCount, 2)
 })

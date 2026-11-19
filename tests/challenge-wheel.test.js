@@ -8,11 +8,11 @@ const {
   createGameSpin
 } = require('../utils/challenge-wheel')
 
-test('轮盘接入 72 条结构完整且不重复的本地游戏', () => {
+test('轮盘接入结构完整且不重复的本地游戏', () => {
   assert.equal(WHEEL_SEGMENT_COUNT, 12)
-  assert.equal(DRINKING_GAMES.length, 72)
-  assert.equal(new Set(DRINKING_GAMES.map((item) => item.id)).size, 72)
-  assert.equal(new Set(DRINKING_GAMES.map((item) => item.title)).size, 72)
+  assert.ok(DRINKING_GAMES.length >= 73)
+  assert.equal(new Set(DRINKING_GAMES.map((item) => item.id)).size, DRINKING_GAMES.length)
+  assert.equal(new Set(DRINKING_GAMES.map((item) => item.title)).size, DRINKING_GAMES.length)
   assert.ok(DRINKING_GAMES.every((item) => item.title && item.summary))
   assert.ok(DRINKING_GAMES.every((item) => item.steps.length && item.tags.length && item.tips.length))
 })
@@ -23,7 +23,7 @@ test('随机值落在首尾边界时会选中正确游戏', () => {
   assert.equal(pickGameIndex(72, () => Number.NaN), 0)
 })
 
-test('72 项结果映射到 12 格视觉轮盘并至少前进五圈', () => {
+test('抽取结果映射到 12 格视觉轮盘并至少前进五圈', () => {
   const firstSpin = createGameSpin(72, 0, () => 0.25)
 
   assert.equal(firstSpin.gameIndex, 18)

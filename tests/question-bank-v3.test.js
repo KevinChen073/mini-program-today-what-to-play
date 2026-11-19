@@ -21,13 +21,13 @@ const EXPECTED_RUNTIME_FIELDS = [
   'explanation'
 ]
 
-test('V3 运行题库包含 300 道唯一题目和声明字段', () => {
+test('V3 运行题库包含唯一题目和声明字段', () => {
   assert.equal(QUESTION_BANK.schema_version, '3.0.0')
-  assert.equal(QUESTION_BANK.content_version, '3.0.1')
+  assert.match(QUESTION_BANK.content_version, /^3\.\d+\.\d+$/)
   assert.deepEqual(QUESTION_BANK.lookup_fields, EXPECTED_LOOKUP_FIELDS)
   assert.deepEqual(QUESTION_BANK.runtime_fields, EXPECTED_RUNTIME_FIELDS)
-  assert.equal(QUESTION_BANK.questions.length, 300)
-  assert.equal(new Set(QUESTION_BANK.questions.map((question) => question.id)).size, 300)
+  assert.ok(QUESTION_BANK.questions.length >= 332)
+  assert.equal(new Set(QUESTION_BANK.questions.map((question) => question.id)).size, QUESTION_BANK.questions.length)
 
   for (const question of QUESTION_BANK.questions) {
     assert.match(question.id, /^Q\d{3}$/)
@@ -37,7 +37,7 @@ test('V3 运行题库包含 300 道唯一题目和声明字段', () => {
   }
 })
 
-test('四个场景各有 75 道题且题型与场景一致', () => {
+test('四个场景各自有完整题池且题型与场景一致', () => {
   const expectedAnswerTypes = {
     酒局: 'YES_NO',
     快问快答找默契: 'A_OR_B',
@@ -48,7 +48,7 @@ test('四个场景各有 75 道题且题型与场景一致', () => {
   for (const scene of QUESTION_BANK.lookup_definitions.scene) {
     const questions = QUESTION_BANK.questions.filter((question) => question.scene === scene)
 
-    assert.equal(questions.length, 75)
+    assert.ok(questions.length >= 83)
     assert.ok(questions.every((question) => question.answer_type === expectedAnswerTypes[scene]))
   }
 })
@@ -70,7 +70,7 @@ test('百科竞猜题包含四个选项、正确答案和解释', () => {
     question.answer_type === 'MULTIPLE_CHOICE_4'
   ))
 
-  assert.equal(triviaQuestions.length, 75)
+  assert.ok(triviaQuestions.length >= 83)
 
   for (const question of triviaQuestions) {
     assert.ok(question.option_c.length > 0)

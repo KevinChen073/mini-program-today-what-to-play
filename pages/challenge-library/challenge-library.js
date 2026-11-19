@@ -34,7 +34,7 @@ Page({
 
   onShareAppMessage() {
     return {
-      title: '小游戏题库｜72 种聚会玩法',
+      title: '小游戏题库｜' + this.data.gameCount + ' 种聚会玩法',
       path: '/pages/challenge-library/challenge-library'
     }
   }

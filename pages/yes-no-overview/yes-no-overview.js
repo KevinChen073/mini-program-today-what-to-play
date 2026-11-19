@@ -1,3 +1,4 @@
+const { getActiveQuestions } = require('../../utils/remote-question-bank')
 const QUESTION_BANK = require('../../data/couple-game-question-bank-v3')
 const {
   ANSWER_TYPE_LABELS,
@@ -5,6 +6,7 @@ const {
 } = require('../../utils/yes-no-game')
 const {
   SEEN_STORAGE_KEY,
+  getQuestionCardNumber,
   sanitizeSeenQuestionIds,
   createQuestionOverviewCards,
   createProgressSummary
@@ -22,7 +24,7 @@ function createProgressMessage(progress) {
   return `还差 ${progress.totalCount - progress.seenCount} 道，完成整套收集`
 }
 
-function presentOverviewQuestion(question) {
+function presentOverviewQuestion(question, number = question && question.id.slice(1)) {
   if (!question) {
     return null
   }
@@ -36,7 +38,7 @@ function presentOverviewQuestion(question) {
 
   return {
     ...question,
-    number: question.id.replace(/^Q/, ''),
+    number,
     text: question.question,
     sceneName: question.scene,
     spiceName: definitions.spice_level[String(question.spice_level)],
@@ -94,13 +96,14 @@ Page({
   },
 
   refreshProgress(storedSeenIds) {
-    const seenQuestionIds = sanitizeSeenQuestionIds(storedSeenIds)
-    const progress = createProgressSummary(QUESTION_BANK.questions, seenQuestionIds)
-    const cards = createQuestionOverviewCards(QUESTION_BANK.questions, seenQuestionIds)
+    const questions = getActiveQuestions()
+    const seenQuestionIds = sanitizeSeenQuestionIds(storedSeenIds, questions)
+    const progress = createProgressSummary(questions, seenQuestionIds)
+    const cards = createQuestionOverviewCards(questions, seenQuestionIds)
 
     this.seenQuestionIds = seenQuestionIds
     this.setData({
-      sceneGroups: createSceneGroups(QUESTION_BANK.questions, cards),
+      sceneGroups: createSceneGroups(questions, cards),
       seenCount: progress.seenCount,
       totalCount: progress.totalCount,
       seenPercent: progress.percent,
@@ -117,7 +120,9 @@ Page({
       return
     }
 
-    const question = QUESTION_BANK.questions.find((item) => item.id === questionId)
+    const questions = getActiveQuestions()
+    const index = questions.findIndex((item) => item.id === questionId)
+    const question = questions[index]
 
     if (!question) {
       return
@@ -125,7 +130,7 @@ Page({
 
     this.setData({
       showPreview: true,
-      selectedQuestion: presentOverviewQuestion(question)
+      selectedQuestion: presentOverviewQuestion(question, getQuestionCardNumber(question, index))
     })
   },
 

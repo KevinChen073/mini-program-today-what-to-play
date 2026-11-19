@@ -22,13 +22,13 @@ const ANSWER_TYPE_PROMPTS = Object.freeze({
   MULTIPLE_CHOICE_4: '大家先现场作答，再由主持人揭晓'
 })
 
-function filterQuestions(filters) {
+function filterQuestions(filters, questions = QUESTION_BANK.questions) {
   const selected = {
     ...DEFAULT_FILTERS,
     ...(filters || {})
   }
 
-  return QUESTION_BANK.questions.filter((question) => {
+  return questions.filter((question) => {
     if (selected.scene !== 'ALL' && question.scene !== selected.scene) {
       return false
     }

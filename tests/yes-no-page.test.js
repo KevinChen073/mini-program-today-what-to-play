@@ -1,3 +1,5 @@
+const { questions } = require('../data/couple-game-question-bank-v3')
+const { getQuestionGame } = require('../data/question-games')
 const test = require('node:test')
 const assert = require('node:assert/strict')
 
@@ -74,7 +76,7 @@ function createPageInstance(gameId = 'quick', storedSeenIds = [], randomValue = 
   return instance
 }
 
-test('四个入口会锁定各自的 75 题场景与界面主题', () => {
+test('四个入口会锁定各自的题库场景与界面主题', () => {
   const expected = [
     ['drinking', '酒局', 'black-gold', 'binary', 'Q001'],
     ['relationship', '交心细聊', 'pink', 'binary', 'Q151'],
@@ -89,7 +91,7 @@ test('四个入口会锁定各自的 75 题场景与界面主题', () => {
     assert.equal(page.data.game.scene, scene)
     assert.equal(page.data.game.theme, theme)
     assert.equal(page.data.game.interaction, interaction)
-    assert.equal(page.data.questionCount, 75)
+    assert.equal(page.data.questionCount, questions.filter((question) => question.scene === page.data.game.scene).length)
     assert.equal(page.data.currentQuestion.id, questionId)
     assert.equal(page.navigationTitles.at(-1).title, page.data.game.title)
     assert.deepEqual(page.navigationColors.at(-1), {
@@ -99,13 +101,11 @@ test('四个入口会锁定各自的 75 题场景与界面主题', () => {
   }
 })
 
-test('每次进入游戏会在当前 75 道题中随机展示一题', () => {
-  const expectedLastQuestions = [
-    ['drinking', 'Q075'],
-    ['relationship', 'Q225'],
-    ['trivia', 'Q300'],
-    ['quick', 'Q150']
-  ]
+test('每次进入游戏会在当前场景题库中随机展示一题', () => {
+  const expectedLastQuestions = ['drinking', 'relationship', 'trivia', 'quick'].map((gameId) => [
+    gameId,
+    questions.filter((question) => question.scene === getQuestionGame(gameId).scene).at(-1).id
+  ])
 
   for (const [gameId, questionId] of expectedLastQuestions) {
     const firstEntry = createPageInstance(gameId, [], 0)
@@ -206,12 +206,12 @@ test('随机抽题优先跳过当前游戏中已经看过的题', () => {
   assert.ok(page.storage[STORAGE_KEY].includes('Q078'))
 })
 
-test('四个游戏继续共用 300 题收集进度和总览入口', () => {
+test('四个游戏继续共用题库收集进度和总览入口', () => {
   const page = createPageInstance('drinking', ['Q076'])
 
   assert.deepEqual(page.storage[STORAGE_KEY], ['Q001', 'Q076'])
   assert.equal(page.data.seenCount, 2)
-  assert.equal(page.data.totalQuestionCount, 300)
+  assert.equal(page.data.totalQuestionCount, questions.length)
 
   page.onOpenQuestionOverview()
   assert.deepEqual(page.navigations, [{

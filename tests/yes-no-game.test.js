@@ -11,17 +11,16 @@ const {
   getRandomUnseenQuestion
 } = require('../utils/yes-no-game')
 
-test('游戏逻辑直接使用 300 道 V3 题库', () => {
+test('游戏逻辑直接使用 V3 题库', () => {
   const questions = QUESTION_BANK.questions
 
-  assert.equal(questions.length, 300)
-  assert.equal(QUESTION_BANK.content_version, '3.0.1')
+  assert.deepEqual(questions, require('../data/couple-game-question-bank-v3').questions)
 })
 
-test('默认显示快问快答找默契的 75 道题', () => {
+test('默认显示快问快答找默契的整组题目', () => {
   const questions = filterQuestions(DEFAULT_FILTERS)
 
-  assert.equal(questions.length, 75)
+  assert.deepEqual(questions, QUESTION_BANK.questions.filter((question) => question.scene === DEFAULT_FILTERS.scene))
   assert.ok(questions.every((question) => question.scene === '快问快答找默契'))
 })
 
@@ -51,7 +50,7 @@ test('全部选项会解除对应字段限制', () => {
     valuesQuestion: 'ALL'
   })
 
-  assert.equal(questions.length, 300)
+  assert.deepEqual(questions, QUESTION_BANK.questions)
 })
 
 test('普通题选择后只标记当前选项且不生成正确答案反馈', () => {

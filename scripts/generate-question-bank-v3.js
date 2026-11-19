@@ -47,14 +47,14 @@ function validateQuestionBank(questionBank) {
   assertSameList(questionBank.lookup_fields, EXPECTED_LOOKUP_FIELDS, 'lookup_fields')
   assertSameList(questionBank.runtime_fields, EXPECTED_RUNTIME_FIELDS, 'runtime_fields')
   assert(Array.isArray(questionBank.questions), 'questions 必须是数组')
-  assert(questionBank.questions.length === 300, 'V3 题库必须恰好包含 300 道题')
 
   const definitions = questionBank.lookup_definitions
   const questionIds = new Set()
+  const sceneTypes = ['YES_NO', 'A_OR_B', 'YES_NO_DISCUSS', 'MULTIPLE_CHOICE_4']
   const sceneCounts = new Map(definitions.scene.map((scene) => [scene, 0]))
 
   for (const question of questionBank.questions) {
-    assert(/^Q\d{3}$/.test(question.id), `题目 ID 无效：${question.id}`)
+    assert(/^Q\d{3,6}$/.test(question.id), `题目 ID 无效：${question.id}`)
     assert(!questionIds.has(question.id), `题目 ID 重复：${question.id}`)
     questionIds.add(question.id)
 
@@ -64,8 +64,10 @@ function validateQuestionBank(questionBank) {
     assert(Object.prototype.hasOwnProperty.call(definitions.abstraction_level, String(question.abstraction_level)), `${question.id} 的抽象程度无效`)
     assert(definitions.player_count.includes(question.player_count), `${question.id} 的人数无效`)
     assert(typeof question.values_question === 'boolean', `${question.id} 的三观题标记无效`)
-    assert(ANSWER_TYPES.has(question.answer_type), `${question.id} 的题型无效`)
-    assert(question.option_a && question.option_b, `${question.id} 缺少基础选项`)
+    assert(ANSWER_TYPES.has(question.answer_type) && question.answer_type === sceneTypes[definitions.scene.indexOf(question.scene)], `${question.id} 的题型无效`)
+    assert([question.option_a, question.option_b].every((option) => typeof option === 'string' && option.trim()), `${question.id} 缺少基础选项`)
+
+    assert(EXPECTED_RUNTIME_FIELDS.slice(1).every((field) => typeof question[field] === 'string'), question.id + ' 的选项及解释必须为文本')
 
     if (question.answer_type === 'YES_NO_DISCUSS' || question.answer_type === 'MULTIPLE_CHOICE_4') {
       assert(question.option_c && question.option_d, `${question.id} 缺少四项选项`)
@@ -80,7 +82,7 @@ function validateQuestionBank(questionBank) {
   }
 
   for (const [scene, count] of sceneCounts) {
-    assert(count === 75, `${scene} 应有 75 道题，实际为 ${count}`)
+    assert(count >= 75, `${scene} 至少应有 75 道题，实际为 ${count}`)
   }
 }
 

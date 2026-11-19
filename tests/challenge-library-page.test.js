@@ -19,14 +19,14 @@ function createPage() {
   })
 }
 
-test('轮盘题库注册为独立页面，直接展示全部 72 种玩法', () => {
+test('轮盘题库注册为独立页面，直接展示全部玩法', () => {
   const page = createPage()
   assert.ok(require('../app.json').pages.includes('pages/challenge-library/challenge-library'))
-  assert.equal(page.data.gameCount, 72)
-  assert.equal(page.data.filteredGames.length, 72)
-  assert.equal(new Set(page.data.filteredGames.map((game) => game.id)).size, 72)
+  assert.equal(page.data.gameCount, DRINKING_GAMES.length)
+  assert.equal(page.data.filteredGames.length, DRINKING_GAMES.length)
+  assert.equal(new Set(page.data.filteredGames.map((game) => game.id)).size, DRINKING_GAMES.length)
   assert.equal(page.data.filteredGames[0].id, 'DG001')
-  assert.equal(page.data.filteredGames[71].id, 'DG072')
+  assert.equal(page.data.filteredGames.find((game) => game.id === 'DG073').title, '飞花令')
   assert.equal(page.data.expandedGameId, '')
 })
 
@@ -40,7 +40,7 @@ test('轮盘题库按名称、简介和标签搜索，空结果可清空恢复',
   assert.equal(page.data.filteredGames.length, 0)
   page.onClearSearch()
   assert.equal(page.data.query, '')
-  assert.equal(page.data.filteredGames.length, 72)
+  assert.equal(page.data.filteredGames.length, DRINKING_GAMES.length)
 })
 
 test('玩法详情只展开一项，再点收起，搜索时关闭详情且不修改题库', () => {

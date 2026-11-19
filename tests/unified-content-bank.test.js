@@ -6,16 +6,16 @@ const path = require('node:path')
 const projectRoot = path.join(__dirname, '..')
 const sourcePath = path.join(projectRoot, 'data', 'content-bank.json')
 
-test('单一 JSON 同时保存 300 道问答和 72 条轮盘玩法', () => {
+test('单一 JSON 同时保存问答和轮盘玩法', () => {
   assert.ok(fs.existsSync(sourcePath), '缺少统一内容源 data/content-bank.json')
 
   const contentBank = JSON.parse(fs.readFileSync(sourcePath, 'utf8'))
 
   assert.equal(contentBank.schema_version, '1.0.0')
-  assert.equal(contentBank.content_version, '1.0.0')
-  assert.equal(contentBank.question_bank.questions.length, 300)
-  assert.equal(contentBank.wheel_bank['游戏数量'], 72)
-  assert.equal(contentBank.wheel_bank.games.length, 72)
+  assert.match(contentBank.content_version, /^\d+\.\d+\.\d+$/)
+  assert.ok(contentBank.question_bank.questions.length >= 332)
+  assert.equal(contentBank.wheel_bank['游戏数量'], contentBank.wheel_bank.games.length)
+  assert.ok(contentBank.wheel_bank.games.length >= 73)
 })
 
 test('统一 JSON 可无损生成现有两个运行模块', () => {
@@ -38,7 +38,7 @@ test('内容版本可以递增而无需修改生成脚本', () => {
   const upgraded = structuredClone(contentBank)
 
   upgraded.content_version = '1.1.0'
-  upgraded.question_bank.content_version = '3.0.2'
+  upgraded.question_bank.content_version = '3.0.3'
 
   assert.doesNotThrow(() => validateContentBank(upgraded))
 })

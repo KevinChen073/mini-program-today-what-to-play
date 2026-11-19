@@ -1,3 +1,4 @@
+const { getActiveQuestions, REMOTE_ID } = require('../../utils/remote-question-bank')
 const {
   QUESTION_BANK,
   ANSWER_TYPE_LABELS,
@@ -22,8 +23,8 @@ const POP_NAVIGATION_THEME = Object.freeze({
   frontColor: '#000000'
 })
 
-function getGameQuestions(game) {
-  return filterQuestions({ scene: game.scene })
+function getGameQuestions(game, questions = getActiveQuestions()) {
+  return filterQuestions({ scene: game.scene }, questions)
 }
 
 function createInteractionAnswerState(question, game, revealAnswer = false) {
@@ -77,9 +78,9 @@ function presentQuestion(question, questions, game) {
   }
 }
 
-function createGameState(gameId, preferredQuestionId, randomSource) {
+function createGameState(gameId, preferredQuestionId, randomSource, questionBank = getActiveQuestions()) {
   const game = getQuestionGame(gameId)
-  const questions = getGameQuestions(game)
+  const questions = getGameQuestions(game, questionBank)
   const preferredQuestion = questions.find((question) => question.id === preferredQuestionId)
   const currentQuestion = preferredQuestion || (
     randomSource
@@ -138,9 +139,14 @@ Page({
     }
   },
 
+  readStoredSeenIds() {
+    const storedIds = wx.getStorageSync(SEEN_STORAGE_KEY)
+    return Array.isArray(storedIds) ? storedIds : []
+  },
+
   readSeenQuestionIds() {
     try {
-      return sanitizeSeenQuestionIds(wx.getStorageSync(SEEN_STORAGE_KEY))
+      return sanitizeSeenQuestionIds(this.readStoredSeenIds(), getActiveQuestions())
     } catch (error) {
       return []
     }
@@ -151,9 +157,10 @@ Page({
     const wasSeen = Boolean(question && currentSeenIds.includes(question.id))
     const seenQuestionIds = markQuestionSeen(
       currentSeenIds,
-      question && question.id
+      question && question.id,
+      getActiveQuestions()
     )
-    const progress = createProgressSummary(QUESTION_BANK.questions, seenQuestionIds)
+    const progress = createProgressSummary(getActiveQuestions(), seenQuestionIds)
     const isNewQuestion = Boolean(
       question && !wasSeen && seenQuestionIds.includes(question.id)
     )
@@ -161,7 +168,8 @@ Page({
     this.seenQuestionIds = seenQuestionIds
 
     try {
-      wx.setStorageSync(SEEN_STORAGE_KEY, seenQuestionIds)
+      const storedRemoteIds = this.readStoredSeenIds().filter((id) => typeof id === 'string' && REMOTE_ID.test(id))
+      wx.setStorageSync(SEEN_STORAGE_KEY, [...new Set([...seenQuestionIds, ...storedRemoteIds])])
     } catch (error) {
       // 存储不可用时仍更新本次打开期间的进度。
     }

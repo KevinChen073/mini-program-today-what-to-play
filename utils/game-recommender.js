@@ -1,3 +1,5 @@
+const { games: wheelGames } = require('../data/drinking-game-bank')
+
 const { QUESTION_GAMES } = require('../data/question-games')
 
 const GAMES = [
@@ -10,8 +12,8 @@ const GAMES = [
     id: 'challenge-wheel',
     category: '聚会挑战',
     title: '小游戏轮盘',
-    shortDescription: '72 种聚会玩法',
-    description: '转动轮盘，从 72 种线下小游戏里抽出今晚这一局。',
+    shortDescription: wheelGames.length + ' 种聚会玩法',
+    description: '转动轮盘，从 ' + wheelGames.length + ' 种线下小游戏里抽出今晚这一局。',
     players: '2 人以上',
     duration: '随时可玩',
     theme: 'wheel',

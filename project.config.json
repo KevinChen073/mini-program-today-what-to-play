@@ -3,6 +3,14 @@
   "packOptions": {
     "ignore": [
       {
+        "value": ".agents",
+        "type": "folder"
+      },
+      {
+        "value": "scripts",
+        "type": "folder"
+      },
+      {
         "value": "docs",
         "type": "folder"
       },

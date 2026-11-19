@@ -1,3 +1,4 @@
+const { REMOTE_ID } = require('./remote-question-bank')
 const QUESTION_BANK = require('../data/couple-game-question-bank-v3')
 
 const SEEN_STORAGE_KEY = 'questionDeckSeenQuestionIdsV3'
@@ -16,12 +17,16 @@ function markQuestionSeen(seenIds, questionId, questions = QUESTION_BANK.questio
   return sanitizeSeenQuestionIds(nextSeenIds, questions)
 }
 
+function getQuestionCardNumber(question, index) {
+  return REMOTE_ID.test(question.id) ? String(index + 1).padStart(3, '0') : question.id.slice(1)
+}
+
 function createQuestionOverviewCards(questions = QUESTION_BANK.questions, seenIds = []) {
   const seenIdSet = new Set(sanitizeSeenQuestionIds(seenIds, questions))
 
   return questions
-    .map((question) => {
-      const number = question.id.replace(/^Q/, '')
+    .map((question, index) => {
+      const number = getQuestionCardNumber(question, index)
       const seen = seenIdSet.has(question.id)
 
       return {
@@ -46,6 +51,7 @@ function createProgressSummary(questions = QUESTION_BANK.questions, seenIds = []
 
 module.exports = {
   SEEN_STORAGE_KEY,
+  getQuestionCardNumber,
   sanitizeSeenQuestionIds,
   markQuestionSeen,
   createQuestionOverviewCards,
