@@ -33,7 +33,7 @@ test('按场景、刺激度、抽象程度、人数和三观题交叉筛选', ()
     valuesQuestion: 'true'
   })
 
-  assert.equal(questions.length, 20)
+  assert.equal(questions.length, 18)
   assert.ok(questions.every((question) => question.scene === '交心细聊'))
   assert.ok(questions.every((question) => question.spice_level === 1))
   assert.ok(questions.every((question) => question.abstraction_level === 2))

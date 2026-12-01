@@ -1,0 +1,54 @@
+<view class="party-shell theme-pop party-shell--{{theme}}">
+  <view class="party-toolbar" aria-hidden="{{showInstructions || showFilters}}">
+    <button class="party-icon-button" hover-class="party-tool--pressed" aria-label="查看玩法" aria-expanded="{{showInstructions}}" bindtap="onToggleInstructions">?</button>
+    <button class="party-icon-button party-icon-button--filter {{topic !== '全部' ? 'party-icon-button--filtered' : ''}}"
+      hover-class="party-tool--pressed" aria-label="{{topic !== '全部' ? '筛选题目，已筛选' : '筛选题目'}}" aria-expanded="{{showFilters}}" bindtap="onToggleFilters">
+      <view class="party-filter-icon" aria-hidden="true"></view>
+    </button>
+  </view>
+  <view class="party-stage" aria-hidden="{{showInstructions || showFilters}}">
+    <view wx:if="{{prompt}}" class="party-card" aria-live="polite">
+      <text class="party-prompt {{theme === 'poetry' && prompt.title.length > 1 ? 'party-prompt--pair' : ''}} {{prompt.title.length > 12 ? 'party-prompt--long' : ''}}" aria-role="heading" aria-level="1">{{prompt.title}}</text>
+      <text wx:if="{{theme === 'poetry' && prompt.title.length > 1}}" class="party-card-hint">任选一字接句</text>
+    </view>
+    <view wx:else class="party-card party-card--empty" aria-live="polite">
+      <text class="party-empty" aria-role="heading" aria-level="1">这个组合没有题目</text>
+    </view>
+    <button wx:if="{{poolSize}}" class="party-next" hover-class="party-next--pressed" bindtap="onDraw">{{drawnCount === poolSize ? '开始新一轮' : '换一题'}}</button>
+    <button wx:if="{{prompt.example}}" class="party-example-button" hover-class="party-tool--pressed" aria-expanded="{{showExample}}" bindtap="onToggleExample">{{showExample ? '收起示例' : '示例'}}</button>
+    <text wx:if="{{showExample && prompt.example}}" class="party-detail party-example">{{prompt.example}}</text>
+  </view>
+  <view wx:if="{{showInstructions}}" class="party-sheet-layer">
+    <view class="party-scrim" bindtap="onToggleInstructions"></view>
+    <view class="party-panel" aria-role="dialog" aria-modal="true" aria-label="玩法说明">
+      <view class="party-panel-header">
+        <text class="party-panel-title" aria-role="heading" aria-level="2">玩法说明</text>
+        <button class="party-panel-link" bindtap="onToggleInstructions">关闭</button>
+      </view>
+      <scroll-view class="party-panel-body" scroll-y="{{true}}">
+        <text class="party-instructions">{{instruction}}</text>
+      </scroll-view>
+    </view>
+  </view>
+  <view wx:if="{{showFilters}}" class="party-sheet-layer">
+    <view class="party-scrim" bindtap="onCloseFilters"></view>
+    <view class="party-panel" aria-role="dialog" aria-modal="true" aria-label="筛选题目">
+      <view class="party-panel-header">
+        <text class="party-panel-title" aria-role="heading" aria-level="2">筛选题目</text>
+        <button class="party-panel-link" bindtap="onCloseFilters">取消</button>
+      </view>
+      <scroll-view class="party-panel-body" scroll-y="{{true}}">
+        <view class="party-filters" aria-label="题目专题">
+          <view wx:for="{{topicFilters}}" wx:key="*this" class="party-filter-cell">
+            <button class="party-filter {{draftTopic === item ? 'party-filter--active' : ''}}"
+              aria-label="{{item}}{{draftTopic === item ? '，已选中' : ''}}" data-topic="{{item}}" bindtap="onPickTopic">{{draftTopic === item ? '✓ ' : ''}}{{item}}</button>
+          </view>
+        </view>
+      </scroll-view>
+      <view class="party-panel-actions">
+        <button class="party-panel-link" bindtap="onClearDraft">重置</button>
+        <button class="party-next party-apply" disabled="{{!draftCount}}" hover-class="party-next--pressed" bindtap="onApplyFilters">{{draftCount ? '应用 · ' + draftCount + ' 题' : '没有符合条件的题目'}}</button>
+      </view>
+    </view>
+  </view>
+</view>

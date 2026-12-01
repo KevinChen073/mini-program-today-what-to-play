@@ -1,0 +1,746 @@
+{
+  "rubricVersion": "party-rubric-2",
+  "evaluator": "Codex GPT-6",
+  "records": [
+    {
+      "id": "Q001",
+      "kind": "question",
+      "fingerprint": "16ba5284fb9417a47f06ef1dfe42ff092b73befee6b6cbf6d2947ab7f2d596c6",
+      "scores": {
+        "oral": 4,
+        "tension": 4,
+        "comfort": 2,
+        "binary": 3
+      },
+      "flags": [],
+      "reason": "一遍读懂，有讨论张力。小圈子即使匿名也可能根据红牌数推断，适合熟局并明确允许跳过。",
+      "score": 82.5,
+      "action": "review",
+      "title": "你曾经同时对两个人心动过吗？"
+    },
+    {
+      "id": "DG010",
+      "kind": "game",
+      "fingerprint": "555e80cfaefd79d3b2e2722248903282883a6422364f1c028d72c047c8049f7b",
+      "scores": {
+        "rules": 2,
+        "start": 3,
+        "feedback": 3,
+        "pace": 3,
+        "distinction": 1
+      },
+      "flags": [],
+      "reason": "嘴、眼、腿的倍数需要解释，与题库 DG004 抓鸭子的口令计数有重叠，优先保留更常玩的版本。",
+      "score": 61.25,
+      "action": "reject",
+      "title": "数青蛙"
+    },
+    {
+      "id": "DG012",
+      "kind": "game",
+      "fingerprint": "7b40643342358c96cd289efe15b39d481e259118d62d711e45c8f207231811c1",
+      "scores": {
+        "rules": 3,
+        "start": 1,
+        "feedback": 2,
+        "pace": 1,
+        "distinction": 2
+      },
+      "flags": [],
+      "reason": "玩家临时想一个独特的真实经历，容易卡在编题；可以另做带题卡的专题。",
+      "score": 46.25,
+      "action": "reject",
+      "title": "我有你没有"
+    },
+    {
+      "id": "DG016",
+      "kind": "game",
+      "fingerprint": "6360ec47aefda194c5c0818b7c1744735b9ea9dd035b0016f882246aed4a1ad2",
+      "scores": {
+        "rules": 4,
+        "start": 2,
+        "feedback": 2,
+        "pace": 2,
+        "distinction": 1
+      },
+      "flags": [
+        "wrong_pool"
+      ],
+      "reason": "词语尾字接龙属于专题接龙，可改成令字扩展玩法，保留规则区别。",
+      "suggestedBank": "poetry",
+      "score": 58.75,
+      "action": "relocate",
+      "title": "词语接龙"
+    },
+    {
+      "id": "DG017",
+      "kind": "game",
+      "fingerprint": "c86bff7d91085c05b3a627143ee1598efb59c0b473290de9bb363de0c1b409bb",
+      "scores": {
+        "rules": 3,
+        "start": 1,
+        "feedback": 2,
+        "pace": 2,
+        "distinction": 1
+      },
+      "flags": [
+        "wrong_pool"
+      ],
+      "reason": "临时想成语且要约定同音字，适合专题接龙里的成语变体。",
+      "suggestedBank": "poetry",
+      "score": 47.5,
+      "action": "relocate",
+      "title": "成语接龙"
+    },
+    {
+      "id": "DG018",
+      "kind": "game",
+      "fingerprint": "3adda8c03f6e68571bcda283e1237318b6a4d5e8d2021385937570bd59021251",
+      "scores": {
+        "rules": 2,
+        "start": 1,
+        "feedback": 3,
+        "pace": 2,
+        "distinction": 2
+      },
+      "flags": [
+        "wrong_pool"
+      ],
+      "reason": "先统一尾字或关键词，还要回忆歌词，适合专题接龙的歌词变体。",
+      "suggestedBank": "poetry",
+      "score": 50,
+      "action": "relocate",
+      "title": "歌曲接龙"
+    },
+    {
+      "id": "DG035",
+      "kind": "game",
+      "fingerprint": "97b80a3fa5b6b7ff4fb10d23438029ac30b37a6d3ba57e6d7f2a8ad3ac3de71c",
+      "scores": {
+        "rules": 3,
+        "start": 3,
+        "feedback": 4,
+        "pace": 4,
+        "distinction": 4
+      },
+      "flags": [],
+      "reason": "一遍示范就能开局，反应失误马上看得见；适合足够人数，建议明确船长动作。",
+      "score": 88.75,
+      "action": "admit",
+      "title": "虎克船长"
+    },
+    {
+      "id": "DG036",
+      "kind": "game",
+      "fingerprint": "51a615bdd8c596b28cccb4a82597bb63288c10dce1fcb3e562a835250b7874e5",
+      "scores": {
+        "rules": 3,
+        "start": 4,
+        "feedback": 4,
+        "pace": 4,
+        "distinction": 4
+      },
+      "flags": [],
+      "reason": "两人徒手即可开始，出手和喊数立即揭晓，轮次短。",
+      "score": 93.75,
+      "action": "admit",
+      "title": "十五二十"
+    },
+    {
+      "id": "DG040",
+      "kind": "game",
+      "fingerprint": "139346d85b05e4627871f174906f6177a48cead4d0a54520185fb9966fbe32f2",
+      "scores": {
+        "rules": 4,
+        "start": 4,
+        "feedback": 4,
+        "pace": 3,
+        "distinction": 4
+      },
+      "flags": [],
+      "reason": "同时出手、立即抱团，结果很直观。没人落单的轮次会重开，节奏略扣。",
+      "score": 95,
+      "action": "admit",
+      "title": "抓一样"
+    },
+    {
+      "id": "DG072",
+      "kind": "game",
+      "fingerprint": "06ea3eacf092cd0d61b75cf4d13a01ae628662607c7dd17df45f149a64e476ef",
+      "scores": {
+        "rules": 3,
+        "start": 4,
+        "feedback": 4,
+        "pace": 4,
+        "distinction": 3
+      },
+      "flags": [
+        "host_judgment"
+      ],
+      "reason": "动作短、现场反馈强。发布前建议把触发口令写死，并明确玩家可以跳过。",
+      "score": 90,
+      "action": "review",
+      "title": "扭一扭"
+    },
+    {
+      "id": "G001",
+      "kind": "garden",
+      "fingerprint": "3342c8e2913b5315b540ede1447c2b37fcfbb141bcb3b08cea2d586b5fc28713",
+      "scores": {
+        "boundary": 4,
+        "answers": 4,
+        "judging": 4,
+        "variety": 2
+      },
+      "flags": [],
+      "reason": "类别一听即懂，大量常见答案且好裁定。主题经典，变体空间有限。",
+      "score": 90,
+      "action": "admit",
+      "title": "水果"
+    },
+    {
+      "id": "F001",
+      "kind": "poetry",
+      "fingerprint": "6aea34df0a159c73782859579bafa1f3115e79ac7aea580e27bf1937a55ec493",
+      "scores": {
+        "answers": 4,
+        "familiar": 4,
+        "judging": 4,
+        "variety": 2
+      },
+      "flags": [],
+      "reason": "月字可答句多且熟悉，能热场。题型很经典，新鲜度中等。",
+      "score": 90,
+      "action": "admit",
+      "title": "月"
+    },
+    {
+      "id": "Q002",
+      "kind": "question",
+      "fingerprint": "4989fa7455fb07604c7d740498f8ae7cdcf35fdc963debdb556fc70c371d9849",
+      "scores": {
+        "oral": 4,
+        "tension": 4,
+        "comfort": 1,
+        "binary": 4
+      },
+      "flags": [],
+      "reason": "“在场的人”让猜测立刻有方向，也容易让单身或彼此熟悉的小局把注意力落到具体对象身上。建议改成「你曾在一次聚会里遇到过符合自己理想型的人吗？」。",
+      "score": 81.25,
+      "action": "review",
+      "title": "在场的人里，有人符合你的理想型吗？"
+    },
+    {
+      "id": "Q003",
+      "kind": "question",
+      "fingerprint": "39920f949202becb59fb8eff8a46504113a91ac217b2ae2d71122aa4087a0e29",
+      "scores": {
+        "oral": 4,
+        "tension": 4,
+        "comfort": 2,
+        "binary": 3
+      },
+      "flags": [],
+      "reason": "两边都有可能，适合猜群体答案。“明知、故意”连用带审判感，建议改成「察觉对方喜欢你以后，你有没有继续和对方保持暧昧？」。",
+      "score": 82.5,
+      "action": "review",
+      "title": "你曾经明知对方喜欢你，却故意继续保持暧昧吗？"
+    },
+    {
+      "id": "Q004",
+      "kind": "question",
+      "fingerprint": "3187bbc49046d7cc06de38c6a4997f66482a418e237ffaf13eec0e8308da4433",
+      "scores": {
+        "oral": 4,
+        "tension": 4,
+        "comfort": 4,
+        "binary": 4
+      },
+      "flags": [],
+      "reason": "一听就懂，点赞、文案或照片都能让人想起自己的具体经历。匿名猜票有趣，也能在不交代是谁的情况下答。",
+      "score": 100,
+      "action": "admit",
+      "title": "你曾经为了引起某个人注意，故意发过一条动态吗？"
+    },
+    {
+      "id": "Q005",
+      "kind": "question",
+      "fingerprint": "b9f94267621a484a0b3941988921a1cb14da35519cff028f4313004efa585f9e",
+      "scores": {
+        "oral": 4,
+        "tension": 3,
+        "comfort": 4,
+        "binary": 3
+      },
+      "flags": [],
+      "reason": "社交场景具体，回答无需涉及在场的人。“一见钟情”标准因人而异，可改成「第一次见面就对朋友的朋友心动过」让回答更直接。",
+      "score": 87.5,
+      "action": "admit",
+      "title": "你曾经对朋友的朋友一见钟情吗？"
+    },
+    {
+      "id": "Q006",
+      "kind": "question",
+      "fingerprint": "b08e2ab511d022438fce762649defe6011fbe7cda04a4b163b37f51c2740946a",
+      "scores": {
+        "oral": 4,
+        "tension": 4,
+        "comfort": 1,
+        "binary": 2
+      },
+      "flags": [],
+      "reason": "容易产生分歧，但伴侣同桌时匿名结果仍可能被反推；没谈过恋爱的玩家也缺少适用选项。若保留为高尺度题，先说明无经历可以跳过。",
+      "score": 71.25,
+      "action": "review",
+      "title": "恋爱期间，你曾对伴侣以外的人明显心动吗？"
+    },
+    {
+      "id": "Q007",
+      "kind": "question",
+      "fingerprint": "098ba20398fd3389c84785e3c55b16e5dcbb8838c1de76c4c4b762673be1c67e",
+      "scores": {
+        "oral": 4,
+        "tension": 4,
+        "comfort": 4,
+        "binary": 3
+      },
+      "flags": [],
+      "reason": "把友情读成暧昧容易引发会心一笑，匿名也能答。把“误判”改成「后来发现自己想多了」更口语，也说明为何算误判。",
+      "score": 95,
+      "action": "admit",
+      "title": "你曾经把友情误判成暧昧吗？"
+    },
+    {
+      "id": "Q008",
+      "kind": "question",
+      "fingerprint": "e2cf78c6233ec4d5650438006e8de8f6615549a3f0461b091233e6544ecf34e2",
+      "scores": {
+        "oral": 4,
+        "tension": 3,
+        "comfort": 4,
+        "binary": 4
+      },
+      "flags": [],
+      "reason": "边界清楚，适合开场热身，观点不同的人容易参与。「第一次约会」比「第一次见面」更能限定场景。",
+      "score": 92.5,
+      "action": "admit",
+      "title": "你会接受第一次见面就牵手吗？"
+    },
+    {
+      "id": "Q009",
+      "kind": "question",
+      "fingerprint": "039bd77b5acedb308b5ec23a674324baf7f8d0fd9a8238f01db8f9f4e99dd5f3",
+      "scores": {
+        "oral": 4,
+        "tension": 4,
+        "comfort": 4,
+        "binary": 3
+      },
+      "flags": [],
+      "reason": "能让不同玩家对自己的判断标准发笑，不用透露对象。“明显缺点”按个人理解即可，主持人可只公布票数。",
+      "score": 95,
+      "action": "admit",
+      "title": "你曾经因为对方长得好看，暂时忽略明显缺点吗？"
+    },
+    {
+      "id": "DG001",
+      "kind": "game",
+      "fingerprint": "db9cb060aeb08daf96a94354b533104b28634bf85c48f77885a6cdc635ab45c9",
+      "scores": {
+        "rules": 3,
+        "start": 4,
+        "feedback": 4,
+        "pace": 3,
+        "distinction": 3
+      },
+      "flags": [],
+      "reason": "零道具，报错时全桌能立刻发现。牌面摘要要求拍手，详细玩法却写拍桌，把替代动作统一后更好讲。",
+      "score": 85,
+      "action": "admit",
+      "title": "逢7必过"
+    },
+    {
+      "id": "DG002",
+      "kind": "game",
+      "fingerprint": "277e9682cc5a389f42734621e13e1de35f01a17f60cb0bf4195813583721ca3f",
+      "scores": {
+        "rules": 4,
+        "start": 3,
+        "feedback": 3,
+        "pace": 2,
+        "distinction": 4
+      },
+      "flags": [],
+      "reason": "规则容易懂，每次猜测都有缩圈反馈，但最终输赢常需要数轮。若目标是轮盘快节奏，可把起始范围收窄到 1–30。",
+      "score": 80,
+      "action": "review",
+      "title": "数字炸弹"
+    },
+    {
+      "id": "DG003",
+      "kind": "game",
+      "fingerprint": "88222600df016745b143b5ac9b23686fbd41126c369dcafa3a12576af6251285",
+      "scores": {
+        "rules": 2,
+        "start": 4,
+        "feedback": 4,
+        "pace": 4,
+        "distinction": 2
+      },
+      "flags": [],
+      "reason": "0、0、7 的角色链需要演示，最后左右邻座的反应很直观。与 DG035 虎克船长撞机制，同池优先保留更好解释的虎克船长。",
+      "score": 80,
+      "action": "review",
+      "title": "007 Bang"
+    },
+    {
+      "id": "DG004",
+      "kind": "game",
+      "fingerprint": "b46101208959bc9607451eb0814492b50f1c83ba04d910658dcf87833204642b",
+      "scores": {
+        "rules": 3,
+        "start": 4,
+        "feedback": 4,
+        "pace": 4,
+        "distinction": 3
+      },
+      "flags": [],
+      "reason": "喊出数量后每人只接一声，错了就能重开。比 DG010 少换算，报 1–5 只时更适合轮盘。",
+      "score": 90,
+      "action": "admit",
+      "title": "抓鸭子"
+    },
+    {
+      "id": "DG005",
+      "kind": "game",
+      "fingerprint": "3fe85582f08fd3433479a1b38c59fbae6272a4b41f607811ec4620c1798d5141",
+      "scores": {
+        "rules": 4,
+        "start": 2,
+        "feedback": 3,
+        "pace": 3,
+        "distinction": 2
+      },
+      "flags": [
+        "wrong_pool"
+      ],
+      "reason": "基础规则清楚，轮盘版仍需现选类别，且已经有独立的逛三园入口。建议结果卡导向专题题池，避免两个入口各维护一套规则。",
+      "suggestedBank": "garden",
+      "score": 72.5,
+      "action": "relocate",
+      "title": "逛三园"
+    },
+    {
+      "id": "DG007",
+      "kind": "game",
+      "fingerprint": "2cd0d7848c5a707387ec6e9b21512953a6cc82e67f2e7456e517b872d2d896d7",
+      "scores": {
+        "rules": 4,
+        "start": 4,
+        "feedback": 4,
+        "pace": 4,
+        "distinction": 3
+      },
+      "flags": [],
+      "reason": "说 3 比 5 就能示范规则。两人徒手可玩，手嘴撞数字马上有结果；和西瓜类同属反差反应，但自由选数字仍有区别。",
+      "score": 96.25,
+      "action": "admit",
+      "title": "手口不一"
+    },
+    {
+      "id": "DG008",
+      "kind": "game",
+      "fingerprint": "74f883b0373b416b594146b13c2fb0eda2456b00251997caafc40ed95f56d629",
+      "scores": {
+        "rules": 4,
+        "start": 4,
+        "feedback": 4,
+        "pace": 4,
+        "distinction": 2
+      },
+      "flags": [],
+      "reason": "动作夸张，围观的人也能即时看懂。与 DG007 都是手口冲突，保留两款时可把这款定位为夸张动作破冰。",
+      "score": 92.5,
+      "action": "admit",
+      "title": "大西瓜小西瓜"
+    },
+    {
+      "id": "DG073",
+      "kind": "game",
+      "fingerprint": "ea93b90eec1a5c81c22e1045ce0118799b2c703205b0e4f493b7e9701630d431",
+      "scores": {
+        "rules": 3,
+        "start": 1,
+        "feedback": 2,
+        "pace": 1,
+        "distinction": 2
+      },
+      "flags": [
+        "wrong_pool"
+      ],
+      "reason": "现选令字、约定范围和回忆诗词会拉长轮次，且已存在独立飞花令。建议作为专题入口，令字由该题池下发。",
+      "suggestedBank": "poetry",
+      "score": 46.25,
+      "action": "relocate",
+      "title": "飞花令"
+    },
+    {
+      "id": "G002",
+      "kind": "garden",
+      "fingerprint": "b25b19115345b90f2e17d5e7806fdba4a1e147d95769370dd21b93947284533c",
+      "scores": {
+        "boundary": 3,
+        "answers": 4,
+        "judging": 4,
+        "variety": 2
+      },
+      "flags": [],
+      "reason": "答案很多，第一圈很稳。“常见”没有统一边界；若玩家报出冷门动物，开局统一按「动物即可」裁定。",
+      "score": 82.5,
+      "action": "review",
+      "title": "常见动物"
+    },
+    {
+      "id": "G003",
+      "kind": "garden",
+      "fingerprint": "0a6afcf5eaf2a60da3e708d35f088fb1381d04c89c423910026d801488a9e17b",
+      "scores": {
+        "boundary": 3,
+        "answers": 4,
+        "judging": 3,
+        "variety": 2
+      },
+      "flags": [],
+      "reason": "白菜、菠菜容易接下去，番茄、土豆和菌菇可能争议。建议开局按日常做菜口径，提前说明算不算菌菇。",
+      "score": 77.5,
+      "action": "review",
+      "title": "蔬菜"
+    },
+    {
+      "id": "G004",
+      "kind": "garden",
+      "fingerprint": "d8386f50494489f01bf46a368ae69502a8e8499d97eab4a8ebf44d0400ba12eb",
+      "scores": {
+        "boundary": 3,
+        "answers": 4,
+        "judging": 3,
+        "variety": 3
+      },
+      "flags": [],
+      "reason": "豆浆、包子等能立刻开局，各地的早餐也能产生变化。建议口径改成「常见早餐主食或饮品」，减少把任何菜都算进去的争论。",
+      "score": 82.5,
+      "action": "review",
+      "title": "早餐食物"
+    },
+    {
+      "id": "G008",
+      "kind": "garden",
+      "fingerprint": "6ef2b5a220bc19827573ce3ebb2e3a499b3848d7cb3cf2cc09400b4a52db6641",
+      "scores": {
+        "boundary": 4,
+        "answers": 4,
+        "judging": 3,
+        "variety": 3
+      },
+      "flags": [],
+      "reason": "章鱼、海豚、海龟等答案充足，和常见动物有区分。可以提前约定鱼、哺乳动物都算，海鸟按同一口径处理。",
+      "score": 90,
+      "action": "admit",
+      "title": "海洋动物"
+    },
+    {
+      "id": "G021",
+      "kind": "garden",
+      "fingerprint": "2f31d7449d546a44ce46aa846fd93ed5d5a6d6c7116001aed5a3fbca05630cf1",
+      "scores": {
+        "boundary": 3,
+        "answers": 3,
+        "judging": 2,
+        "variety": 4
+      },
+      "flags": [
+        "host_judgment"
+      ],
+      "reason": "现有题面把站厅和列车混在一起，闸机、扶手都对但范围不明确。建议改成「地铁站或车厢里固定安装的设施」。",
+      "score": 75,
+      "action": "review",
+      "title": "地铁里能看到的设施"
+    },
+    {
+      "id": "G041",
+      "kind": "garden",
+      "fingerprint": "7fd314e8712254d761cfb0a5f07952b8dc06928a611e40dba2557f33e8c39613",
+      "scores": {
+        "boundary": 3,
+        "answers": 4,
+        "judging": 4,
+        "variety": 4
+      },
+      "flags": [],
+      "reason": "进阶档有二十多个稳定答案，杭州、长沙示例直接。建议补一句「答城市名，不算直辖市和自治区首府」，避免把行政区划争议拖进游戏。",
+      "score": 92.5,
+      "action": "admit",
+      "title": "中国省会城市"
+    },
+    {
+      "id": "G060",
+      "kind": "garden",
+      "fingerprint": "3986cdb3ffade10415b84b3f83206945de68be701c572ffa879e843a7892df7a",
+      "scores": {
+        "boundary": 4,
+        "answers": 1,
+        "judging": 3,
+        "variety": 3
+      },
+      "flags": [],
+      "reason": "剧种边界明确，但普通聚会的玩家常在京剧、越剧后就卡住。适合戏曲爱好者的挑战池，普适进阶池容易断轮。",
+      "score": 67.5,
+      "action": "reject",
+      "title": "传统戏曲剧种"
+    },
+    {
+      "id": "G070",
+      "kind": "garden",
+      "fingerprint": "79c6aa61c1970046f1a8ddaaa05f9f34a212a47517fc66f60c8c50c2db8a626b",
+      "scores": {
+        "boundary": 3,
+        "answers": 3,
+        "judging": 3,
+        "variety": 4
+      },
+      "flags": [],
+      "reason": "两个字、含木的约束有趣，木桌、木盒容易开局，但若允许临时拼出“木＋任意物件”就会失真。建议只认常见的固定叫法。",
+      "score": 80,
+      "action": "review",
+      "title": "两个字、含「木」的物件"
+    },
+    {
+      "id": "F002",
+      "kind": "poetry",
+      "fingerprint": "d03a7a443bbb450b5acecfd4990ec6b1b7b2b3776ff8fe5a11bbdb1abf5a3c80",
+      "scores": {
+        "answers": 4,
+        "familiar": 4,
+        "judging": 4,
+        "variety": 3
+      },
+      "flags": [],
+      "reason": "入门档能接多首常见诗，原卡也有完整例句。和「春」有素材交集，仍有大量不含春字的可答句。",
+      "score": 95,
+      "action": "admit",
+      "title": "花"
+    },
+    {
+      "id": "F003",
+      "kind": "poetry",
+      "fingerprint": "52aef8fdc936f990d1064b91658215bc3b291505ee231dd56ca6506ae615066a",
+      "scores": {
+        "answers": 4,
+        "familiar": 4,
+        "judging": 4,
+        "variety": 3
+      },
+      "flags": [],
+      "reason": "常见诗句里的搭配多，原卡有可直接起局的例句。与「雨」易撞同一句，可分在不同轮次。",
+      "score": 95,
+      "action": "admit",
+      "title": "风"
+    },
+    {
+      "id": "F006",
+      "kind": "poetry",
+      "fingerprint": "510c17f7ecba9bae7ff59441eb5cdfce3048809c88a3588f1d19f40043d38ccf",
+      "scores": {
+        "answers": 4,
+        "familiar": 4,
+        "judging": 4,
+        "variety": 3
+      },
+      "flags": [],
+      "reason": "「春眠不觉晓」能直接开局，玩家容易从春景切到乡愁或赠别，适合普通局热身。",
+      "score": 95,
+      "action": "admit",
+      "title": "春"
+    },
+    {
+      "id": "F008",
+      "kind": "poetry",
+      "fingerprint": "bc609ff196eec25fc0017c9d593265c89e1ab50b2eb935d95e002146825f9785",
+      "scores": {
+        "answers": 4,
+        "familiar": 4,
+        "judging": 3,
+        "variety": 2
+      },
+      "flags": [],
+      "reason": "「随风潜入夜，润物细无声」不能用于雨令，诗题里有雨也不算；原卡可补「夜来风雨声」。与风令放在连续两轮时容易撞答案。",
+      "score": 85,
+      "action": "admit",
+      "title": "雨"
+    },
+    {
+      "id": "F013",
+      "kind": "poetry",
+      "fingerprint": "1adc1c1c6bacbf64f346b73377a939834ebe1ecfb40c69d3370470d273e17eb8",
+      "scores": {
+        "answers": 4,
+        "familiar": 4,
+        "judging": 3,
+        "variety": 4
+      },
+      "flags": [],
+      "reason": "玩家可从江南、送别、水景等主题找句，答句分布广。可补「野旷天低树，江清月近人」作开局例句。",
+      "score": 95,
+      "action": "admit",
+      "title": "江"
+    },
+    {
+      "id": "F049",
+      "kind": "poetry",
+      "fingerprint": "60ff98ccb36de96e335101af3ebe7d5a9386752ab22630219a9b43010621e4cf",
+      "scores": {
+        "answers": 3,
+        "familiar": 3,
+        "judging": 3,
+        "variety": 4
+      },
+      "flags": [],
+      "reason": "颜色线索鲜明但常见可背句不如入门字密集，适合进阶。可补「春风又绿江南岸」提示动词用法也算。",
+      "score": 80,
+      "action": "review",
+      "title": "绿"
+    },
+    {
+      "id": "F061",
+      "kind": "poetry",
+      "fingerprint": "cfd745dea2ca380bad69057f39520e06bc32c44338c4cc4a26a92d21a43adbf2",
+      "scores": {
+        "answers": 4,
+        "familiar": 3,
+        "judging": 3,
+        "variety": 4
+      },
+      "flags": [],
+      "reason": "「举杯消愁愁更愁」和其他离愁诗词能撑起挑战局。没有卡面示例时，可以先让诗词熟悉的玩家起句。",
+      "score": 88.75,
+      "action": "admit",
+      "title": "愁"
+    },
+    {
+      "id": "F077",
+      "kind": "poetry",
+      "fingerprint": "2c68322a38b4e7a2756cc6d2106fb6f49974b96c256f8818688d2f4b0f27b7c8",
+      "scores": {
+        "answers": 2,
+        "familiar": 1,
+        "judging": 3,
+        "variety": 4
+      },
+      "flags": [],
+      "reason": "袖字辨识度高，但普通玩家往往只想起少数词句，容易连着过牌。若放专家局，先确认接受词，再补一条例句。",
+      "score": 58.75,
+      "action": "reject",
+      "title": "袖"
+    }
+  ]
+}

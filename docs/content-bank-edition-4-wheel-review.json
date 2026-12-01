@@ -1,0 +1,237 @@
+{
+  "edition": 4,
+  "contentVersion": "1.2.1",
+  "rubricVersion": "party-rubric-4",
+  "evaluator": "Codex 轮盘内容编辑复评",
+  "method": "按用户给出的列表序号下架原稿，替代玩法经编辑复评。新增分数尚未经独立盲评或现场试玩。",
+  "retired": [
+    {
+      "title": "答非所问",
+      "ordinal": 4,
+      "id": "DG006",
+      "scores": {
+        "rules": 4,
+        "start": 1,
+        "feedback": 4,
+        "pace": 3,
+        "distinction": 2
+      },
+      "flags": [
+        "game_live_prompts"
+      ],
+      "reason": "玩家每答完一轮还得临场想下一个问题，出题处容易卡顿。",
+      "score": 72.5
+    },
+    {
+      "title": "只能回答错误答案",
+      "ordinal": 10,
+      "id": "DG014",
+      "scores": {
+        "rules": 4,
+        "start": 1,
+        "feedback": 4,
+        "pace": 2,
+        "distinction": 1
+      },
+      "flags": [
+        "game_live_prompts"
+      ],
+      "reason": "主持人要连续想常识题，每位玩家再答三到五题，与答非所问共享临场出题的阻碍。",
+      "score": 63.75
+    },
+    {
+      "title": "你比我猜",
+      "ordinal": 12,
+      "id": "DG023",
+      "scores": {
+        "rules": 3,
+        "start": 1,
+        "feedback": 2,
+        "pace": 1,
+        "distinction": 3
+      },
+      "flags": [
+        "game_live_prompts",
+        "game_slow_round"
+      ],
+      "reason": "要分组、准备题词、计时表演再按猜中数量结算，用户指出单轮过长。",
+      "score": 50
+    },
+    {
+      "title": "第一印象",
+      "ordinal": 13,
+      "id": "DG026",
+      "scores": {
+        "rules": 4,
+        "start": 4,
+        "feedback": 0,
+        "pace": 2,
+        "distinction": 3
+      },
+      "flags": [
+        "game_no_loser"
+      ],
+      "reason": "核心玩法是轮流分享印象，挑人受罚只是可选规则，没有客观输家。",
+      "score": 66.25
+    },
+    {
+      "title": "国王游戏",
+      "ordinal": 25,
+      "id": "DG049",
+      "scores": {
+        "rules": 3,
+        "start": 2,
+        "feedback": 0,
+        "pace": 2,
+        "distinction": 3
+      },
+      "flags": [
+        "game_no_loser"
+      ],
+      "reason": "要准备并随机抽编号牌，受罚编号由国王指定，牌局内没有按表现决出的受罚者。",
+      "score": 50
+    },
+    {
+      "title": "不能说你我他",
+      "ordinal": 26,
+      "id": "DG051",
+      "scores": {
+        "rules": 4,
+        "start": 4,
+        "feedback": 4,
+        "pace": 1,
+        "distinction": 2
+      },
+      "flags": [
+        "game_slow_round"
+      ],
+      "reason": "开局后要正常聊天等有人触发禁词，没有固定的单轮截止或无人犯规时的结算。",
+      "score": 77.5
+    },
+    {
+      "title": "60秒不NG",
+      "ordinal": 30,
+      "id": "DG059",
+      "scores": {
+        "rules": 3,
+        "start": 1,
+        "feedback": 3,
+        "pace": 1,
+        "distinction": 2
+      },
+      "flags": [
+        "game_live_prompts",
+        "game_slow_round"
+      ],
+      "reason": "主持人还要准备任务，计时上限本身已有 60 秒。",
+      "score": 51.25
+    }
+  ],
+  "additions": [
+    {
+      "id": "DG151",
+      "title": "一球投杯",
+      "fingerprint": "70e2afbfa60d593c6b7e22c9184736254f249194494149ff21a5487d36c3a259",
+      "score": 90,
+      "scores": {
+        "rules": 4,
+        "start": 3,
+        "feedback": 4,
+        "pace": 3,
+        "distinction": 4
+      },
+      "reason": "纸团和空杯就能玩，两次投掷封顶，命中、投失和同分都有直接结果。",
+      "decision": "admit"
+    },
+    {
+      "id": "DG152",
+      "title": "硬币倒得快",
+      "fingerprint": "160a201582ae361d643922d514fb4283179e154b76c80a0368495d5237a77e72",
+      "score": 95,
+      "scores": {
+        "rules": 4,
+        "start": 3,
+        "feedback": 4,
+        "pace": 4,
+        "distinction": 4
+      },
+      "reason": "同规格硬币能快速开局，失手或先倒当场可见，十秒限时兼顾平局。",
+      "decision": "admit"
+    },
+    {
+      "id": "DG153",
+      "title": "抽纸留杯",
+      "fingerprint": "365373f1c639ce06dda167c3997378a748aca1ebbb27ac757f825d1638654b47",
+      "score": 86.25,
+      "scores": {
+        "rules": 4,
+        "start": 3,
+        "feedback": 4,
+        "pace": 3,
+        "distinction": 3
+      },
+      "reason": "考验抽拉动作，失败条件明确。需摆纸并复位一次，区分度略低于无道具游戏。",
+      "decision": "admit"
+    },
+    {
+      "id": "DG154",
+      "title": "五秒倒杯塔",
+      "fingerprint": "af613bd1e3db212fc5ab1405c055ad673c7143025f8203a0440e2a6a3cafdea0",
+      "score": 86.25,
+      "scores": {
+        "rules": 4,
+        "start": 3,
+        "feedback": 4,
+        "pace": 3,
+        "distinction": 3
+      },
+      "reason": "固定三个杯子和五秒挑战，成塔状态好判定。道具与抽纸玩法相近，操作不同，适度扣区分。",
+      "decision": "admit"
+    },
+    {
+      "id": "DG155",
+      "title": "折线一夹",
+      "fingerprint": "bbc655bb1ea7027436935051c8db2adbfd6a8ea3b228288ab9863ca4d410e280",
+      "score": 85,
+      "scores": {
+        "rules": 3,
+        "start": 3,
+        "feedback": 4,
+        "pace": 4,
+        "distinction": 3
+      },
+      "reason": "夹取动作短且有失败条件，不是两人接力运纸，但需要把边界布置清楚。",
+      "decision": "admit"
+    },
+    {
+      "id": "DG156",
+      "title": "闭眼一笔归位",
+      "fingerprint": "169a9e031cbac0d5a3eb53d51961c656ebad555c80b90e4c0cb4f99e4ab8c944",
+      "score": 90,
+      "scores": {
+        "rules": 4,
+        "start": 3,
+        "feedback": 4,
+        "pace": 3,
+        "distinction": 4
+      },
+      "reason": "不需要绘画题词或队友猜画，考验闭眼回到初始点。单人五秒，偏差直接比较。",
+      "decision": "admit"
+    },
+    {
+      "id": "DG157",
+      "title": "桌边竖笔",
+      "fingerprint": "8bd2e94ae37009047242ba5a5609ce4bb0842411a1406ea5d84795e16ff61886",
+      "score": 91.25,
+      "scores": {
+        "rules": 4,
+        "start": 3,
+        "feedback": 4,
+        "pace": 4,
+        "distinction": 3
+      },
+      "reason": "可同场比较三秒内的操作结果，单指扶立和叠杯共享手部技巧但判定不同。",
+      "decision": "admit"
+    }
+  ]
+}

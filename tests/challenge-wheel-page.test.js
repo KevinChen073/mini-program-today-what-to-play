@@ -1,4 +1,4 @@
-const { DRINKING_GAMES } = require('../utils/challenge-wheel')
+const { DRINKING_GAMES, BAR_READY_GAMES, PREP_REQUIRED_TAG } = require('../utils/challenge-wheel')
 const test = require('node:test')
 const assert = require('node:assert/strict')
 
@@ -57,7 +57,12 @@ test('轮盘只显示装饰符号，转动时轮播名称，结束后展示完�
 
     assert.equal(page.data.wheelItems.length, 12)
     assert.ok(page.data.wheelItems.every((item) => item.symbol && !('number' in item)))
-    assert.equal(page.data.gameCount, DRINKING_GAMES.length)
+    assert.equal(page.data.gameCount, BAR_READY_GAMES.length)
+    assert.equal(page.data.libraryCount, DRINKING_GAMES.length)
+    assert.deepEqual(BAR_READY_GAMES, DRINKING_GAMES.filter((game) => !game.tags.includes(PREP_REQUIRED_TAG)))
+    assert.ok(BAR_READY_GAMES.some((game) => game.id === 'DG042'))
+    assert.ok(!DRINKING_GAMES.some((game) => game.id === 'DG166'))
+    assert.ok(BAR_READY_GAMES.every(game => !game.tags.includes(PREP_REQUIRED_TAG)))
     assert.equal(page.data.isSpinning, true)
     assert.equal(page.data.selectedGame, null)
     const firstPreview = page.data.previewTitle
@@ -93,7 +98,7 @@ test('轮盘可进入题库，抽取中禁止离开，返回保留已抽结果',
     page.data.isSpinning = true
     page.onOpenLibrary()
     assert.equal(urls.length, 1)
-    page.finishSpin(71)
+    page.finishSpin(BAR_READY_GAMES.findIndex((game) => game.id === 'DG072'))
     const selected = page.data.selectedGame
     page.onOpenLibrary()
     page.onHide()
@@ -135,4 +140,42 @@ test('轮盘隐藏时停止名称轮播，返回恢复，揭晓和卸载均清�
   } finally {
     Object.assign(global, originals)
   }
+})
+
+test('抽取中点页面任何位置可揭晓，旧回调不会结束下一次抽取', () => {
+  const page = createPageInstance()
+  const originalTimeout = setTimeout
+  const callbacks = []
+  global.setTimeout = (callback) => { callbacks.push(callback); return -callbacks.length }
+  try {
+    page.onSpin()
+    const selected = BAR_READY_GAMES[page.pendingSpin.gameIndex]
+    const targetAngle = page.pendingSpin.rotation % 360
+    page.onSkipSpin()
+    assert.equal(page.data.isSpinning, false)
+    assert.equal(page.spinTimer, null)
+    assert.equal(page.previewTimer, null)
+    assert.equal(page.data.selectedGame, selected)
+    assert.equal(page.data.wheelRotation, targetAngle)
+    page.onSkipSpin()
+    page.onSpin()
+    assert.equal(page.data.wheelStartRotation, targetAngle)
+    callbacks[0]()
+    assert.equal(page.data.isSpinning, true)
+    callbacks[1]()
+    assert.equal(page.data.isSpinning, false)
+  } finally {
+    global.setTimeout = originalTimeout
+    page.onUnload()
+  }
+
+  const fs = require('node:fs')
+  const dir = require('node:path').join(__dirname, '..', 'pages', 'challenge-wheel')
+  const template = fs.readFileSync(require('node:path').join(dir, 'challenge-wheel.wxml'), 'utf8')
+  assert.match(template, /wx:if="\{\{isSpinning\}\}" class="wheel-intercept" catchtap="onSkipSpin"/)
+  assert.doesNotMatch(template, /跳过|看题目/)
+  const css = fs.readFileSync(require('node:path').join(dir, 'challenge-wheel.wxss'), 'utf8')
+  assert.match(css, /\.wheel-intercept \{ position: fixed; top: 0; right: 0; bottom: 0; left: 0;/)
+  assert.match(css, /\.wheel-disc--spinning \{ animation: wheel-spin/)
+  assert.doesNotMatch(css, /transition:\s*transform/)
 })

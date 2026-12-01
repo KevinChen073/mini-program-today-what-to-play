@@ -67,7 +67,7 @@ test('题库总览读取 V3 记录并按四个场景生成数字卡片', () => {
   assert.ok(page.data.sceneGroups.every((group) => group.cards.length === questions.filter((question) => question.scene === group.scene).length))
   assert.equal(page.data.seenCount, 2)
   assert.equal(page.data.totalCount, questions.length)
-  assert.equal(page.data.seenPercent, 1)
+  assert.equal(page.data.seenPercent, Math.round(200 / questions.length))
   assert.equal(page.data.progressMessage, '还差 ' + (questions.length - 2) + ' 道，完成整套收集')
   assert.equal(cards[0].number, '001')
   assert.equal(cards[0].seen, false)
@@ -97,7 +97,7 @@ test('点击已看数字卡片可以回看题目，未看卡片不会提前透�
   assert.equal(page.data.selectedQuestion.sceneName, '快问快答找默契')
   assert.equal(page.data.selectedQuestion.answerTypeName, '二选一')
   assert.equal(page.data.selectedQuestion.options.length, 2)
-  assert.ok(page.data.selectedQuestion.text.includes('喜欢'))
+  assert.equal(page.data.selectedQuestion.text, questions.find(({ id }) => id === 'Q076').question)
 
   page.onCloseQuestionPreview()
 

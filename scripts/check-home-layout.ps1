@@ -29,23 +29,29 @@ $response = $rawOutput.Substring($jsonStart) | ConvertFrom-Json
 if (-not $response.ok) { throw "wechatide probe failed: $rawOutput" }
 $layout = $response
 while ($null -eq $layout.cards -and $null -ne $layout.result) { $layout = $layout.result }
-if ($null -eq $layout.grid -or @($layout.cards).Count -ne 6) {
-  throw 'Expected the home page with six game cards; navigate to pages/index/index first.'
+if ($null -eq $layout.grid -or @($layout.cards).Count -ne 8) {
+  throw 'Expected the home page with eight game cards; navigate to pages/index/index first.'
 }
 
 $epsilon = 0.5
-for ($row = 0; $row -lt 3; $row++) {
-  $leftCard = $layout.cards[$row * 2]
-  $rightCard = $layout.cards[$row * 2 + 1]
-  if ([Math]::Abs($leftCard.top - $rightCard.top) -gt $epsilon) {
-    throw "Row $($row + 1) wrapped: left top=$($leftCard.top), right top=$($rightCard.top), viewport=$($layout.windowWidth)px."
+$rowSizes = @(1, 2, 2, 3)
+$offset = 0
+$previousBottom = $null
+foreach ($size in $rowSizes) {
+  $first = $layout.cards[$offset]
+  if ($null -ne $previousBottom -and $first.top -le $previousBottom) { throw "Rows overlap." }
+  if ([Math]::Abs($first.left - $layout.grid.left) -gt $epsilon) { throw "Row does not reach left edge." }
+  $lastRight = $null
+  for ($column = 0; $column -lt $size; $column++) {
+    $card = $layout.cards[$offset + $column]
+    if ([Math]::Abs($card.top - $first.top) -gt $epsilon) { throw "Row wraps." }
+    if ([Math]::Abs($card.width - $first.width) -gt 1) { throw "Unequal card widths." }
+    if ($null -ne $lastRight -and $card.left -le $lastRight) { throw "Cards overlap." }
+    $lastRight = $card.right
   }
-  if ($rightCard.left -le $leftCard.right) { throw "Row $($row + 1) overlaps." }
-  if ($leftCard.left -lt $layout.grid.left - $epsilon -or $rightCard.right -gt $layout.grid.right + $epsilon) {
-    throw "Row $($row + 1) overflows the grid."
-  }
-  if ([Math]::Abs($leftCard.width - $rightCard.width) -gt 1) { throw "Row $($row + 1) has unequal card widths." }
-  if ($row -gt 0 -and $leftCard.top -le $layout.cards[($row - 1) * 2].bottom) { throw 'Rows overlap.' }
+  if ([Math]::Abs($lastRight - $layout.grid.right) -gt $epsilon) { throw "Row does not reach right edge." }
+  $previousBottom = $first.bottom
+  $offset += $size
 }
 
 [PSCustomObject]@{
@@ -53,8 +59,5 @@ for ($row = 0; $row -lt 3; $row++) {
   Model = $layout.model
   ViewportWidth = $layout.windowWidth
   GridWidth = $layout.grid.width
-  CardWidth = $layout.cards[0].width
-  Columns = 2
-  Rows = 3
-  HorizontalGap = $layout.cards[1].left - $layout.cards[0].right
+  RowSizes = $rowSizes
 } | ConvertTo-Json

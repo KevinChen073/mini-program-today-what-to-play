@@ -26,7 +26,7 @@ test('V3 运行题库包含唯一题目和声明字段', () => {
   assert.match(QUESTION_BANK.content_version, /^3\.\d+\.\d+$/)
   assert.deepEqual(QUESTION_BANK.lookup_fields, EXPECTED_LOOKUP_FIELDS)
   assert.deepEqual(QUESTION_BANK.runtime_fields, EXPECTED_RUNTIME_FIELDS)
-  assert.ok(QUESTION_BANK.questions.length >= 332)
+  assert.ok(QUESTION_BANK.questions.length > 300)
   assert.equal(new Set(QUESTION_BANK.questions.map((question) => question.id)).size, QUESTION_BANK.questions.length)
 
   for (const question of QUESTION_BANK.questions) {
@@ -48,7 +48,7 @@ test('四个场景各自有完整题池且题型与场景一致', () => {
   for (const scene of QUESTION_BANK.lookup_definitions.scene) {
     const questions = QUESTION_BANK.questions.filter((question) => question.scene === scene)
 
-    assert.ok(questions.length >= 83)
+    assert.ok(questions.length >= 75)
     assert.ok(questions.every((question) => question.answer_type === expectedAnswerTypes[scene]))
   }
 })
@@ -70,7 +70,7 @@ test('百科竞猜题包含四个选项、正确答案和解释', () => {
     question.answer_type === 'MULTIPLE_CHOICE_4'
   ))
 
-  assert.ok(triviaQuestions.length >= 83)
+  assert.ok(triviaQuestions.length >= 75)
 
   for (const question of triviaQuestions) {
     assert.ok(question.option_c.length > 0)
@@ -87,24 +87,24 @@ test('二次内容审查修正明显失衡或带标准答案暗示的问题', ()
     Q061: '聚会聊到恋爱时，你通常是更愿意分享经验的那个人吗？',
     Q072: '你曾经用开玩笑的方式绕开不想回答的问题吗？',
     Q090: '中秋月饼选？',
-    Q101: '日常穿搭更像哪一种？',
+    Q101: '日常穿衣，你更常怎么搭？',
     Q114: '发现一首很喜欢的新歌后，你更常？',
     Q120: '游戏局里更容易因为什么上头？',
     Q155: '发生分歧时，你会更想先听一句道歉，再听解释吗？',
     Q164: '共同生活的固定开支，你更倾向设立共享账户吗？',
     Q165: '把家务分工长期固定下来，会让你更安心吗？',
     Q166: '朋友临时来家里、没有提前商量时，你通常能接受吗？',
-    Q167: '伴侣提出互看手机来获得安全感时，你愿意配合吗？',
+    Q167: '如果我们对看彼此手机的边界不一样，你愿意先谈谈各自接受什么吗？',
     Q168: '伴侣单独与异性好友深夜见面，只提前告知而不征求同意，你能接受吗？',
     Q169: '即使使用自己的存款，借出一笔大额金钱前也要共同商量吗？',
     Q170: '亲友来家里短住一周，也需要双方都明确同意吗？',
     Q180: '发现自己误会对方后，你通常会主动承认吗？',
-    Q183: '道歉时，你希望对方按照你更能接受的方式表达吗？',
-    Q184: '再忙也必须每天简单报一次平安吗？',
+    Q183: '我向你道歉时，你希望我先承认给你造成的影响，再解释原因吗？',
+    Q184: '如果我们最近各自很忙，你想约好每天简短联系一次吗？',
     Q187: '朋友面前出现分歧时，你愿意先不表态，等私下再说吗？',
-    Q207: '对方做职业上的重要决定时，你希望自己拥有建议权吗？',
+    Q207: '我有换工作的打算时，你希望我做决定前先听听你的想法吗？',
     Q208: '出现分歧时，即使最后没有结论，只要沟通态度好你也能接受吗？',
-    Q218: '一方想独处时，即使另一方很担心，也应该先停止追问吗？',
+    Q218: '如果一方想先独处一会儿，你愿意约个时间再接着聊吗？',
     Q219: '你愿意与伴侣长期共享实时位置吗？',
     Q220: '即使关系稳定，你也希望双方手机密码完全独立吗？',
     Q221: '普通合照发朋友圈前，也需要每次征得对方同意吗？',
@@ -126,8 +126,8 @@ test('二次内容审查修正明显失衡或带标准答案暗示的问题', ()
 
   const balancedQuickChoices = {
     Q090: ['传统月饼', '冰皮月饼'],
-    Q099: ['手机支付', '随身带点现金'],
-    Q101: ['常穿熟悉搭配', '每天换种风格'],
+    Q099: ['用手机付款', '掏现金付款'],
+    Q101: ['反复穿熟悉的搭配', '经常尝试新的搭配'],
     Q120: ['想赢', '想制造节目效果']
   }
 

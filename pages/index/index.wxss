@@ -24,8 +24,8 @@
 .section-heading { display: flex; align-items: center; justify-content: space-between; margin: 16rpx 0 24rpx; }
 .section-title { font-size: 36rpx; font-weight: 800; }
 .section-caption { color: var(--text-secondary); font-size: 22rpx; }
-/* Allocate both columns together: separately rounded rpx half-gaps can overflow by 1px. */
-.game-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 24rpx; }
+/* Six tracks support full-width, two-up and three-up rows without rounding overflow. */
+.game-grid { display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: 24rpx; }
 .game-card {
   position: relative;
   display: block;
@@ -44,7 +44,6 @@
 }
 .game-card::before { content: ""; position: absolute; width: 180rpx; height: 180rpx; right: -54rpx; top: -40rpx; border: 22rpx solid currentColor; border-radius: 50%; opacity: .06; transform: rotate(-12deg); }
 .game-card--pressed { transform: translateY(4rpx) scale(.98); box-shadow: none; }
-.game-card__index { position: absolute; top: 20rpx; left: 24rpx; font-size: 22rpx; font-weight: 900; font-style: italic; }
 .game-card__art { position: absolute; width: 128rpx; height: 128rpx; right: 20rpx; top: 2rpx; transform: rotate(9deg); }
 .game-card__copy { position: absolute; left: 24rpx; right: 16rpx; bottom: 24rpx; }
 .game-card__title { display: block; font-size: 38rpx; font-weight: 900; letter-spacing: -1rpx; line-height: 1.3; }
@@ -52,9 +51,21 @@
 .game-card__arrow { position: absolute; right: 20rpx; bottom: 20rpx; font-size: 28rpx; font-weight: 800; }
 .game-card--black-gold { background: var(--category-adult); color: var(--category-adult-text); }
 .game-card--pink { background: var(--category-couple); color: var(--category-couple-text); }
-.game-card--blue, .game-card--king { background: var(--category-friends); color: var(--category-friends-text); }
+.game-card--blue, .game-card--king, .game-card--poetry { background: var(--category-friends); color: var(--category-friends-text); }
 .game-card--black { background: var(--category-general); color: var(--category-general-text); }
 .game-card--wheel { background: var(--category-icebreaker); color: var(--category-icebreaker-text); }
 .home-signoff { display: flex; align-items: center; justify-content: center; gap: 16rpx; margin-top: 32rpx; font-size: 22rpx; color: var(--text-secondary); }
 .home-signoff__smile { color: var(--text-primary); font-size: 40rpx; transform: rotate(12deg); }
 @media (prefers-reduced-motion: reduce) { .game-card { transition: none; } }
+
+.game-card--garden { background: var(--category-garden); color: var(--text-primary); }
+
+.game-card--cols-1 { grid-column: span 6; min-height: 220rpx; }
+.game-card--cols-1 .game-card__title { font-size: 48rpx; }
+.game-card--cols-1 .game-card__art { width: 180rpx; height: 180rpx; right: 54rpx; top: 16rpx; }
+.game-card--cols-2 { grid-column: span 3; }
+.game-card--cols-3 { grid-column: span 2; min-height: 128rpx; padding: 16rpx; background: var(--surface-card); color: var(--text-primary); }
+.game-card--cols-3 .game-card__art { width: 60rpx; height: 60rpx; right: 14rpx; }
+.game-card--cols-3 .game-card__copy { left: 16rpx; right: 12rpx; bottom: 16rpx; }
+.game-card--cols-3 .game-card__title { font-size: 28rpx; letter-spacing: 0; }
+.game-card--cols-3 .game-card__arrow { display: none; }

@@ -1,0 +1,4 @@
+interface:
+  display_name: "扩充聚会游戏题库"
+  short_description: "搜集并改编聚会题目和小游戏，独立评分并交付 CSV 供确认"
+  default_prompt: "用 $expand-wechat-question-bank 扩充本轮题库，独立评审后交付 CSV 给我确认。"

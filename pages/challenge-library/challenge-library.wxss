@@ -33,3 +33,4 @@
 .library-empty__title { display: block; font-size: 32rpx; font-weight: 800; }
 .library-empty__copy { display: block; margin-top: 16rpx; color: var(--text-secondary); font-size: 26rpx; }
 .library-empty__button { display: flex; width: 100% !important; min-height: 88rpx; margin: 32rpx 0 0 !important; align-items: center; justify-content: center; border-radius: 999rpx; background: var(--action-primary); color: var(--action-primary-text); font-size: 28rpx; font-weight: 800; }
+.library-illustration { display: block; width: 100%; margin-top: 24rpx; border-radius: 16rpx; }

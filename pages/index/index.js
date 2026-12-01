@@ -1,11 +1,18 @@
 const { GAMES } = require('../../utils/game-recommender')
 const { getHomeNavigationLayout, readHomeNavigation } = require('../../utils/home-navigation')
 
-const indexedGames = GAMES.map((game, index) => ({
-  ...game,
-  displayIndex: String(index + 1).padStart(2, '0')
+const homeRows = [
+  ['challenge-wheel'],
+  ['drinking', 'quick'],
+  ['three-gardens', 'flying-flowers'],
+  ['old-man', 'trivia', 'relationship']
+]
+const readyGames = new Map(GAMES.filter((game) => game.status === 'ready').map((game) => [game.id, game]))
+const libraryTitles = { 'three-gardens': '逛三园题库', 'flying-flowers': '飞花令题库' }
+const playableGames = homeRows.flatMap((row) => row.map((id) => {
+  const game = readyGames.get(id)
+  return { ...game, title: libraryTitles[id] || game.title, columns: row.length }
 }))
-const playableGames = indexedGames.filter((game) => game.status === 'ready')
 
 Page({
   data: {

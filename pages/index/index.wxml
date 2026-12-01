@@ -22,16 +22,15 @@
   </view>
   <view class="section-heading">
     <text class="section-title" aria-role="heading" aria-level="2">选个游戏</text>
-    <text class="section-caption">06 种玩法 · 好玩不设限 ↘</text>
+    <text class="section-caption">{{games.length}} 种玩法</text>
   </view>
   <view class="game-grid">
-    <button class="game-card game-card--{{item.theme}}" wx:for="{{games}}" wx:key="id"
+    <button class="game-card game-card--{{item.theme}} game-card--cols-{{item.columns}}" wx:for="{{games}}" wx:key="id"
       data-game-id="{{item.id}}" bindtap="onOpenGame" hover-class="game-card--pressed" aria-label="进入{{item.title}}，{{item.shortDescription}}">
-      <text class="game-card__index">{{item.displayIndex}}</text>
-      <image class="game-card__art" src="/assets/doodles/{{item.id}}.png" mode="aspectFit" aria-hidden="true"></image>
+      <image class="game-card__art" src="/assets/doodles/{{item.art || item.id}}.png" mode="aspectFit" aria-hidden="true"></image>
       <view class="game-card__copy">
         <text class="game-card__title">{{item.title}}</text>
-        <text class="game-card__description">{{item.shortDescription}}</text>
+        <text wx:if="{{item.columns < 3}}" class="game-card__description">{{item.shortDescription}}</text>
       </view>
       <text class="game-card__arrow" aria-hidden="true">↗</text>
     </button>

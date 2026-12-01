@@ -1,0 +1,5473 @@
+{
+  "rubricVersion": "party-rubric-5",
+  "evaluationContext": "independent",
+  "sourceContentVersion": "1.2.6",
+  "contentVersion": "1.2.7",
+  "attempts": 209,
+  "batches": [
+    {
+      "batch": "a",
+      "evaluated": 18,
+      "decisions": {
+        "revise": 5,
+        "review": 5,
+        "reject": 6,
+        "admit": 2
+      }
+    },
+    {
+      "batch": "b",
+      "evaluated": 18,
+      "decisions": {
+        "revise": 7,
+        "admit": 3,
+        "review": 1,
+        "reject": 7
+      }
+    },
+    {
+      "batch": "c",
+      "evaluated": 18,
+      "decisions": {
+        "admit": 5,
+        "review": 5,
+        "revise": 6,
+        "reject": 2
+      }
+    },
+    {
+      "batch": "d",
+      "evaluated": 16,
+      "decisions": {
+        "revise": 10,
+        "reject": 4,
+        "review": 1,
+        "admit": 1
+      }
+    },
+    {
+      "batch": "e",
+      "evaluated": 18,
+      "decisions": {
+        "revise": 4,
+        "admit": 4,
+        "review": 4,
+        "reject": 6
+      }
+    },
+    {
+      "batch": "r",
+      "evaluated": 20,
+      "decisions": {
+        "admit": 8,
+        "review": 6,
+        "revise": 2,
+        "reject": 4
+      }
+    },
+    {
+      "batch": "f",
+      "evaluated": 15,
+      "decisions": {
+        "revise": 8,
+        "admit": 1,
+        "reject": 4,
+        "review": 2
+      }
+    },
+    {
+      "batch": "g",
+      "evaluated": 14,
+      "decisions": {
+        "admit": 6,
+        "review": 4,
+        "reject": 4
+      }
+    },
+    {
+      "batch": "h",
+      "evaluated": 13,
+      "decisions": {
+        "admit": 6,
+        "reject": 4,
+        "review": 2,
+        "revise": 1
+      }
+    },
+    {
+      "batch": "s",
+      "evaluated": 20,
+      "decisions": {
+        "admit": 9,
+        "review": 7,
+        "revise": 1,
+        "reject": 3
+      }
+    },
+    {
+      "batch": "i",
+      "evaluated": 10,
+      "decisions": {
+        "admit": 2,
+        "revise": 2,
+        "review": 5,
+        "reject": 1
+      }
+    },
+    {
+      "batch": "t",
+      "evaluated": 12,
+      "decisions": {
+        "admit": 6,
+        "review": 2,
+        "reject": 3,
+        "revise": 1
+      }
+    },
+    {
+      "batch": "j",
+      "evaluated": 9,
+      "decisions": {
+        "revise": 5,
+        "review": 2,
+        "reject": 1,
+        "admit": 1
+      }
+    },
+    {
+      "batch": "u",
+      "evaluated": 8,
+      "decisions": {
+        "review": 3,
+        "revise": 2,
+        "admit": 3
+      }
+    }
+  ],
+  "admitted": [
+    {
+      "id": "DG161",
+      "batch": "a",
+      "candidateId": "candidate-5",
+      "title": "回形针接链",
+      "decision": "admit",
+      "fingerprint": "86386280292a0065eedfd77472112bf1e7fd05ac81cb6a6b8cdae5135ed36c11",
+      "score": 85,
+      "reason": "原位坐，一道完整动手题。摆开四枚大回形针，用双手连成链，八秒内提起一端后其余三枚都悬挂才过关；超时或脱落就是挑战者输。单人无平局。取齐四枚同规格回形针、摆开并说明至裁定约 18–28 秒。串接后悬提的验证方式与现有叠放、承重保持有区分。",
+      "scores": {
+        "rules": 4,
+        "start": 2,
+        "feedback": 4,
+        "pace": 3,
+        "distinction": 4
+      },
+      "flags": [],
+      "evidence": {
+        "publisher": "Print & Party Games",
+        "url": "https://printandpartygames.com/games/minute-to-win-it/",
+        "original": "纸夹链"
+      },
+      "evaluator": "GPT-6",
+      "evaluationRunId": "/root/wheel_web_judge_a"
+    },
+    {
+      "id": "DG162",
+      "batch": "a",
+      "candidateId": "candidate-6",
+      "title": "筷子夹豆",
+      "decision": "admit",
+      "fingerprint": "4d5d19de3ef180286d6d6482e523077eb8a66989877fd35322f7366a3079a7ac",
+      "score": 85,
+      "reason": "原位坐，一道完整动手题。两碗先摆好，筷子逐粒把三颗干豆从一碗移入另一碗，十秒内全到才过关，掉到碗外或超时就是挑战者输。单人无平局。找豆、两碗和筷子、讲规则到裁定约 22–30 秒。工具夹取与 DG155 徒手隔线夹纸团的操控手法及多粒连续结算有明显差异。",
+      "scores": {
+        "rules": 4,
+        "start": 2,
+        "feedback": 4,
+        "pace": 3,
+        "distinction": 4
+      },
+      "flags": [],
+      "evidence": {
+        "publisher": "Chinese Historical & Cultural Project",
+        "url": "https://chcp.org/Games",
+        "original": "Pickup Race"
+      },
+      "evaluator": "GPT-6",
+      "evaluationRunId": "/root/wheel_web_judge_a"
+    },
+    {
+      "id": "DG163",
+      "batch": "b",
+      "candidateId": "candidate-2",
+      "title": "拇指压住",
+      "decision": "admit",
+      "fingerprint": "949e025fb005079837faffa3e34ced75173c5ec759d2a92caab521ee92437cb5",
+      "score": 100,
+      "reason": "两人原位，无问答题或口令素材需求。扣住四指只动拇指，压住一秒或对方松手即能结算，对峙达五秒双方未过关。与接尺和拼手势的动作及判负均不同。桌面可支肘时含说明和扣手约 8–15 秒。",
+      "scores": {
+        "rules": 4,
+        "start": 4,
+        "feedback": 4,
+        "pace": 4,
+        "distinction": 4
+      },
+      "flags": [],
+      "evidence": {
+        "publisher": "Eventful Singapore",
+        "url": "https://www.eventful-sg.com/blog/posts/hand-games-singapore-kids-played-zha-chopsticks-oyapeyasom",
+        "original": "Thumb wrestling"
+      },
+      "evaluator": "gpt-6",
+      "evaluationRunId": "/root/wheel_web_judge_b"
+    },
+    {
+      "id": "DG164",
+      "batch": "b",
+      "candidateId": "candidate-4",
+      "title": "猜拳三把",
+      "decision": "admit",
+      "fingerprint": "d53dd62abc8c804cef93885fb1005122ad2fa944262a2a965bbdacad95947f21",
+      "score": 92.5,
+      "reason": "两人原位，无问答题，手势及克制关系完整。最多三把，首个非平局的败者或单方迟出改手势者输，三把相同平局。含选人和说明约 8–15 秒。与 DG037 使用相同猜拳基本动作，但这里仅结算二人首个胜负，不走阵营接龙。",
+      "scores": {
+        "rules": 4,
+        "start": 4,
+        "feedback": 4,
+        "pace": 4,
+        "distinction": 2
+      },
+      "flags": [],
+      "evidence": {
+        "publisher": "IAHGS 手势游戏数据库",
+        "url": "https://rpsdb.iahgs.org/",
+        "original": "Rock Paper Scissors"
+      },
+      "evaluator": "gpt-6",
+      "evaluationRunId": "/root/wheel_web_judge_b"
+    },
+    {
+      "id": "DG165",
+      "batch": "b",
+      "candidateId": "candidate-11",
+      "title": "六牌翻对",
+      "decision": "admit",
+      "fingerprint": "c0d9a3431d416b4dfe30c66e8813952f305cda1bd15000e0ed44395d0f618780",
+      "score": 85,
+      "reason": "原位，无问答题。挑好六张指定牌洗混排两行，三秒记位置，盖回后翻两张，同点出题方输，异点、超时或多翻挑战者输，正常无平局。桌上有牌时挑牌、说明和完成约 23–30 秒，翻找牌盒可更久。与 DG137 的观察顺序不同，目标是凭布局记忆定位一对。",
+      "scores": {
+        "rules": 4,
+        "start": 2,
+        "feedback": 4,
+        "pace": 3,
+        "distinction": 4
+      },
+      "flags": [],
+      "evidence": {
+        "publisher": "Pagat",
+        "url": "https://www.pagat.com/misc/pelmanism.html",
+        "original": "Pelmanism"
+      },
+      "evaluator": "gpt-6",
+      "evaluationRunId": "/root/wheel_web_judge_b"
+    },
+    {
+      "id": "DG166",
+      "batch": "c",
+      "candidateId": "candidate-1",
+      "title": "吹走旁球",
+      "decision": "admit",
+      "fingerprint": "15646c8350d79b38db048c1be185e6e2bc79a086c984de7dd0f76b2326431365",
+      "score": 90,
+      "reason": "原位坐着摆平盘和三颗球，题卡为1个完整固定挑战。只吹走两颗白球并留下橙球。橙球离盘立即判挑战者输，六秒未清完白球也输，成功则本轮无人受罚，无平局。含摆球约18–25秒。DG127只预测落点，核心不同。",
+      "scores": {
+        "rules": 4,
+        "start": 3,
+        "feedback": 4,
+        "pace": 3,
+        "distinction": 4
+      },
+      "flags": [],
+      "evidence": {
+        "publisher": "Sketty Scout Group",
+        "url": "https://www.skettyscoutgroup.org.uk/wp-content/uploads/minute-to-win-it-finished.pdf",
+        "original": "Blow ball"
+      },
+      "evaluator": "GPT-6",
+      "evaluationRunId": "/root/wheel_web_judge_c"
+    },
+    {
+      "id": "DG167",
+      "batch": "c",
+      "candidateId": "candidate-7",
+      "title": "按勺翘片",
+      "decision": "admit",
+      "fingerprint": "044ba0dce3f5aef20592c8d8b6ef6db5aa5c87d32f37cfd1e727ac3ce44fb625",
+      "score": 95,
+      "reason": "原位坐着，拿翘柄小塑料勺和预先揉好的小纸团，题卡为1个完整固定挑战。用一指压勺柄一次，把纸团弹起后同手接；没弹出、落桌、换手或五秒未动则挑战者输，无平局。道具在手边约12–15秒。DG159接别人放下的直尺，和自行弹起再接的动作不同。",
+      "scores": {
+        "rules": 4,
+        "start": 3,
+        "feedback": 4,
+        "pace": 4,
+        "distinction": 4
+      },
+      "flags": [],
+      "evidence": {
+        "publisher": "Sketty Scout Group",
+        "url": "https://www.skettyscoutgroup.org.uk/wp-content/uploads/minute-to-win-it-finished.pdf",
+        "original": "Spoon Frog"
+      },
+      "evaluator": "GPT-6",
+      "evaluationRunId": "/root/wheel_web_judge_c"
+    },
+    {
+      "id": "DG168",
+      "batch": "c",
+      "candidateId": "candidate-8",
+      "title": "单手抽五张",
+      "decision": "admit",
+      "fingerprint": "5dba46cb42288b8ff6be27e37e3a65199303eabb107c544e956d42f50aa7f8dd",
+      "score": 91.25,
+      "reason": "原位坐着拿一盒抽纸，题卡为1个完整固定挑战。单手逐张抽并分开放，五秒五张完好纸即过关，一次多抓、另一手扶盒或不足五张则挑战者输，无平局。约12–15秒。DG153抽的是杯下的纸且以杯是否倒为输赢，条件不同。",
+      "scores": {
+        "rules": 4,
+        "start": 3,
+        "feedback": 4,
+        "pace": 4,
+        "distinction": 3
+      },
+      "flags": [],
+      "evidence": {
+        "publisher": "North Carolina Association of Student Councils 玩法手册",
+        "url": "https://www.ncasc.us/uploads/1/6/2/7/16272292/minute_to_win_it_packet.pdf",
+        "original": "Hanky Panky"
+      },
+      "evaluator": "GPT-6",
+      "evaluationRunId": "/root/wheel_web_judge_c"
+    },
+    {
+      "id": "DG169",
+      "batch": "c",
+      "candidateId": "candidate-9",
+      "title": "戴手套拆纸",
+      "decision": "admit",
+      "fingerprint": "c5eefbf92a0bce146c337af0a3f4393543028ed7e86783d4c415b572881a8b82",
+      "score": 85,
+      "reason": "原位坐着戴两只隔热手套，并用便签包塑料瓶盖，题卡为1个完整固定挑战。七秒内用戴手套的手把纸与盖完全分开即可，允许撕纸，违规或超时由挑战者输，无平局。含戴手套和包盖约22–30秒。现有轮盘无同类戴厚手套拆包。",
+      "scores": {
+        "rules": 4,
+        "start": 2,
+        "feedback": 4,
+        "pace": 3,
+        "distinction": 4
+      },
+      "flags": [],
+      "evidence": {
+        "publisher": "Greenlight",
+        "url": "https://greenlight.com/learning-center/parenting-and-family/minute-to-win-it-games-for-kids",
+        "original": "Unwrap it"
+      },
+      "evaluator": "GPT-6",
+      "evaluationRunId": "/root/wheel_web_judge_c"
+    },
+    {
+      "id": "DG170",
+      "batch": "c",
+      "candidateId": "candidate-15",
+      "title": "两层纸楼",
+      "decision": "admit",
+      "fingerprint": "c7d3cef3302186383dcc67acfd8084bdf0978aaa2ae42d77de204c0ce5c7dfa4",
+      "score": 90,
+      "reason": "原位坐着用两张倒V卡和平卡，题卡为1个完整固定挑战。三卡搭两层，全离手保持一秒即过关，失败可在十秒内重搭，超时挑战者输，无平局。含折卡约23–30秒。与DG154叠同形杯不同，需建立两层支撑和平台，且明确允许重摆。",
+      "scores": {
+        "rules": 4,
+        "start": 3,
+        "feedback": 4,
+        "pace": 3,
+        "distinction": 4
+      },
+      "flags": [],
+      "evidence": {
+        "publisher": "Manitowoc Public School District",
+        "url": "https://www.manitowocpublicschools.org/common/pages/DisplayFile.aspx?itemId=892170",
+        "original": "Paper Scraper"
+      },
+      "evaluator": "GPT-6",
+      "evaluationRunId": "/root/wheel_web_judge_c"
+    },
+    {
+      "id": "DG171",
+      "batch": "d",
+      "candidateId": "candidate-12",
+      "title": "骰一停手",
+      "decision": "admit",
+      "fingerprint": "dff339362f87d55e833d61347235939e0d363b6a27b6a879e580a3f7a4826a89",
+      "score": 90,
+      "reason": "可原位坐着，0 道预写题，骰子每轮生成可判结果。不断掷骰累加，掷到一点立即输，有八分主动喊停才过关，低于八分停止或十秒超时都输。单人无平局，成功则本轮无人输。拿骰、开计时、讲解与出结果约 17–26 秒。和猜大小及比大小不同，能根据风险和分数决定继续还是结束。",
+      "scores": {
+        "rules": 4,
+        "start": 3,
+        "feedback": 4,
+        "pace": 3,
+        "distinction": 4
+      },
+      "flags": [],
+      "evidence": {
+        "publisher": "Tally & Table 骰子玩法",
+        "url": "https://tallyandtable.com/dice-games/",
+        "original": "Pig"
+      },
+      "evaluator": "GPT-6",
+      "evaluationRunId": "/root/wheel_web_judge_d"
+    },
+    {
+      "id": "DG172",
+      "batch": "e",
+      "candidateId": "candidate-3",
+      "title": "隔布摸轮廓",
+      "decision": "admit",
+      "fingerprint": "07860e15291fe85ee90e16b7d2d123131288bf90983bc94b18c4fbd5fd1d3779",
+      "score": 85,
+      "reason": "原位坐玩，一套完整的触摸辨物材料（硬币、瓶盖和对应实物答案），可调换藏入物重玩，无需临场编题。袋外两指摸三秒，猜中出题者输，猜错、偷看或不答挑战者输，无平局。拿到布袋及两物并讲解、装袋约 18–28 秒。",
+      "scores": {
+        "rules": 4,
+        "start": 2,
+        "feedback": 4,
+        "pace": 3,
+        "distinction": 4
+      },
+      "flags": [],
+      "evidence": {
+        "publisher": "Western DuPage Special Recreation Association",
+        "url": "https://www.wdsra.com/pdfs/Pages/Games%20and%20Activities%20Manual%202017.pdf",
+        "original": "What's in the Sock"
+      },
+      "evaluator": "gpt-6.2-sol",
+      "evaluationRunId": "/root/wheel_web_judge_e"
+    },
+    {
+      "id": "DG173",
+      "batch": "e",
+      "candidateId": "candidate-4",
+      "title": "掌上立水瓶",
+      "decision": "admit",
+      "fingerprint": "ddf7dfbd0de866c135dd937825c926cc5f09fa237136cc692f3bf229915225a3",
+      "score": 86.25,
+      "reason": "原位坐玩，零题卡。将已拧盖的瓶直立于单手掌心并保持三秒；五秒内未放瓶、扶瓶、碰桌或掉落由挑战者输，达标过关，无平局。拿瓶和说明后约 12–15 秒。与双人平衡线不同，是单人立瓶。",
+      "scores": {
+        "rules": 4,
+        "start": 3,
+        "feedback": 3,
+        "pace": 4,
+        "distinction": 3
+      },
+      "flags": [],
+      "evidence": {
+        "publisher": "KraftyLab",
+        "url": "https://www.kraftylab.com/blog/minute-to-win-it-games",
+        "original": "Box lid balance"
+      },
+      "evaluator": "gpt-6.2-sol",
+      "evaluationRunId": "/root/wheel_web_judge_e"
+    },
+    {
+      "id": "DG174",
+      "batch": "e",
+      "candidateId": "candidate-5",
+      "title": "纸巾滑下巴",
+      "decision": "admit",
+      "fingerprint": "befd7f9c06587a0b3dd00b2353225b6352731511b68c39899221b1a3ebbbba9d",
+      "score": 85,
+      "reason": "原位坐玩，零题卡。用脸部动作和低头把纸巾从眉上滑到下巴外侧；掉落、碰手、入口或超时由挑战者输，六秒内触及下巴过关，无平局。折纸、摆放、说明和尝试共约 16–25 秒。",
+      "scores": {
+        "rules": 4,
+        "start": 3,
+        "feedback": 3,
+        "pace": 3,
+        "distinction": 4
+      },
+      "flags": [],
+      "evidence": {
+        "publisher": "英国 Scouts",
+        "url": "https://www.scouts.org.uk/activities/play-minute-to-win-it/",
+        "original": "Cookie countdown（保留不碰手的面部移动机制，改用干纸巾，终点为下巴外侧）"
+      },
+      "evaluator": "gpt-6.2-sol",
+      "evaluationRunId": "/root/wheel_web_judge_e"
+    },
+    {
+      "id": "DG175",
+      "batch": "e",
+      "candidateId": "candidate-8",
+      "title": "甩掉两个便利贴",
+      "decision": "admit",
+      "fingerprint": "1be02539d329b0ddee7ecb065e171f008f581469511516e1317705c12167d460",
+      "score": 85,
+      "reason": "原位坐玩，零题卡。两张便签分别贴在手背，用轻甩让它们脱落；五秒内都脱落过关，擦桌、动手揭或超时由挑战者输，无平局。取便签、按贴、说明和挑战约 16–22 秒。",
+      "scores": {
+        "rules": 4,
+        "start": 3,
+        "feedback": 3,
+        "pace": 3,
+        "distinction": 4
+      },
+      "flags": [],
+      "evidence": {
+        "publisher": "KraftyLab",
+        "url": "https://www.kraftylab.com/blog/minute-to-win-it-games",
+        "original": "Sticky note shake-off"
+      },
+      "evaluator": "gpt-6.2-sol",
+      "evaluationRunId": "/root/wheel_web_judge_e"
+    },
+    {
+      "id": "DG176",
+      "batch": "r",
+      "candidateId": "candidate-1",
+      "title": "桌边翻杯",
+      "decision": "admit",
+      "fingerprint": "1381081894a52db33c83a4451a3967f762a7ec1236f550248614daec76e31876",
+      "score": 91.25,
+      "reason": "原位坐玩，0道题，固定动作。把倒扣杯口探出桌沿，三秒内单指从下往上拨一次；杯底在桌上稳一秒过关，其余挑战者输，无平局。取杯、摆位、示范到判定约12–15秒。与半瓶翻立同为翻立，借桌沿单指拨动的动作不同。",
+      "scores": {
+        "rules": 4,
+        "start": 3,
+        "feedback": 4,
+        "pace": 4,
+        "distinction": 3
+      },
+      "flags": [],
+      "evidence": {
+        "publisher": "Print & Party Games",
+        "url": "https://printandpartygames.com/games/minute-to-win-it/",
+        "original": "翻杯"
+      },
+      "evaluator": "gpt-6.2-sol",
+      "evaluationRunId": "/root/wheel_web_judge_r"
+    },
+    {
+      "id": "DG177",
+      "batch": "r",
+      "candidateId": "candidate-2",
+      "title": "单手叠币",
+      "decision": "admit",
+      "fingerprint": "16824faf625bed8f936e9d851d6494b7b96a1903e4d4660fbf169a7f95c80d48",
+      "score": 91.25,
+      "reason": "原位坐玩，0道题，固定动作。单手逐枚叠三币，五秒内离手且稳一秒才过关；并拿、超时或倒下则挑战者输，无平局。取币到结算约12–15秒。与倒杯塔同属限时单手堆叠，小平面硬币不靠套叠。",
+      "scores": {
+        "rules": 4,
+        "start": 3,
+        "feedback": 4,
+        "pace": 4,
+        "distinction": 3
+      },
+      "flags": [],
+      "evidence": {
+        "publisher": "英国 Scouts",
+        "url": "https://www.scouts.org.uk/activities/play-minute-to-win-it/",
+        "original": "Coin stacking"
+      },
+      "evaluator": "gpt-6.2-sol",
+      "evaluationRunId": "/root/wheel_web_judge_r"
+    },
+    {
+      "id": "DG178",
+      "batch": "r",
+      "candidateId": "candidate-3",
+      "title": "手背翻接铅笔",
+      "decision": "admit",
+      "fingerprint": "c2281f85c6b50493e384524fcdca6ada203ded3012575cf74fba54de30f7f6d5",
+      "score": 91.25,
+      "reason": "原位坐玩，0道题，固定动作。用同一手翻掌轻抛并接住手背上的笔；三秒内没一次接住或借力，挑战者输，无平局。取笔到结算约10–14秒。和接落尺同为接物，但自己发出且同手翻面。",
+      "scores": {
+        "rules": 4,
+        "start": 3,
+        "feedback": 4,
+        "pace": 4,
+        "distinction": 3
+      },
+      "flags": [],
+      "evidence": {
+        "publisher": "Manitowoc Public School District",
+        "url": "https://www.manitowocpublicschools.org/common/pages/DisplayFile.aspx?itemId=892170",
+        "original": "Back Flip（缩减为单支笔，同手翻接）"
+      },
+      "evaluator": "gpt-6.2-sol",
+      "evaluationRunId": "/root/wheel_web_judge_r"
+    },
+    {
+      "id": "DG179",
+      "batch": "r",
+      "candidateId": "candidate-4",
+      "title": "抛纸再拾纸",
+      "decision": "admit",
+      "fingerprint": "77c432a1506e2e6b03f3d0586900add7fe5054f2bb5c577b44a6d71380006232",
+      "score": 90,
+      "reason": "原位坐玩，0道题，固定动作。以同一手抛起一团、取另一团、再接回第一团；五秒内同手握两团过关，先落桌、借手或未完成则挑战者输，无平局。撕揉、读法到结算约16–20秒。抛起后的空档必须拾第二件，有别于同批只抛接一物的挑战。",
+      "scores": {
+        "rules": 4,
+        "start": 3,
+        "feedback": 4,
+        "pace": 3,
+        "distinction": 4
+      },
+      "flags": [],
+      "evidence": {
+        "publisher": "Chinese Historical & Cultural Project",
+        "url": "https://chcp.org/Games",
+        "original": "Catching Seven Pieces"
+      },
+      "evaluator": "gpt-6.2-sol",
+      "evaluationRunId": "/root/wheel_web_judge_r"
+    },
+    {
+      "id": "DG180",
+      "batch": "r",
+      "candidateId": "candidate-11",
+      "title": "指向撞脸",
+      "decision": "admit",
+      "fingerprint": "5ffec10d2c45a6ca82de1e6060fd88f0c95b88343534d68c85a0ba7a88a96fcc",
+      "score": 100,
+      "reason": "原位面对面坐玩，0道题，只用左右。以转头者为参照，第三拍一人指一人转；同向转头者输，异向指向者输，一人违规该人输，两人同时犯规都输，合法动作无平局。分工、试方向到判定约10–14秒。和桌边左右搭档的合作口令不同，两人选择方向直接对抗。",
+      "scores": {
+        "rules": 4,
+        "start": 4,
+        "feedback": 4,
+        "pace": 4,
+        "distinction": 4
+      },
+      "flags": [],
+      "evidence": {
+        "publisher": "The Games Handbook",
+        "url": "https://www.thegameshandbook.com/game/cham-cham-cham/",
+        "original": "Cham Cham Cham"
+      },
+      "evaluator": "gpt-6.2-sol",
+      "evaluationRunId": "/root/wheel_web_judge_r"
+    },
+    {
+      "id": "DG181",
+      "batch": "r",
+      "candidateId": "candidate-12",
+      "title": "指头拆数",
+      "decision": "admit",
+      "fingerprint": "44046bc6801bfe4b1fb488ca9b86d612f3dca54cb720528530eafaade49e7f79",
+      "score": 100,
+      "reason": "原位坐玩，卡内四条完整口令，每条都指明双手应出根数。由左五右零起步，两秒内同时拆成指定的左右根数过关；明显先后、错误或没完成则挑战者输，无平局。分工、读一个口令到结算约11–15秒。区别于双人合凑手指数，核心是单人两手在指定分配下同步改形。",
+      "scores": {
+        "rules": 4,
+        "start": 4,
+        "feedback": 4,
+        "pace": 4,
+        "distinction": 4
+      },
+      "flags": [],
+      "evidence": {
+        "publisher": "Eventful Singapore",
+        "url": "https://www.eventful-sg.com/blog/posts/hand-games-singapore-kids-played-zha-chopsticks-oyapeyasom",
+        "original": "Finger split"
+      },
+      "evaluator": "gpt-6.2-sol",
+      "evaluationRunId": "/root/wheel_web_judge_r"
+    },
+    {
+      "id": "DG182",
+      "batch": "r",
+      "candidateId": "candidate-13",
+      "title": "一手猜奇偶",
+      "decision": "admit",
+      "fingerprint": "873f6af95a8610ca54810189fcd8e89794795a0012badecfc082fec504d473cb",
+      "score": 96.25,
+      "reason": "原位坐玩，0道题，合法手势只有一指和二指。第三拍同时亮指，三根时选偶方输、二或四根时选奇方输，违规者输；合法动作无平局。分边到结算约8–12秒。和猜单双共享结果类别，双方同时出指生成奇偶而非猜外部骰值，也有别于十五二十猜具体总和。",
+      "scores": {
+        "rules": 4,
+        "start": 4,
+        "feedback": 4,
+        "pace": 4,
+        "distinction": 3
+      },
+      "flags": [],
+      "evidence": {
+        "publisher": "Pass & Play Games",
+        "url": "https://passandplaygames.com/blog/hand-games-for-two",
+        "original": "Odds and Evens（限制每人出一或两根）"
+      },
+      "evaluator": "gpt-6.2-sol",
+      "evaluationRunId": "/root/wheel_web_judge_r"
+    },
+    {
+      "id": "DG183",
+      "batch": "f",
+      "candidateId": "candidate-3",
+      "title": "掌上闪躲",
+      "decision": "admit",
+      "fingerprint": "c074829d84e3fbbd87b094ef4f6440d1b1d92799f7fe6af701460cd8a130b29a",
+      "score": 90,
+      "reason": "两人坐着把掌心上下轻贴，无题卡题目。喊开始后，上掌立刻撤、下掌抽出翻掌轻触上方手背。碰到躲方输，落空或三秒不出手碰方输，提前撤者输，正常行动没有平局。讲解摆手后约 10–15 秒。",
+      "scores": {
+        "rules": 3,
+        "start": 4,
+        "feedback": 4,
+        "pace": 4,
+        "distinction": 3
+      },
+      "flags": [],
+      "evidence": {
+        "publisher": "Pass & Play Games",
+        "url": "https://passandplaygames.com/blog/hand-games-for-two",
+        "original": "Red hands"
+      },
+      "evaluator": "GPT-6",
+      "evaluationRunId": "/root/wheel_web_judge_f"
+    },
+    {
+      "id": "DG184",
+      "batch": "g",
+      "candidateId": "candidate-1",
+      "title": "指间翻硬币",
+      "decision": "admit",
+      "fingerprint": "4f519730e28db11b1331394c078e97024989fff2e09d94c8bfd8f142180712fe",
+      "score": 91.25,
+      "reason": "坐在原位，0 道问答题，道具为一枚硬币。单手指间翻半圈并展示反面，三秒未翻完、脱手或抛币则挑战者输。过关本轮无人受罚，没有对抗平局。说明、取币和开局约 10–15 秒。",
+      "scores": {
+        "rules": 4,
+        "start": 3,
+        "feedback": 4,
+        "pace": 4,
+        "distinction": 3
+      },
+      "flags": [],
+      "evidence": {
+        "publisher": "Fort Wayne Community Schools · 手指操作活动",
+        "url": "https://resources.finalsite.net/images/v1685980345/fwcsk12inus/twbanykrdl2x2ejhyxfu/Activities_to_Promote_Inhand_manipulation_skills.pdf",
+        "original": "Flip a coin in fingers"
+      },
+      "evaluator": "GPT-6.2",
+      "evaluationRunId": "/root/wheel_web_judge_g"
+    },
+    {
+      "id": "DG185",
+      "batch": "g",
+      "candidateId": "candidate-5",
+      "title": "报颜色绕字义",
+      "decision": "admit",
+      "fingerprint": "957e6fdc1f7e64d39236fd96163f4567d4f04ebb8c38913e38759c5621572f6c",
+      "score": 90,
+      "reason": "在原位直接看屏幕，卡内有两道完整、各含三个色块和答案的题，主持人照卡出示即可。挑战者按顺序报色块实际颜色，三色全对则过关，答错或三秒超时则挑战者输，无对抗平局。说明、展示、作答约 8–13 秒。详细玩法的「读一遍」容易被理解为朗读色字，仍能由遮盖和展示指示推知应出示色块。",
+      "scores": {
+        "rules": 3,
+        "start": 4,
+        "feedback": 4,
+        "pace": 4,
+        "distinction": 3
+      },
+      "flags": [],
+      "evidence": {
+        "publisher": "University of North Texas · Stroop 演示",
+        "url": "https://sites.math.unt.edu/~tam/selftests/stroopeffects.html",
+        "original": "Name that color"
+      },
+      "evaluator": "GPT-6.2",
+      "evaluationRunId": "/root/wheel_web_judge_g"
+    },
+    {
+      "id": "DG186",
+      "batch": "g",
+      "candidateId": "candidate-6",
+      "title": "闭眼食指碰指",
+      "decision": "admit",
+      "fingerprint": "e7b1499c73549bab2216cf7f09578172485ad0e3597a61e9a30a29981758db34",
+      "score": 93.75,
+      "reason": "原位无须道具，0 道问答题。双手食指相距约一掌，闭眼同时向中间靠拢，首次接触须是两个指尖。先碰指身、睁眼或三秒超时即挑战者输，成功无人受罚，无平局。比一次起势即可开局，约 10–15 秒。",
+      "scores": {
+        "rules": 3,
+        "start": 4,
+        "feedback": 4,
+        "pace": 4,
+        "distinction": 4
+      },
+      "flags": [],
+      "evidence": {
+        "publisher": "University of Kansas Natural History Museum · Body Tricks",
+        "url": "https://biodiversity.ku.edu/sites/biodiversity/files/2022-09/BodyTricksActivity.pdf",
+        "original": "Body Tricks coordination"
+      },
+      "evaluator": "GPT-6.2",
+      "evaluationRunId": "/root/wheel_web_judge_g"
+    },
+    {
+      "id": "DG187",
+      "batch": "g",
+      "candidateId": "candidate-10",
+      "title": "两圈纸链",
+      "decision": "admit",
+      "fingerprint": "5d4912f0fca85722ade09ad7313cb8d83e00db72b13e4918ee1672c3b77e9abc",
+      "score": 85,
+      "reason": "原位桌面操作，0 道问答题。准备两条能自粘的纸条，预先粘一环，挑战者穿入另一条再封成第二环并提起悬空一秒。六秒内未完成或脱开则挑战者输，过关无人受罚，无平局。备材、预粘、说明约 18–30 秒完成整轮。",
+      "scores": {
+        "rules": 4,
+        "start": 2,
+        "feedback": 4,
+        "pace": 3,
+        "distinction": 4
+      },
+      "flags": [],
+      "evidence": {
+        "publisher": "Tally & Table",
+        "url": "https://tallyandtable.com/60-second-party-games/",
+        "original": "Paper chain race"
+      },
+      "evaluator": "GPT-6.2",
+      "evaluationRunId": "/root/wheel_web_judge_g"
+    },
+    {
+      "id": "DG188",
+      "batch": "g",
+      "candidateId": "candidate-13",
+      "title": "杯上抛接球",
+      "decision": "admit",
+      "fingerprint": "f3ed07da82c4d71ab3751ce4e9dffeb961cca71e66d01fd26039dfe5aef6426a",
+      "score": 85,
+      "reason": "坐在原位，0 道问答题。准备纸杯和乒乓球，单手从倒扣杯底轻抛球，再翻同一杯接住，不能重试或借第二只手。五秒不留球在杯内则挑战者输，成功无人受罚，无平局。球杯齐备时取放、说明和操作约 17–25 秒。",
+      "scores": {
+        "rules": 4,
+        "start": 2,
+        "feedback": 4,
+        "pace": 3,
+        "distinction": 4
+      },
+      "flags": [],
+      "evidence": {
+        "publisher": "Walmart Games 2024 挑战手册",
+        "url": "https://www.walmartworld.com/content/dam/wholehealth/documents/MinutetoWinItRules9.12.24.pdf",
+        "original": "Flip ball into cup"
+      },
+      "evaluator": "GPT-6.2",
+      "evaluationRunId": "/root/wheel_web_judge_g"
+    },
+    {
+      "id": "DG189",
+      "batch": "h",
+      "candidateId": "candidate-1",
+      "title": "掷对子抢写",
+      "decision": "admit",
+      "fingerprint": "79345f5a4af5ba3468068138d3c5deedfc100252db57e49cdbdeb07cd24c752b",
+      "score": 85,
+      "reason": "两人原位坐着，0 道题，需两颗骰和纸笔。双方同时开始，一人掷到同点喊「对」，另一人按序写清 1 至 5。先合法完成者胜、对方输，六秒双方未完成或同时完成判平。取道具、讲明两种动作并结算约 15–22 秒。",
+      "scores": {
+        "rules": 4,
+        "start": 3,
+        "feedback": 3,
+        "pace": 3,
+        "distinction": 4
+      },
+      "flags": [],
+      "evidence": {
+        "publisher": "A Girl and a Glue Gun",
+        "url": "https://www.agirlandagluegun.com/ANNUAL-TOURNAMENT-OF-GAMES/",
+        "original": "The dice game（同掷两骰出对子与写数竞速）"
+      },
+      "evaluator": "GPT-6.2",
+      "evaluationRunId": "/root/wheel_web_judge_h"
+    },
+    {
+      "id": "DG190",
+      "batch": "h",
+      "candidateId": "candidate-3",
+      "title": "吹纸悬空",
+      "decision": "admit",
+      "fingerprint": "3207cd104ef7fc8a103444f8956c78f69427520a621efb6690eafc156c044491",
+      "score": 95,
+      "reason": "不离座，0 道题，只需单层干纸巾。挑战者松手后用气托纸，同桌慢数两下。数完前纸落下或碰手、桌、衣服由挑战者输，撑完则过关且无人受罚，无对抗平局。取纸、演示和结算约 9–14 秒。",
+      "scores": {
+        "rules": 4,
+        "start": 3,
+        "feedback": 4,
+        "pace": 4,
+        "distinction": 4
+      },
+      "flags": [],
+      "evidence": {
+        "publisher": "KraftyLab",
+        "url": "https://www.kraftylab.com/blog/minute-to-win-it-games",
+        "original": "Tissue float"
+      },
+      "evaluator": "GPT-6.2",
+      "evaluationRunId": "/root/wheel_web_judge_h"
+    },
+    {
+      "id": "DG191",
+      "batch": "h",
+      "candidateId": "candidate-4",
+      "title": "倒减三步",
+      "decision": "admit",
+      "fingerprint": "7f42cfa9d573695ca3c3e9c6edc974b281694883d108b08f803857f6c3f933cd",
+      "score": 96.25,
+      "reason": "原位坐着，无道具，卡上 30、40、50 各有一组完整答案，共 3 道。主持人任选一数，挑战者一次报完三个依次减七的结果，三秒内全对过关，任何错误或超时由挑战者输，无对抗平局。题意和答案直接，约 8–13 秒。与 DG105 同为限时算数，连续倒减及整串判定有区分。",
+      "scores": {
+        "rules": 4,
+        "start": 4,
+        "feedback": 4,
+        "pace": 4,
+        "distinction": 3
+      },
+      "flags": [],
+      "evidence": {
+        "publisher": "KraftyLab",
+        "url": "https://www.kraftylab.com/blog/minute-to-win-it-games",
+        "original": "Countdown by sevens"
+      },
+      "evaluator": "GPT-6.2",
+      "evaluationRunId": "/root/wheel_web_judge_h"
+    },
+    {
+      "id": "DG192",
+      "batch": "h",
+      "candidateId": "candidate-6",
+      "title": "一口到八",
+      "decision": "admit",
+      "fingerprint": "dda1ba1cdc67022a237afd2cedf9ada109acbe8424f3e7a4520bacbb12ec3685",
+      "score": 95,
+      "reason": "两人原位，无道具或题目，从 1 轮流报一到三个连续数。报到 8、报错、一次报超过三个或轮到自己两秒未开口者立即输，无平局。连示例和首轮约 13–20 秒。可用每次报几个数控制终点，与只按指定数字做动作或抢报数字的现有玩法有区分。",
+      "scores": {
+        "rules": 4,
+        "start": 4,
+        "feedback": 4,
+        "pace": 3,
+        "distinction": 4
+      },
+      "flags": [],
+      "evidence": {
+        "publisher": "Korea Streets 游戏手册",
+        "url": "https://koreastreets.com/games",
+        "original": "Baskin Robbins 31"
+      },
+      "evaluator": "GPT-6.2",
+      "evaluationRunId": "/root/wheel_web_judge_h"
+    },
+    {
+      "id": "DG193",
+      "batch": "h",
+      "candidateId": "candidate-10",
+      "title": "一筷顶出",
+      "decision": "admit",
+      "fingerprint": "34d16d410ca9a5ec94e0704b84379af833f82584a4701905273923a263ea88b7",
+      "score": 90,
+      "reason": "不离座，0 道题，需三根同款筷子。并排相贴后用一指按中间筷尾往自己方向拉，五秒内完全拉开且边筷未动即过关，失败或超时由挑战者输，无对抗平局。找三根筷子、摆放、说明和结算约 13–20 秒。",
+      "scores": {
+        "rules": 4,
+        "start": 3,
+        "feedback": 4,
+        "pace": 3,
+        "distinction": 4
+      },
+      "flags": [],
+      "evidence": {
+        "publisher": "Boise Art Museum",
+        "url": "https://boiseartmuseum.org/wp-content/uploads/2020/05/Tiddlywinks-and-Pick-Up-Sticks.pdf",
+        "original": "Pick-up Sticks"
+      },
+      "evaluator": "GPT-6.2",
+      "evaluationRunId": "/root/wheel_web_judge_h"
+    },
+    {
+      "id": "DG194",
+      "batch": "h",
+      "candidateId": "candidate-11",
+      "title": "拨球撞开目标",
+      "decision": "admit",
+      "fingerprint": "4c304174d3bd2046827e7ba6b743245e343339461e67f9fdb28e7b6dfa02b2c9",
+      "score": 85,
+      "reason": "原位坐着，0 道题，需要纸笔和两个同尺寸小球。画圈摆好后，挑战者贴纸拨外球一次，最终目标珠完整出圈且击打球留在圈内才过关，压线、落纸外或五秒未出手均判挑战者输，无对抗平局。桌边已有球时取物、画圈、演示及结算约 21–29 秒。与一般投中目标不同，需要一次碰撞得到一出一留。",
+      "scores": {
+        "rules": 4,
+        "start": 2,
+        "feedback": 4,
+        "pace": 3,
+        "distinction": 4
+      },
+      "flags": [],
+      "evidence": {
+        "publisher": "Christian Resource Center NH · Marbles",
+        "url": "https://www.crcnh.org/downloads/youth-ministry/games-and-other/Classic-Outdoor-Games.pdf",
+        "original": "Marbles"
+      },
+      "evaluator": "GPT-6.2",
+      "evaluationRunId": "/root/wheel_web_judge_h"
+    },
+    {
+      "id": "DG195",
+      "batch": "s",
+      "candidateId": "candidate-1",
+      "title": "十秒不眨",
+      "decision": "admit",
+      "fingerprint": "1ac724f23ecc73ad59d204c7d87d04c6ae67111357f41850ba5bf15daed49200",
+      "score": 96.25,
+      "reason": "原位坐着，不离座，0 道题。两人对视十秒，先眨眼或转脸者输，同时眨都输，到时都没眨就双双过关。手机计时或旁观者报时，连说明约 13–15 秒。与 DG085 同用对视，但核心是忍眨，判负也不同。",
+      "scores": {
+        "rules": 4,
+        "start": 4,
+        "feedback": 4,
+        "pace": 4,
+        "distinction": 3
+      },
+      "flags": [],
+      "evidence": {
+        "publisher": "Staring Contest Wiki",
+        "url": "https://staring-contest.fandom.com/wiki/Rules",
+        "original": "First blink"
+      },
+      "evaluator": "gpt-6.2-sol",
+      "evaluationRunId": "/root/wheel_web_judge_s"
+    },
+    {
+      "id": "DG196",
+      "batch": "s",
+      "candidateId": "candidate-2",
+      "title": "猜硬币在左还是右",
+      "decision": "admit",
+      "fingerprint": "68129eca781e6800cd0a6f7c797d23af150027c1ba241bd067140b58adab96e3",
+      "score": 91.25,
+      "reason": "原位坐着，不离座，0 道题，硬币每局生成新的隐藏位置。藏者在桌下藏币并伸出双拳，猜者两秒指一拳，随后双手同翻。猜中藏者输，猜错或超时猜者输，藏者未同时翻掌则藏者输，无平局。备币及说明合计约 12–15 秒。",
+      "scores": {
+        "rules": 4,
+        "start": 3,
+        "feedback": 4,
+        "pace": 4,
+        "distinction": 3
+      },
+      "flags": [],
+      "evidence": {
+        "publisher": "Fenton History Center",
+        "url": "https://fentonhistorycenter.org/wp-content/uploads/2021/04/Fenton-Kids-Activity-Button-Button-Whos-Got-The-Button.pdf",
+        "original": "Button, Button"
+      },
+      "evaluator": "gpt-6.2-sol",
+      "evaluationRunId": "/root/wheel_web_judge_s"
+    },
+    {
+      "id": "DG197",
+      "batch": "s",
+      "candidateId": "candidate-4",
+      "title": "双色分拣",
+      "decision": "admit",
+      "fingerprint": "ecc01e9efbde7365afa98fabc651d6ca51b07549e06a6481000ae349fe79099b",
+      "score": 86.25,
+      "reason": "原位坐着，不离座，0 道题。从常见牌堆取两红两黑亮放，四秒内单手逐张分入左右，允许逐张纠正。错位、漏牌、多抓或借手时挑战者输，正确时过关，无平局。含找牌、摆牌和说明约 16–22 秒，和 DG142 的位置分区近似，但限时单手分实物及判负明确不同。",
+      "scores": {
+        "rules": 4,
+        "start": 3,
+        "feedback": 4,
+        "pace": 3,
+        "distinction": 3
+      },
+      "flags": [],
+      "evidence": {
+        "publisher": "Greenlight",
+        "url": "https://greenlight.com/learning-center/parenting-and-family/minute-to-win-it-games-for-kids",
+        "original": "Color sort"
+      },
+      "evaluator": "gpt-6.2-sol",
+      "evaluationRunId": "/root/wheel_web_judge_s"
+    },
+    {
+      "id": "DG198",
+      "batch": "s",
+      "candidateId": "candidate-5",
+      "title": "半瓶翻立",
+      "decision": "admit",
+      "fingerprint": "6e1c40295628dd1f31712f0c85de467ad71b43e61aafb6336d6629e375097b06",
+      "score": 86.25,
+      "reason": "原位坐着，不离座，0 道题。找少量余水且盖紧的小瓶，在空桌面低甩一次，等瓶翻转、落桌直立并稳一秒。未离手、落桌外、扶瓶、超时或站不住均是挑战者输，成功过关，无平局。含准备和动作示范约 16–23 秒。",
+      "scores": {
+        "rules": 4,
+        "start": 3,
+        "feedback": 4,
+        "pace": 3,
+        "distinction": 3
+      },
+      "flags": [],
+      "evidence": {
+        "publisher": "Print & Party Games",
+        "url": "https://printandpartygames.com/games/minute-to-win-it/",
+        "original": "瓶翻"
+      },
+      "evaluator": "gpt-6.2-sol",
+      "evaluationRunId": "/root/wheel_web_judge_s"
+    },
+    {
+      "id": "DG199",
+      "batch": "s",
+      "candidateId": "candidate-6",
+      "title": "筷子架桥",
+      "decision": "admit",
+      "fingerprint": "e3cb3c170a318ffbf2f6ab9671f284b289071679cf3fb0e75efc85c66c5ac18c",
+      "score": 86.25,
+      "reason": "原位坐着，不离座，0 道题。纸杯倒扣，用一只手把三根筷子逐根平行横架在杯底，离手稳一秒才过关。倒杯、落筷、叠放或超时则挑战者输，无平局。摆杯找筷加说明约 17–23 秒。",
+      "scores": {
+        "rules": 4,
+        "start": 3,
+        "feedback": 4,
+        "pace": 3,
+        "distinction": 3
+      },
+      "flags": [],
+      "evidence": {
+        "publisher": "英国 Scouts",
+        "url": "https://www.scouts.org.uk/activities/play-minute-to-win-it/",
+        "original": "Lolly stick balance"
+      },
+      "evaluator": "gpt-6.2-sol",
+      "evaluationRunId": "/root/wheel_web_judge_s"
+    },
+    {
+      "id": "DG200",
+      "batch": "s",
+      "candidateId": "candidate-13",
+      "title": "双拳撤一只",
+      "decision": "admit",
+      "fingerprint": "bef1c41be413dcd1e48569c09a3fc89f8ea3f618223ceeedc8f2c6d2b360cd71",
+      "score": 95,
+      "reason": "原位坐着，不离座，0 道题。先各亮两只手，下一拍各撤一只并保持另一只不变，按猜拳判输。剩下的手势相同立即补一把单手，仍相同则都输。漏撤、撤两手或改手势者输，双方同时犯规都输。含说明和可能加赛约 15–19 秒。亮双手后互相观察再撤一只，形成可见的策略变化。",
+      "scores": {
+        "rules": 4,
+        "start": 4,
+        "feedback": 4,
+        "pace": 3,
+        "distinction": 4
+      },
+      "flags": [],
+      "evidence": {
+        "publisher": "Encyclopedia of Games",
+        "url": "https://pedia.games/en/games/rock-paper-scissors/rules/rock-paper-scissors-minus-one",
+        "original": "Minus one"
+      },
+      "evaluator": "gpt-6.2-sol",
+      "evaluationRunId": "/root/wheel_web_judge_s"
+    },
+    {
+      "id": "DG201",
+      "batch": "s",
+      "candidateId": "candidate-14",
+      "title": "一球手指板球",
+      "decision": "admit",
+      "fingerprint": "3f726621bf1324bec34c00e6fb448cca4f71d882b9e4e8c7ba4a1f339ba35c0b",
+      "score": 96.25,
+      "reason": "原位坐着，不离座，0 道题。抽卡者倒数，第三拍同出一至五指，同数打者输、异数投手输，违规一方输，双方违规都输，无普通平局。约 8–12 秒。与 DG036、DG040 共享同时亮手势，但用固定身份与同异关系决定输家，不做加总或分组。",
+      "scores": {
+        "rules": 4,
+        "start": 4,
+        "feedback": 4,
+        "pace": 4,
+        "distinction": 3
+      },
+      "flags": [],
+      "evidence": {
+        "publisher": "Pass & Play Games",
+        "url": "https://passandplaygames.com/blog/hand-games-for-two",
+        "original": "Hand cricket"
+      },
+      "evaluator": "gpt-6.2-sol",
+      "evaluationRunId": "/root/wheel_web_judge_s"
+    },
+    {
+      "id": "DG202",
+      "batch": "s",
+      "candidateId": "candidate-16",
+      "title": "指尖平架笔",
+      "decision": "admit",
+      "fingerprint": "6bf34fb140122438512cbb374502b9dbedf60120dc6568664ddd50ee0fef2124",
+      "score": 91.25,
+      "reason": "原位坐着，不离座，0 道题。短笔横放在食指，发令后三秒内撤去扶笔手，仅靠一指撑住两秒过关。掉笔、碰桌、其他手指碰笔或超时则挑战者输，无平局。拿笔演示并试玩约 11–15 秒。与 DG157 都用手边文具比稳定，但此处持续悬托并且不在桌上立物。",
+      "scores": {
+        "rules": 4,
+        "start": 3,
+        "feedback": 4,
+        "pace": 4,
+        "distinction": 3
+      },
+      "flags": [],
+      "evidence": {
+        "publisher": "KraftyLab",
+        "url": "https://www.kraftylab.com/blog/minute-to-win-it-games",
+        "original": "Ruler balance"
+      },
+      "evaluator": "gpt-6.2-sol",
+      "evaluationRunId": "/root/wheel_web_judge_s"
+    },
+    {
+      "id": "DG203",
+      "batch": "i",
+      "candidateId": "candidate-1",
+      "title": "拇指走四站",
+      "decision": "admit",
+      "fingerprint": "38612d3efb8c2c8798e367948740cc9c807d6d0aa711b65d54bc9fbbdd85ab0d",
+      "score": 95,
+      "reason": "两人原位即可开玩，拇指前后各碰四个指尖，重复触碰小指也须先松开。错序或五秒未完成由挑战者输，动作可示范一次，抽中至结算约 10–15 秒。",
+      "scores": {
+        "rules": 4,
+        "start": 4,
+        "feedback": 3,
+        "pace": 4,
+        "distinction": 4
+      },
+      "flags": [],
+      "evidence": {
+        "publisher": "University of Birmingham · 双手与手指协调任务",
+        "url": "https://etheses.bham.ac.uk/id/eprint/14458/7/Kim2024PhD.pdf",
+        "original": "Finger opposition sequence"
+      },
+      "evaluator": "wheel_web_judge_i",
+      "evaluationRunId": "/root/wheel_web_judge_i"
+    },
+    {
+      "id": "DG204",
+      "batch": "i",
+      "candidateId": "candidate-3",
+      "title": "摊手数硬币",
+      "decision": "admit",
+      "fingerprint": "de8c66dc4e24672a427aad89f768c5e21fe78fa05816224a281b69de723af8fc",
+      "score": 85,
+      "reason": "先找最多五枚硬币并秘密选数和摆开，再亮掌一秒，挑战者两秒内只能报一次。摊手复核即可确定双方中的输家，整轮约 16–25 秒。实际硬币提供每轮数量，不依赖主持人另编题。",
+      "scores": {
+        "rules": 4,
+        "start": 2,
+        "feedback": 4,
+        "pace": 3,
+        "distinction": 4
+      },
+      "flags": [],
+      "evidence": {
+        "publisher": "英国 Scouts · Kim's Game",
+        "url": "https://www.scouts.org.uk/activities/play-kims-game/",
+        "original": "Kim's Game"
+      },
+      "evaluator": "wheel_web_judge_i",
+      "evaluationRunId": "/root/wheel_web_judge_i"
+    },
+    {
+      "id": "DG205",
+      "batch": "t",
+      "candidateId": "candidate-1",
+      "title": "一掌一拳交换",
+      "decision": "admit",
+      "fingerprint": "dfe989fd3a0071ce099ce1f2051472879ad4abab1e867e5012eb1bd3d92a20d8",
+      "score": 96.25,
+      "reason": "不离座，零道题且无需题。主持人喊三次换，挑战者每拍把两手的一拳一掌对调，下一声前验手势；漏换、同拳或同掌当拍输，三拍都对则过关，无平局。含起手演示约10–14秒。比同桌对镜和桌上三拍更侧重双手每拍同步反转。",
+      "scores": {
+        "rules": 4,
+        "start": 4,
+        "feedback": 4,
+        "pace": 4,
+        "distinction": 3
+      },
+      "flags": [],
+      "evidence": {
+        "publisher": "University of Birmingham · 双手与手指协调任务",
+        "url": "https://etheses.bham.ac.uk/id/eprint/14458/7/Kim2024PhD.pdf",
+        "original": "Reciprocal palm and fist"
+      },
+      "evaluator": "GPT-6",
+      "evaluationRunId": "/root/wheel_web_judge_t"
+    },
+    {
+      "id": "DG206",
+      "batch": "t",
+      "candidateId": "candidate-2",
+      "title": "掌心逐枚送纸",
+      "decision": "admit",
+      "fingerprint": "5e4c99f683e192997547a378eb270c8ac69b7c14ce18959721a9af5accf80e03",
+      "score": 86.25,
+      "reason": "不离座，零道题且无需题。撕揉两团纸巾，同一手从掌心把它们依次送到拇指与食指间，夹住再放桌；掉落、借另一手或四秒内没放完即判挑战者输，无平局。取纸、揉纸并示范合计约18–25秒。与折线一夹同为两指夹纸，掌内单手转移和逐枚释放是新增难点。",
+      "scores": {
+        "rules": 4,
+        "start": 3,
+        "feedback": 4,
+        "pace": 3,
+        "distinction": 3
+      },
+      "flags": [],
+      "evidence": {
+        "publisher": "Fort Wayne Community Schools · 手指操作活动",
+        "url": "https://resources.finalsite.net/images/v1685980345/fwcsk12inus/twbanykrdl2x2ejhyxfu/Activities_to_Promote_Inhand_manipulation_skills.pdf",
+        "original": "Palm to fingertips"
+      },
+      "evaluator": "GPT-6",
+      "evaluationRunId": "/root/wheel_web_judge_t"
+    },
+    {
+      "id": "DG207",
+      "batch": "t",
+      "candidateId": "candidate-3",
+      "title": "变招追同拳",
+      "decision": "admit",
+      "fingerprint": "0ba86401e62e8ce4162c48430722bc1d43e919b13677ce28bf0c212de1ccf57b",
+      "score": 91.25,
+      "reason": "不离座，零道题且无需题。两次同时猜拳，首把定进攻者，首把同拳由轮盘抽中者进攻；第二把同拳时防守者输，异拳按普通猜拳判，违规者输，双方违规都输。含解释两把不同的用途约16–23秒。与普通猜拳和抓一样接近，第二把主动追同给了进攻方独立策略。",
+      "scores": {
+        "rules": 4,
+        "start": 4,
+        "feedback": 4,
+        "pace": 3,
+        "distinction": 3
+      },
+      "flags": [],
+      "evidence": {
+        "publisher": "Settle it",
+        "url": "https://rockpaperscissors.one/rules/muk-jji-ppa",
+        "original": "Muk-jji-ppa"
+      },
+      "evaluator": "GPT-6",
+      "evaluationRunId": "/root/wheel_web_judge_t"
+    },
+    {
+      "id": "DG208",
+      "batch": "t",
+      "candidateId": "candidate-4",
+      "title": "弹球杯接",
+      "decision": "admit",
+      "fingerprint": "4a2bd2f8b7d6c968efaed8fde9853125161c184f83b4efba6fc7eb9f06b61e2f",
+      "score": 90,
+      "reason": "不离座，零道题且无需题。取纸杯和乒乓球，挑战者松手让球先弹桌一次，再移动另一手的杯接球；二触桌、接失、弹出或三秒仍未接住均判挑战者输，无平局。道具在桌边时含演示约15–22秒。与一球投杯的固定靶投掷有明显差异，靠读一次弹跳并移动接球。",
+      "scores": {
+        "rules": 4,
+        "start": 3,
+        "feedback": 4,
+        "pace": 3,
+        "distinction": 4
+      },
+      "flags": [],
+      "evidence": {
+        "publisher": "哔哩哔哩《玩转乒乓球之纸杯接球》",
+        "url": "https://www.bilibili.com/video/BV1Yf4y1U7Xb/",
+        "original": "纸杯接球"
+      },
+      "evaluator": "GPT-6",
+      "evaluationRunId": "/root/wheel_web_judge_t"
+    },
+    {
+      "id": "DG209",
+      "batch": "t",
+      "candidateId": "candidate-6",
+      "title": "三币穿门",
+      "decision": "admit",
+      "fingerprint": "2caa06ac8f1f90cfa44c819d82ac09911d3a00e5dba0f3c9f01ba111c1d23a08",
+      "score": 90,
+      "reason": "不离座，零道题且无需题。摆两枚币作门柱，第三枚从门前一掌处由一指只弹一次，币须贴桌完整穿门；碰柱、没完全过门、绕门或三秒没弹均判挑战者输，无平局。摆币、说明和判定约15–23秒。以平面定向穿门碰撞判负，有别于硬币倒得快的旋转比时。",
+      "scores": {
+        "rules": 4,
+        "start": 3,
+        "feedback": 4,
+        "pace": 3,
+        "distinction": 4
+      },
+      "flags": [],
+      "evidence": {
+        "publisher": "Encyclopedia of Games",
+        "url": "https://pedia.games/en/games/penny-football",
+        "original": "Coin Football"
+      },
+      "evaluator": "GPT-6",
+      "evaluationRunId": "/root/wheel_web_judge_t"
+    },
+    {
+      "id": "DG210",
+      "batch": "j",
+      "candidateId": "candidate-6",
+      "title": "头顶纸书停三秒",
+      "decision": "admit",
+      "fingerprint": "627a75cdb6f0819e166326277dbbee7ccf1fcb7890616cc5d4cf7e831cb19437",
+      "score": 91.25,
+      "reason": "用手边轻薄软封面书，原位坐；题卡含一道任务。把书平放头顶，开始后三秒内放手，自离手起独立保持三秒；不放手、掉下或补扶则挑战者输，无平局。手边有书时约12–15秒可裁定。与 DG144 同属平衡但动作、支撑面和判负方式均不同。",
+      "scores": {
+        "rules": 4,
+        "start": 3,
+        "feedback": 4,
+        "pace": 4,
+        "distinction": 3
+      },
+      "flags": [],
+      "evidence": {
+        "publisher": "Tally & Table",
+        "url": "https://tallyandtable.com/60-second-party-games/",
+        "original": "Book balance walk"
+      },
+      "evaluator": "gpt-6.2-sol",
+      "evaluationRunId": "/root/wheel_web_judge_j"
+    },
+    {
+      "id": "DG211",
+      "batch": "u",
+      "candidateId": "candidate-4",
+      "title": "骨牌一格接起",
+      "decision": "admit",
+      "fingerprint": "972b5da53e71dec7922f0f9d5f1ef19b81d8a50a504122aceb9e9daa6f598924",
+      "score": 96.25,
+      "reason": "两人原位，无道具，卡内有三道完整题，目标、三个候选和唯一答案均齐。主持人选读一行，挑战者三秒内选任一端命中目标的数字对；错或超时则挑战者输，正确过关，无双方平局。讲规则、读题及结算约12–15秒。虽与两个提示锁物同属固定选项快猜，实际以数对单端匹配判定。",
+      "scores": {
+        "rules": 4,
+        "start": 4,
+        "feedback": 4,
+        "pace": 4,
+        "distinction": 3
+      },
+      "flags": [],
+      "evidence": {
+        "publisher": "Pagat · Draw Dominoes",
+        "url": "https://www.pagat.com/domino/line/draw.html",
+        "original": "Draw Dominoes"
+      },
+      "evaluator": "GPT-6",
+      "evaluationRunId": "/root/wheel_web_judge_u"
+    },
+    {
+      "id": "DG212",
+      "batch": "u",
+      "candidateId": "candidate-5",
+      "title": "吸纸入空杯",
+      "decision": "admit",
+      "fingerprint": "38b84c955a8cb6deb38083a6cf4e13f69ee267a8156536f7359831d1e0e870f3",
+      "score": 86.25,
+      "reason": "挑战者原位坐，零道题，拿现成干便签、空杯及个人吸管，吸住纸、移到杯口上方再放开。五秒内落入杯中即过关；碰纸、未入杯或超时由挑战者输，无双方平局。桌边备好材料时，放纸摆杯、解释和结算约15–22秒。以吸附搬运后入杯，区别于纸团投杯和抽纸留杯。",
+      "scores": {
+        "rules": 4,
+        "start": 3,
+        "feedback": 4,
+        "pace": 3,
+        "distinction": 3
+      },
+      "flags": [],
+      "evidence": {
+        "publisher": "MadBright · One-Minute Party Games",
+        "url": "https://madbright.com/party-games/one-minute-games",
+        "original": "Straw paper pickup"
+      },
+      "evaluator": "GPT-6",
+      "evaluationRunId": "/root/wheel_web_judge_u"
+    },
+    {
+      "id": "DG213",
+      "batch": "u",
+      "candidateId": "candidate-6",
+      "title": "九宫格补胜手",
+      "decision": "admit",
+      "fingerprint": "c5c12d1b98445dea7627d33a00725dfb83ea9eb9f8afc7410ba8e654b09c7e75",
+      "score": 91.25,
+      "reason": "两人原位，卡内两道完整题。主持人只展示题面，挑战者三秒内指空格，让横、竖或斜线上的三个 X 连起来。逐格核对后，甲仅右下、乙仅正中成立；答对过关，指错或超时则挑战者输，无平局。定位题面、讲规则与结算约15–20秒。核心为找唯一制胜格，区别于按指令做九宫格手势。",
+      "scores": {
+        "rules": 4,
+        "start": 4,
+        "feedback": 4,
+        "pace": 3,
+        "distinction": 3
+      },
+      "flags": [],
+      "evidence": {
+        "publisher": "南澳大利亚州教育部",
+        "url": "https://www.education.sa.gov.au/our-learning-sa/learning-home-activities/mathematics/pencil-and-paper-games",
+        "original": "Tic Tac Toe"
+      },
+      "evaluator": "GPT-6",
+      "evaluationRunId": "/root/wheel_web_judge_u"
+    }
+  ],
+  "duplicatesExcluded": [
+    {
+      "title": "最后一根归谁",
+      "reason": "与「一口到八」同为轮流取 1 至若干个单位并规避终点，保留无需道具的报数版本。"
+    },
+    {
+      "title": "背勺翻盖",
+      "reason": "与「桌边翻杯」同为拨动边缘并以翻立结算，保留直接用手指的版本。"
+    },
+    {
+      "title": "双牌立棚",
+      "reason": "与「两层纸楼」同为纸牌支撑搭建并离手判稳，保留含承重层的版本。"
+    },
+    {
+      "title": "指转骰面对",
+      "reason": "与「指间翻硬币」同为同手指尖旋转小物后按翻面结算，保留硬币版。"
+    }
+  ],
+  "nonAdmittedAttempts": [
+    {
+      "batch": "a",
+      "candidateId": "candidate-1",
+      "title": "桌边翻杯",
+      "decision": "revise",
+      "fingerprint": "0c7cd7ebf9f7e6a06dcb96f32102166486b3c74782f91f3f30abc2c8507f26a0",
+      "score": 80,
+      "reason": "原位坐，一道完整动手题。把空杯倒扣桌沿后用一指向上拨一下，杯口朝上站满一秒过关，横着、倒着或掉下桌就是挑战者输。单人无平局。从取杯、找近侧桌沿到裁定约 15–22 秒。与半瓶翻立同属容器翻立，杯沿借力与捏瓶抛掷有差别。",
+      "scores": {
+        "rules": 3,
+        "start": 3,
+        "feedback": 4,
+        "pace": 3,
+        "distinction": 3
+      },
+      "flags": [],
+      "revisionNote": "加上从摆好后五秒内拨杯的上限，防止反复瞄准。",
+      "evidence": {
+        "publisher": "Print & Party Games",
+        "url": "https://printandpartygames.com/games/minute-to-win-it/",
+        "original": "翻杯"
+      },
+      "evaluator": "GPT-6",
+      "evaluationRunId": "/root/wheel_web_judge_a"
+    },
+    {
+      "batch": "a",
+      "candidateId": "candidate-2",
+      "title": "单手叠币",
+      "decision": "review",
+      "fingerprint": "590f75156c337e8f20dd49dc9da2d5143b6bd8821de84f9c9c4ec787b6c0d953",
+      "score": 77.5,
+      "reason": "原位坐，一道完整动手题。摆开五枚同面额硬币，单手一次一枚，八秒内叠完且稳住一秒过关，否则挑战者输。单人无平局。五枚同面额零钱在聚餐桌上常须凑齐，备币、读规则到裁定约 18–28 秒。与 DG154 同为单手限时平衡叠塔，硬币逐枚平叠有动作差异。",
+      "scores": {
+        "rules": 4,
+        "start": 2,
+        "feedback": 4,
+        "pace": 3,
+        "distinction": 2
+      },
+      "flags": [],
+      "evidence": {
+        "publisher": "Print & Party Games",
+        "url": "https://printandpartygames.com/games/minute-to-win-it/",
+        "original": "硬币塔"
+      },
+      "evaluator": "GPT-6",
+      "evaluationRunId": "/root/wheel_web_judge_a"
+    },
+    {
+      "batch": "a",
+      "candidateId": "candidate-3",
+      "title": "窄片叠骰",
+      "decision": "reject",
+      "fingerprint": "3f5b51cc5ef03ea0e2a06f43082efb7a8f5401df0374e7a8bd93b520710f1451",
+      "score": 68.75,
+      "reason": "原位坐，一道完整动手题。一手把短尺悬起，另一手在悬空端叠两骰，八秒内站稳一秒过关，尺触桌、骰落或超时就是挑战者输。单人无平局。备尺、两骰并讲清握位至裁定约 22–30 秒。尺外伸半截的参照和两骰是否须叠成一列需要当场演示，无随卡图。",
+      "scores": {
+        "rules": 2,
+        "start": 2,
+        "feedback": 4,
+        "pace": 3,
+        "distinction": 3
+      },
+      "flags": [
+        "host_judgment"
+      ],
+      "revisionNote": "补侧视图，画出握尺手、桌面空隙、尺伸出长度与上下叠好的两骰。",
+      "evidence": {
+        "publisher": "Minute To Win It Wiki",
+        "url": "https://minutetowinit.fandom.com/wiki/List_of_Minute_To_Win_It_Games",
+        "original": "Dice Balance"
+      },
+      "evaluator": "GPT-6",
+      "evaluationRunId": "/root/wheel_web_judge_a"
+    },
+    {
+      "batch": "a",
+      "candidateId": "candidate-4",
+      "title": "手背翻接铅笔",
+      "decision": "review",
+      "fingerprint": "1e107a264ec1d96955e4cb4e577f58f7331071945a32cecfa51764c791fc82a8",
+      "score": 81.25,
+      "reason": "原位坐，一道完整动手题。把两支钝铅笔横放一手手背，另一手留在腿上，轻抛翻掌一次抓两支；漏一支、借身体或五秒未出手是挑战者输。单人无平局。找两支未削铅笔、摆手与讲解至裁定约 16–25 秒。与肘上接币同样是自抛同侧接，手背翻抓多物的动作与肘部落币有实质差异。",
+      "scores": {
+        "rules": 4,
+        "start": 2,
+        "feedback": 4,
+        "pace": 3,
+        "distinction": 3
+      },
+      "flags": [],
+      "evidence": {
+        "publisher": "Manitowoc Public School District",
+        "url": "https://www.manitowocpublicschools.org/common/pages/DisplayFile.aspx?itemId=892170",
+        "original": "Back Flip（缩减为单支笔，同手翻接）"
+      },
+      "evaluator": "GPT-6",
+      "evaluationRunId": "/root/wheel_web_judge_a"
+    },
+    {
+      "batch": "a",
+      "candidateId": "candidate-7",
+      "title": "抛包拾包",
+      "decision": "reject",
+      "fingerprint": "c9a8086366938690616b00d6318d6fb61092576c9c35ddfea0793c7b8c187dc6",
+      "score": 68.75,
+      "reason": "原位坐，一道完整动手题。同手先抛软包、拾起桌上的另一包，再接回第一包，五秒内一次完成过关；落包或借手就是挑战者输。单人无平局。软包已备时，从摆包、演示到结果约 18–26 秒。抛高约一掌是合法动作还是操作提示待裁定，现有文字和图片不足以确定。",
+      "scores": {
+        "rules": 2,
+        "start": 2,
+        "feedback": 4,
+        "pace": 3,
+        "distinction": 3
+      },
+      "flags": [
+        "host_judgment"
+      ],
+      "revisionNote": "把掌高写为防止抛过高的建议，或给出动作图并明确抛高判负边界。若要在通常桌边直接玩，指定尺寸近似的现成软团作替代。",
+      "evidence": {
+        "publisher": "Chinese Historical & Cultural Project",
+        "url": "https://chcp.org/Games",
+        "original": "Catching Seven Pieces"
+      },
+      "evaluator": "GPT-6",
+      "evaluationRunId": "/root/wheel_web_judge_a"
+    },
+    {
+      "batch": "a",
+      "candidateId": "candidate-8",
+      "title": "肘上接币",
+      "decision": "revise",
+      "fingerprint": "9b47fdc6b3d31f1c6461e49e64eda63ef95abf4f8c6118434b1f5b4f7d5d1002",
+      "score": 76.25,
+      "reason": "原位坐，一道完整动手题。先把币放稳在抬起的肘上，放低手肘并同侧接币，五秒内接住过关，落桌、借另一手或超时就是挑战者输。单人无平局。找币、说明肘位并摆稳到判定约 15–23 秒。和手背翻接铅笔同属同侧自放物后接住，抬肘而非翻掌是有意义的近似变体。",
+      "scores": {
+        "rules": 3,
+        "start": 3,
+        "feedback": 4,
+        "pace": 3,
+        "distinction": 2
+      },
+      "flags": [],
+      "revisionNote": "明确硬币落桌即结束一轮，开局前可由同桌帮放币。",
+      "evidence": {
+        "publisher": "Jessie H. Bancroft，传统游戏手册",
+        "url": "https://www.cyberlibrary.org/en/books/games-for-the-playground-home-school-and-gymnasium-25660/chapters/21/",
+        "original": "Catch Penny"
+      },
+      "evaluator": "GPT-6",
+      "evaluationRunId": "/root/wheel_web_judge_a"
+    },
+    {
+      "batch": "a",
+      "candidateId": "candidate-9",
+      "title": "弹卡留币",
+      "decision": "reject",
+      "fingerprint": "bfb8a75ba330fda61745affb4db77350b28774ff5b13d342231a3a780c1d0d2f",
+      "score": 78.75,
+      "reason": "原位坐，一道完整动手题。食指托硬卡、卡上对齐硬币，横弹一次并让币留在指尖一秒过关；币掉下、改用掌接或五秒未弹就是挑战者输。单人无平局。从找币和卡、摆对齐到判定约 16–24 秒。与 DG153 抽纸留杯都是快速横移承载层使其上物体留在原位，再按是否失稳判负；建议保留 DG153。",
+      "scores": {
+        "rules": 4,
+        "start": 3,
+        "feedback": 4,
+        "pace": 3,
+        "distinction": 1
+      },
+      "flags": [
+        "duplicate"
+      ],
+      "evidence": {
+        "publisher": "Jessie H. Bancroft，传统游戏手册",
+        "url": "https://www.cyberlibrary.org/en/books/games-for-the-playground-home-school-and-gymnasium-25660/chapters/21/",
+        "original": "Coin and Card Snap"
+      },
+      "evaluator": "GPT-6",
+      "evaluationRunId": "/root/wheel_web_judge_a"
+    },
+    {
+      "batch": "a",
+      "candidateId": "candidate-10",
+      "title": "跟杯找豆",
+      "decision": "revise",
+      "fingerprint": "6ff5132815edc6109793b445912af2b021e1a33a210516a172ed2fb2d68615fa",
+      "score": 85,
+      "reason": "两人原位坐，一道完整跟踪题，换杯是玩家动作，无须主持人编题。藏豆后五秒内相邻交换两次，再用三秒指杯；猜中或换杯违规由换杯方输，猜错或猜超时由挑战者输，无平局。备三个不透明杯和豆、讲明角色并判到输家约 20–29 秒。对手实物位移与追踪结合，区别于 DG128 的语言顺序回忆。",
+      "scores": {
+        "rules": 4,
+        "start": 2,
+        "feedback": 4,
+        "pace": 3,
+        "distinction": 4
+      },
+      "flags": [],
+      "revisionNote": "写明允许连续交换同一杯对两次，换杯方违规时直接亮杯结算。",
+      "evidence": {
+        "publisher": "Greenlight",
+        "url": "https://greenlight.com/learning-center/parenting-and-family/minute-to-win-it-games-for-kids",
+        "original": "Cup shuffle"
+      },
+      "evaluator": "GPT-6",
+      "evaluationRunId": "/root/wheel_web_judge_a"
+    },
+    {
+      "batch": "a",
+      "candidateId": "candidate-11",
+      "title": "双色分拣",
+      "decision": "revise",
+      "fingerprint": "6044cedd86709c95267f07b49c246abe2a48a6994ba5bd9304fe260fed0dfb23",
+      "score": 78.75,
+      "reason": "原位坐，一道完整动手题。先备三红三蓝瓶盖并划出左右空区，六秒内单手逐枚将两种颜色分到正确侧过关；时限到有混放或借手就是挑战者输。单人无平局。从整理六盖、划区到判定约 17–26 秒。颜色提示对应真实分拣与单侧动作限制，与听说词归位不同。",
+      "scores": {
+        "rules": 3,
+        "start": 2,
+        "feedback": 4,
+        "pace": 3,
+        "distinction": 4
+      },
+      "flags": [],
+      "revisionNote": "说明截止前能否把错放的盖逐枚放回正确区域；用桌中线区分左右。",
+      "evidence": {
+        "publisher": "Greenlight",
+        "url": "https://greenlight.com/learning-center/parenting-and-family/minute-to-win-it-games-for-kids",
+        "original": "Color sort"
+      },
+      "evaluator": "GPT-6",
+      "evaluationRunId": "/root/wheel_web_judge_a"
+    },
+    {
+      "batch": "a",
+      "candidateId": "candidate-12",
+      "title": "空中落币",
+      "decision": "reject",
+      "fingerprint": "3b7159311fdd334ee0f3203079f479da51c64c96e2862f40cc7f8e85c02c2211",
+      "score": 68.75,
+      "reason": "原位坐，一道完整动手题。两指在瓶口上方竖持币，一次直落入才过关，掉外、降低出手高度或五秒超时就是挑战者输。单人无平局。试配币和广口瓶、讲解至裁定约 20–30 秒。约一掌的下限、哪一刻判主动下送没有标尺或示意。与 DG151 都挑战小口命中，竖持窄缝对准和垂直下落有实质区别。",
+      "scores": {
+        "rules": 2,
+        "start": 2,
+        "feedback": 4,
+        "pace": 3,
+        "distinction": 3
+      },
+      "flags": [
+        "host_judgment"
+      ],
+      "revisionNote": "选定一组能通过的瓶币，画瓶口中心与固定出手线；以线下放手判违规。",
+      "evidence": {
+        "publisher": "Greenlight",
+        "url": "https://greenlight.com/learning-center/parenting-and-family/minute-to-win-it-games-for-kids",
+        "original": "Coin drop"
+      },
+      "evaluator": "GPT-6",
+      "evaluationRunId": "/root/wheel_web_judge_a"
+    },
+    {
+      "batch": "a",
+      "candidateId": "candidate-13",
+      "title": "半瓶翻立",
+      "decision": "review",
+      "fingerprint": "3f248216731f7852da962d986e83f9981515206e69681f27fa24ba35e6d5a3fd",
+      "score": 81.25,
+      "reason": "原位坐，一道完整动手题。将拧紧的四分之一水塑料瓶捏颈低抛，至少翻半圈，底朝下站稳一秒即过关；落桌失稳、落到桌外、扶瓶或五秒未抛就是挑战者输。单人无平局。现备水瓶、说明到判定约 18–27 秒。与桌边翻杯都求翻后站稳，捏颈半转与借桌沿拨杯不同。",
+      "scores": {
+        "rules": 4,
+        "start": 2,
+        "feedback": 4,
+        "pace": 3,
+        "distinction": 3
+      },
+      "flags": [],
+      "evidence": {
+        "publisher": "Print & Party Games",
+        "url": "https://printandpartygames.com/games/minute-to-win-it/",
+        "original": "瓶翻"
+      },
+      "evaluator": "GPT-6",
+      "evaluationRunId": "/root/wheel_web_judge_a"
+    },
+    {
+      "batch": "a",
+      "candidateId": "candidate-14",
+      "title": "筷子架桥",
+      "decision": "review",
+      "fingerprint": "5ca99fb8b4c3b2023415964bf3ddc2d3c4e0c23fef20df1afed010e567f31e9d",
+      "score": 81.25,
+      "reason": "原位坐，一道完整动手题。空杯倒扣，每次横搭一根筷子，八秒内三根都离手不触桌且稳一秒才过关；倒杯、落筷或超时就是挑战者输。单人无平局。从取杯和筷、摆位到结算约 16–25 秒。和纸片隔罐塔及其他叠放题同属平衡，窄落点并排架三长物的动作可区分。",
+      "scores": {
+        "rules": 4,
+        "start": 2,
+        "feedback": 4,
+        "pace": 3,
+        "distinction": 3
+      },
+      "flags": [],
+      "evidence": {
+        "publisher": "英国 Scouts",
+        "url": "https://www.scouts.org.uk/activities/play-minute-to-win-it/",
+        "original": "Lolly stick balance"
+      },
+      "evaluator": "GPT-6",
+      "evaluationRunId": "/root/wheel_web_judge_a"
+    },
+    {
+      "batch": "a",
+      "candidateId": "candidate-15",
+      "title": "异色杯循环",
+      "decision": "reject",
+      "fingerprint": "2b0aa4f8330b7ef75ce9c7b49ec38cd7ce825efd79ee0bcaef2cb3bb2a02bdc8",
+      "score": 68.75,
+      "reason": "原位坐，一道完整动手题。倒扣六杯，一手托，一手反复顶摘底套；十秒内异色杯到顶并放回桌上才过关，违规、倒杯或超时就是挑战者输。单人无平局。六杯备齐时，从确定异色初始位置、示范到结算约 22–30 秒。倒扣状态下最上杯取下后怎样从下方套回、一手怎样托住又留出入口须演示，尚无示意图。核心是循环换位，与 DG154 的搭塔近似但动作不同。",
+      "scores": {
+        "rules": 2,
+        "start": 2,
+        "feedback": 4,
+        "pace": 3,
+        "distinction": 3
+      },
+      "flags": [
+        "host_judgment"
+      ],
+      "revisionNote": "补一组侧视连拍，标出开口方向、第一只被移的杯、握堆手和套回时的手位。",
+      "evidence": {
+        "publisher": "Manitowoc Public School District",
+        "url": "https://www.manitowocpublicschools.org/common/pages/DisplayFile.aspx?itemId=892170",
+        "original": "Movin on Up"
+      },
+      "evaluator": "GPT-6",
+      "evaluationRunId": "/root/wheel_web_judge_a"
+    },
+    {
+      "batch": "a",
+      "candidateId": "candidate-16",
+      "title": "纸片隔罐塔",
+      "decision": "review",
+      "fingerprint": "e02c2304292423019def3a6702edefc5ac8f0a069197f15bbc0867eccadd3ad2",
+      "score": 77.5,
+      "reason": "原位坐，一道完整动手题。两个同规格空罐先直立，给底罐加硬纸片再放上罐，六秒内离手后站稳一秒即过关；倒罐或超时就是挑战者输。单人无平局。取两罐和硬卡、摆设和讲规则到裁定约 15–25 秒。和 DG154、单手叠币同是限时垒塔，夹纸令上罐获得平整放置面，增加的操作有限。",
+      "scores": {
+        "rules": 4,
+        "start": 2,
+        "feedback": 4,
+        "pace": 3,
+        "distinction": 2
+      },
+      "flags": [],
+      "evidence": {
+        "publisher": "Sketty Scout Group",
+        "url": "https://www.skettyscoutgroup.org.uk/wp-content/uploads/minute-to-win-it-finished.pdf",
+        "original": "Can stacker"
+      },
+      "evaluator": "GPT-6",
+      "evaluationRunId": "/root/wheel_web_judge_a"
+    },
+    {
+      "batch": "a",
+      "candidateId": "candidate-17",
+      "title": "纸飞机落区",
+      "decision": "reject",
+      "fingerprint": "0c6737adecce1d01bc8b48658be21775d58dcd4cf6484557bb6ceb7b11848460",
+      "score": 63.75,
+      "reason": "原位坐，一道完整动手题。一投纸飞机，停稳时至少一半机身压上 A4 才过关，未中或五秒未投就是挑战者输。单人无平局。若纸飞机未备，临时折机、放跑道、说明和判半身约 31–43 秒。机翼算不算机身和半身按长度还是面积需临场裁定。飞行终点与 DG151 直接抛纸团入杯近似，飞行体和终态覆盖给出不同操作。",
+      "scores": {
+        "rules": 2,
+        "start": 2,
+        "feedback": 4,
+        "pace": 2,
+        "distinction": 3
+      },
+      "flags": [
+        "host_judgment"
+      ],
+      "revisionNote": "画机头至机尾中点标线，以该标线是否覆盖跑道判定，统一跑道相对桌边的两掌距离，提前折好一架。",
+      "evidence": {
+        "publisher": "Tally & Table",
+        "url": "https://tallyandtable.com/60-second-party-games/",
+        "original": "Paper plane runway"
+      },
+      "evaluator": "GPT-6",
+      "evaluationRunId": "/root/wheel_web_judge_a"
+    },
+    {
+      "batch": "a",
+      "candidateId": "candidate-18",
+      "title": "双牌立棚",
+      "decision": "revise",
+      "fingerprint": "3d40e9e56d2c6d1e1c40dc4b5a27cbe1513ccda1d64923fd574516d1616928cb",
+      "score": 90,
+      "reason": "原位坐，一道完整动手题。双手各拿一牌，上缘互靠下缘分开，六秒内离手并保持一秒过关；倒下或超时就是挑战者输。单人无平局。扑克牌在旁约 15–21 秒完成备牌、读规则和结算。两牌须成角并互相支撑，与现有单件竖立、逐层堆塔区分明显。",
+      "scores": {
+        "rules": 4,
+        "start": 3,
+        "feedback": 4,
+        "pace": 3,
+        "distinction": 4
+      },
+      "flags": [],
+      "revisionNote": "明确同一桌整轮统一是否垫一张纸，纸垫可在读题前设好。",
+      "evidence": {
+        "publisher": "Tally & Table",
+        "url": "https://tallyandtable.com/60-second-party-games/",
+        "original": "Card house"
+      },
+      "evaluator": "GPT-6",
+      "evaluationRunId": "/root/wheel_web_judge_a"
+    },
+    {
+      "batch": "b",
+      "candidateId": "candidate-1",
+      "title": "指向撞脸",
+      "decision": "revise",
+      "fingerprint": "9a5ddb4ca402fad2a63ee9b1b3dfef4aa42e6c67f41a5306dbe26b81c46fe0c4",
+      "score": 90,
+      "reason": "原位，无道具，无问答题，固定左右两种动作。数到三同时指和转，同向转头者输，反向指手者输，单方抢拍或不动即输。正常动作无平局，双方一起违规未定义。含定左右和试指约 10–15 秒。与反向口令的按指令反做不同，两人都秘密选方向。",
+      "scores": {
+        "rules": 3,
+        "start": 4,
+        "feedback": 4,
+        "pace": 4,
+        "distinction": 3
+      },
+      "flags": [],
+      "revisionNote": "写明指手也只能朝转头者的左或右指，两人同时违规时都输。",
+      "evidence": {
+        "publisher": "The Games Handbook",
+        "url": "https://www.thegameshandbook.com/game/cham-cham-cham/",
+        "original": "Cham Cham Cham"
+      },
+      "evaluator": "gpt-6",
+      "evaluationRunId": "/root/wheel_web_judge_b"
+    },
+    {
+      "batch": "b",
+      "candidateId": "candidate-3",
+      "title": "指头拆数",
+      "decision": "revise",
+      "fingerprint": "7a151762f3aa1fc1e1b1ef85aad28c50865f2d1098c2f885bb8e32bc1a5e30a5",
+      "score": 90,
+      "reason": "原位无道具，有四道完整固定口令，各自对应唯一手势。裁判只选现成口令，挑战者同时重分五根手指。两秒正确过关，错、分开变或超时则挑战者输，无平局。含说明和验手势约 10–15 秒。与 DG141 的双人拼数不同，核心是一人对指定左右分配做单次切换。",
+      "scores": {
+        "rules": 3,
+        "start": 4,
+        "feedback": 4,
+        "pace": 4,
+        "distinction": 3
+      },
+      "flags": [],
+      "revisionNote": "补一句双手近乎同时亮出即可，两手明显分先后才判失败，避免按毫秒争执。",
+      "evidence": {
+        "publisher": "Eventful Singapore",
+        "url": "https://www.eventful-sg.com/blog/posts/hand-games-singapore-kids-played-zha-chopsticks-oyapeyasom",
+        "original": "Finger split"
+      },
+      "evaluator": "gpt-6",
+      "evaluationRunId": "/root/wheel_web_judge_b"
+    },
+    {
+      "batch": "b",
+      "candidateId": "candidate-5",
+      "title": "双手指奇偶",
+      "decision": "revise",
+      "fingerprint": "a307c90ce5c0dfe88e439df1b7a6ea1ec0b1722a3fc41f8b58c6fec968b26650",
+      "score": 92.5,
+      "reason": "两人原位，无问答题。分奇偶后只同时伸一或两指，总数直接让奇或偶一方输，迟出和错指出局，正常无平局。含分边和说明约 8–15 秒。接近 DG036 的双人同出手指与 DG043 的总数奇偶判定，但双方可以通过出指改变结果。",
+      "scores": {
+        "rules": 4,
+        "start": 4,
+        "feedback": 4,
+        "pace": 4,
+        "distinction": 2
+      },
+      "flags": [],
+      "revisionNote": "标题改成「一手猜奇偶」，以免被理解成每人伸两只手。",
+      "evidence": {
+        "publisher": "IAHGS 手势游戏数据库",
+        "url": "https://rpsdb.iahgs.org/",
+        "original": "Odds and Evens"
+      },
+      "evaluator": "gpt-6",
+      "evaluationRunId": "/root/wheel_web_judge_b"
+    },
+    {
+      "batch": "b",
+      "candidateId": "candidate-6",
+      "title": "变招追同拳",
+      "decision": "revise",
+      "fingerprint": "4c16de66555baba4a193bac0af507e6b0f67fee397c7f39c3f7328ed8522999e",
+      "score": 85,
+      "reason": "原位无道具，无问答题。用一把猜拳确定先攻，首把平由主持人按既定规则指定。之后同手势时非进攻者输，不同则本把赢家接攻，三把都不同平局。含解释攻守和各轮确认约 16–25 秒。基于 DG037 的猜拳动作，保留了独特的抢攻权及同手势结算。",
+      "scores": {
+        "rules": 3,
+        "start": 4,
+        "feedback": 4,
+        "pace": 3,
+        "distinction": 3
+      },
+      "flags": [],
+      "revisionNote": "选人时同时定好首攻平局默认谁进攻，减少中断。",
+      "evidence": {
+        "publisher": "Settle it",
+        "url": "https://rockpaperscissors.one/rules/muk-jji-ppa",
+        "original": "Muk-jji-ppa"
+      },
+      "evaluator": "gpt-6",
+      "evaluationRunId": "/root/wheel_web_judge_b"
+    },
+    {
+      "batch": "b",
+      "candidateId": "candidate-7",
+      "title": "空格连三",
+      "decision": "review",
+      "fingerprint": "3832dc6fa442f9f7e775f8ac59c88ea3c2015015a6dfec1a6b89a5c7669eabe2",
+      "score": 81.25,
+      "reason": "原位用纸笔，无问答题。画格定 X 后轮流落笔，成线或有人写占用格、超时时结算，填满无连线则平局。含画格与说明约 31–43 秒，熟悉规则且提前备格可更短。DG138 只共享九宫格名词，实际是交替落笔的井字棋。",
+      "scores": {
+        "rules": 4,
+        "start": 3,
+        "feedback": 4,
+        "pace": 2,
+        "distinction": 3
+      },
+      "flags": [],
+      "evidence": {
+        "publisher": "南澳大利亚州教育部",
+        "url": "https://www.education.sa.gov.au/our-learning-sa/learning-home-activities/mathematics/pencil-and-paper-games",
+        "original": "Tic Tac Toe"
+      },
+      "evaluator": "gpt-6",
+      "evaluationRunId": "/root/wheel_web_judge_b"
+    },
+    {
+      "batch": "b",
+      "candidateId": "candidate-8",
+      "title": "最后一根归谁",
+      "decision": "reject",
+      "fingerprint": "f60b2960f953a9e95e9c5049fcd356e2ff09d56f8f4809f892c8467c736a7daf",
+      "score": 68.75,
+      "reason": "原位，无问答题。需找或撕五根纸条再轮流取一至两根，拿最后一根、取空、超数或超时输，无平局。含凑道具和说明通常约 18–30 秒。两人都面向牌面时先手无法唯一确定且是实质优势。与 DG106 的预判归属不同，本卡可通过每步选择控制末根。",
+      "scores": {
+        "rules": 2,
+        "start": 2,
+        "feedback": 4,
+        "pace": 3,
+        "distinction": 3
+      },
+      "flags": [
+        "host_judgment"
+      ],
+      "revisionNote": "定为抽中轮盘者先手，另一位为其顺时针邻座。明示纸条可用任意五枚等价小物。",
+      "evidence": {
+        "publisher": "International Day of Mathematics",
+        "url": "https://static.idm314.org/resources/activities/idm-2024-games-en.pdf",
+        "original": "一堆取物"
+      },
+      "evaluator": "gpt-6",
+      "evaluationRunId": "/root/wheel_web_judge_b"
+    },
+    {
+      "batch": "b",
+      "candidateId": "candidate-9",
+      "title": "纸球擦边",
+      "decision": "revise",
+      "fingerprint": "c3c478d1986ea5644a22e410d49bb8d6ba16d4a0ae007dac2d92900de1a6a5d6",
+      "score": 75,
+      "reason": "原位，无问答题。折厚三角纸片，摆在距对侧桌边两掌处，再一次弹出；最终停住且部分悬空过关，全在桌上、掉落或超时则挑战者输，无平局。折摆和找视角合计约 19–30 秒。与推币贴边同属桌边滑行，但本卡要求纸片悬出且单人定标。",
+      "scores": {
+        "rules": 3,
+        "start": 2,
+        "feedback": 4,
+        "pace": 3,
+        "distinction": 3
+      },
+      "flags": [],
+      "revisionNote": "明确从起点朝对侧桌边弹，名称改成「纸三角擦边」，并示意折完形状以减少准备时间。",
+      "evidence": {
+        "publisher": "Camp Painted Turtle",
+        "url": "https://www.thepaintedturtle.org/sites/main/files/file-attachments/paper_football_-_4.16.20_0.pdf",
+        "original": "桌面纸足球"
+      },
+      "evaluator": "gpt-6",
+      "evaluationRunId": "/root/wheel_web_judge_b"
+    },
+    {
+      "batch": "b",
+      "candidateId": "candidate-10",
+      "title": "纸蛙一跳",
+      "decision": "reject",
+      "fingerprint": "1cc1eb4b7e10187bb8a4e2ed6a437990b1b21437dce9049a8aaac69ff1302a44",
+      "score": 63.75,
+      "reason": "原位，无问答题。已有弹跳纸蛙时摆线后按尾一次就能玩，整只落在笔线另一侧且留桌过关，压线、不越线、落桌或逾时输，无平局。纸蛙是必备的专门折件，卡上没有折法，未预备时通常超过 45 秒，玩家没学过则无法就地开玩。压尾使折纸腾跃与现池推弹不同。",
+      "scores": {
+        "rules": 3,
+        "start": 1,
+        "feedback": 4,
+        "pace": 1,
+        "distinction": 4
+      },
+      "flags": [
+        "game_slow_round"
+      ],
+      "revisionNote": "补折法和成品图，并确保抽到时桌上已有纸蛙；或者把核心动作改成用普通易得道具完成。",
+      "evidence": {
+        "publisher": "The Salvation Army 青少年活动指南",
+        "url": "https://www.salvationarmy.org.uk/sites/default/files/resources/2021-04/Social%20Distancing%20Games%20for%20Children%20and%20Youth%20Online_final.pdf",
+        "original": "Jumping Frog"
+      },
+      "evaluator": "gpt-6",
+      "evaluationRunId": "/root/wheel_web_judge_b"
+    },
+    {
+      "batch": "b",
+      "candidateId": "candidate-12",
+      "title": "抢叫同牌",
+      "decision": "reject",
+      "fingerprint": "18f894febbb270caf1332289a651654de656f7eab2b7b652d5b77f641b13a0ec",
+      "score": 65,
+      "reason": "原位，无问答题。需要从牌中找两组 2、4、6 并分开洗好，逐张同时揭；同点最先喊对者令对方输，误喊者输，同喊正确均过关，三次无同点平局。含找六张、分堆、说明和三轮约 31–42 秒。判定真同时仍有少量争议。相比 DG078，多一层两张牌点数比较和双方争先。",
+      "scores": {
+        "rules": 3,
+        "start": 2,
+        "feedback": 3,
+        "pace": 2,
+        "distinction": 3
+      },
+      "flags": [],
+      "revisionNote": "对抢喊无法辨先后统一按同时过关处理；示意将六张牌同上桌道具预备。",
+      "evidence": {
+        "publisher": "Bicycle Cards",
+        "url": "https://bicyclecards.com/how-to-play/snap/",
+        "original": "Snap"
+      },
+      "evaluator": "gpt-6",
+      "evaluationRunId": "/root/wheel_web_judge_b"
+    },
+    {
+      "batch": "b",
+      "candidateId": "candidate-13",
+      "title": "翻到 J 才拍",
+      "decision": "reject",
+      "fingerprint": "3f150df4c4d193c626efb48c5fa4a34b03f74248c940405faca160c8ae5a601a",
+      "score": 65,
+      "reason": "原位，无问答题。从牌中取一张 J 和三张非 J 洗好，逐张翻，挑战者只在见 J 后一秒内拍桌过关，抢拍、误拍和迟拍均输，无平局。含选牌洗牌和说明约 16–25 秒。标题摘要说三秒，正文四张约一秒一翻再加末张反应，首张何时翻决定是否冲突。DG078 同样是执行指定刺激的拍击反应。",
+      "scores": {
+        "rules": 2,
+        "start": 2,
+        "feedback": 4,
+        "pace": 3,
+        "distinction": 2
+      },
+      "flags": [
+        "host_judgment"
+      ],
+      "revisionNote": "把摘要改为「连续翻四张牌，看到 J 才拍」，固定开始即翻第一张，每张间隔一秒，末张照样给一秒反应。",
+      "evidence": {
+        "publisher": "Pagat",
+        "url": "https://www.pagat.com/war/slapjack.html",
+        "original": "Slapjack"
+      },
+      "evaluator": "gpt-6",
+      "evaluationRunId": "/root/wheel_web_judge_b"
+    },
+    {
+      "batch": "b",
+      "candidateId": "candidate-14",
+      "title": "推币贴边",
+      "decision": "reject",
+      "fingerprint": "820ab3561bf6d1c0304ba1fc9ed9a754f32aed0278143190027f1c5a3d3d0ad6",
+      "score": 58.75,
+      "reason": "原位，无问答题。要定同一起点、找两枚等值币和标记纸片，依次推币并移走先手币。留桌则更远者输，肉眼分不出平局，掉币或不推者输；两人都掉、都超时及纸片对应币哪一端均待定。含测起点、两次推和量差约 26–38 秒。与 DG152 的旋转持续时间不同，和纸球擦边共享桌边滑行。",
+      "scores": {
+        "rules": 2,
+        "start": 2,
+        "feedback": 3,
+        "pace": 2,
+        "distinction": 3
+      },
+      "flags": [
+        "host_judgment"
+      ],
+      "revisionNote": "用纸条横边对齐硬币最靠桌边处记位，写明双人均失败时两人都输，单方失败当场结算。",
+      "evidence": {
+        "publisher": "Street Games",
+        "url": "https://www.streetgames.uk/games/coin/shove-ha-penny",
+        "original": "Shove ha-penny"
+      },
+      "evaluator": "gpt-6",
+      "evaluationRunId": "/root/wheel_web_judge_b"
+    },
+    {
+      "batch": "b",
+      "candidateId": "candidate-15",
+      "title": "两格叠分",
+      "decision": "reject",
+      "fingerprint": "240603edbd0c5b47be8e64d570a44801982e916c16c2be80d00c1cd87076068d",
+      "score": 53.75,
+      "reason": "原位，无问答题。需纸笔画两格、备硬币、量起点。后币同格使先手输，另格、压线或出格使后手输，先手直接出格先手输。先手压线及后手把先币撞出格时没有唯一判定，也没限制迟迟不推。一般含设置、摆位与两推约 31–45 秒。和推币贴边共用推币动作，但有占格和碰撞策略。",
+      "scores": {
+        "rules": 2,
+        "start": 2,
+        "feedback": 2,
+        "pace": 2,
+        "distinction": 3
+      },
+      "flags": [
+        "host_judgment"
+      ],
+      "revisionNote": "用第一推后的格子锁定先手目标，两人压线或出格均在各自推动后立刻判负，并给每人五秒；或明确把撞出先手币列为命中方案。",
+      "evidence": {
+        "publisher": "Chinese Historical & Cultural Project",
+        "url": "https://chcp.org/Games",
+        "original": "Throwing the Square"
+      },
+      "evaluator": "gpt-6",
+      "evaluationRunId": "/root/wheel_web_judge_b"
+    },
+    {
+      "batch": "b",
+      "candidateId": "candidate-16",
+      "title": "弹球杯接",
+      "decision": "revise",
+      "fingerprint": "8f7070d66effec4a265191b45b9aad9a6bf13dd361770c615dbe61e0d7ced6dc",
+      "score": 75,
+      "reason": "原位，无问答题。拿空纸杯和乒乓球，桌面低弹一次，用杯接而且不弹出为过关，多弹、掉落或超时则挑战者输，无平局。道具在桌边时含清桌与说明约 16–25 秒，缺乒乓球无法立即启动。与 DG151 同是杯球，但一弹后移动杯接住，动作和失误条件不同。",
+      "scores": {
+        "rules": 3,
+        "start": 2,
+        "feedback": 4,
+        "pace": 3,
+        "distinction": 3
+      },
+      "flags": [],
+      "revisionNote": "将「空手放球」写成「持球手松开球」，明确可从离桌一掌内落下。",
+      "evidence": {
+        "publisher": "哔哩哔哩《玩转乒乓球之纸杯接球》",
+        "url": "https://www.bilibili.com/video/BV1Yf4y1U7Xb/",
+        "original": "纸杯接球"
+      },
+      "evaluator": "gpt-6",
+      "evaluationRunId": "/root/wheel_web_judge_b"
+    },
+    {
+      "batch": "b",
+      "candidateId": "candidate-17",
+      "title": "桌边片铲盖",
+      "decision": "revise",
+      "fingerprint": "57c461260e49eba338b40e43fe1f45646307ab401f4c319a8887499528ef238d",
+      "score": 77.5,
+      "reason": "原位，无问答题。找塑料盖与硬卡，盖口朝下，卡片只从盖底铲；五秒内完整抬离桌面并停一秒过关，掉落、手碰或超时挑战者输，无平局。顺手有材料约 16–26 秒。「参考铲盖动作」没有随附图或演示，卡片入盖的角度、是否允许先把盖推到桌沿不明确。与其他桌面道具挑战的动作不同。",
+      "scores": {
+        "rules": 2,
+        "start": 3,
+        "feedback": 4,
+        "pace": 3,
+        "distinction": 4
+      },
+      "flags": [
+        "host_judgment"
+      ],
+      "revisionNote": "加一张侧面示意，标明盖口朝下、卡缘贴桌切入，盖须从原起点直接铲起；写明允许重试与否。",
+      "evidence": {
+        "publisher": "哔哩哔哩 · 爆笑办公室Officia 合集",
+        "url": "https://www.bilibili.com/list/628968902/?bvid=BV1iaqwBfEoz&oid=115847817334779",
+        "original": "铲瓶盖挑战"
+      },
+      "evaluator": "gpt-6",
+      "evaluationRunId": "/root/wheel_web_judge_b"
+    },
+    {
+      "batch": "b",
+      "candidateId": "candidate-18",
+      "title": "六五四落位",
+      "decision": "reject",
+      "fingerprint": "735c431af47ef387110a2fd38812a601d6fef88a7f27e2e652c54969ee648cf6",
+      "score": 67.5,
+      "reason": "原位，无问答题，有一条掷骰例。找三颗骰后按顺序保留指定点数并重掷剩余，保留齐过关，缺点挑战者输，无平局，掉桌该骰不计点。现场约 20–30 秒。三次或十秒哪个先到便停，以及同一掷出现 6、5、4 能否全留没有说透。与 DG042、DG044 的大小或总点竞猜不同。",
+      "scores": {
+        "rules": 2,
+        "start": 2,
+        "feedback": 3,
+        "pace": 3,
+        "distinction": 4
+      },
+      "flags": [
+        "host_judgment"
+      ],
+      "revisionNote": "写明用完三次或满十秒即停，以先到者为准；同一掷若同时出现 6、5、4，允许按顺序全部保留。",
+      "evidence": {
+        "publisher": "Tally & Table 骰子玩法",
+        "url": "https://tallyandtable.com/dice-games/",
+        "original": "Ship Captain Crew"
+      },
+      "evaluator": "gpt-6",
+      "evaluationRunId": "/root/wheel_web_judge_b"
+    },
+    {
+      "batch": "c",
+      "candidateId": "candidate-2",
+      "title": "弹币过杯沿",
+      "decision": "review",
+      "fingerprint": "04054ec56775b45265970d9c245dd0da95a5ab120115b7b6b23c119d53ac4f96",
+      "score": 82.5,
+      "reason": "原位坐着摆杯取两枚硬币，题卡为1个完整固定挑战。每枚轻弹桌面一次再入杯，八秒内至少一枚合规留杯即过关，否则挑战者输，无平局。约18–25秒。和DG151同属单人向杯投射，区别在指定弹桌路线及两次机会。",
+      "scores": {
+        "rules": 4,
+        "start": 3,
+        "feedback": 4,
+        "pace": 3,
+        "distinction": 2
+      },
+      "flags": [],
+      "evidence": {
+        "publisher": "Walmart Games 2024 挑战手册",
+        "url": "https://www.walmartworld.com/content/dam/wholehealth/documents/MinutetoWinItRules9.12.24.pdf",
+        "original": "Quarters"
+      },
+      "evaluator": "GPT-6",
+      "evaluationRunId": "/root/wheel_web_judge_c"
+    },
+    {
+      "batch": "c",
+      "candidateId": "candidate-3",
+      "title": "两杯翻盖",
+      "decision": "revise",
+      "fingerprint": "1119dfbb503154ccb18b40a3edc870177b45337d5bb8b0bc8dc4da6ebb62d128",
+      "score": 73.75,
+      "reason": "原位坐着摆两杯及一张硬卡，题卡有1个任务，但简介写匙柄，步骤写手指，卡面无法确定合法出手。按详细步骤一次向上拨，纸片没架到第二杯口或五秒没拨则挑战者输，无平局。约20–28秒。",
+      "scores": {
+        "rules": 2,
+        "start": 3,
+        "feedback": 4,
+        "pace": 3,
+        "distinction": 3
+      },
+      "flags": [
+        "host_judgment"
+      ],
+      "revisionNote": "统一为食指从露出杯边的一侧自下向上拨一次，注明两杯摆在左、右，附一张侧视图标出杯口、纸片伸出的位置与出手箭头。",
+      "evidence": {
+        "publisher": "Sketty Scout Group",
+        "url": "https://www.skettyscoutgroup.org.uk/wp-content/uploads/minute-to-win-it-finished.pdf",
+        "original": "Coffee topper"
+      },
+      "evaluator": "GPT-6",
+      "evaluationRunId": "/root/wheel_web_judge_c"
+    },
+    {
+      "batch": "c",
+      "candidateId": "candidate-4",
+      "title": "双球分杯",
+      "decision": "review",
+      "fingerprint": "f6a41dffdd534696ffc8a130cbd93b5473aa803f4f65b16f298d104d260ff313",
+      "score": 82.5,
+      "reason": "原位坐着摆两杯取两颗球，题卡为1个完整固定挑战。左右手同时各放一球，各弹桌一次并进同侧杯，两球都留杯才过关，犯规或五秒不放球则挑战者输，无平局。约20–27秒。与弹币过杯沿、DG151有明显投杯相似性，双手同步和分别命中提供新动作约束。",
+      "scores": {
+        "rules": 4,
+        "start": 3,
+        "feedback": 4,
+        "pace": 3,
+        "distinction": 2
+      },
+      "flags": [],
+      "evidence": {
+        "publisher": "Sketty Scout Group",
+        "url": "https://www.skettyscoutgroup.org.uk/wp-content/uploads/minute-to-win-it-finished.pdf",
+        "original": "Double Trouble"
+      },
+      "evaluator": "GPT-6",
+      "evaluationRunId": "/root/wheel_web_judge_c"
+    },
+    {
+      "batch": "c",
+      "candidateId": "candidate-5",
+      "title": "水中沉币",
+      "decision": "revise",
+      "fingerprint": "6dc9f2d93ca821f68d8167f18a242ac8b2fce4caec39d5c21ece967820ccc841",
+      "score": 70,
+      "reason": "原位坐着，备透明浅盒、少量水、靶杯和币，题卡为1个完整固定挑战。按规定高度松手一次，硬币沉在靶杯中即过关，投偏或五秒未投时挑战者输，无平局。含注水、沉杯稳定约35–43秒。与DG151相比，水下沉币改变了运动路径和目标布置。",
+      "scores": {
+        "rules": 3,
+        "start": 2,
+        "feedback": 4,
+        "pace": 2,
+        "distinction": 3
+      },
+      "flags": [],
+      "revisionNote": "把释放点固定为靶杯侧上方一指，并画出侧视示意，使发币位置一致，避免直接对正杯口直落。",
+      "evidence": {
+        "publisher": "Sketty Scout Group",
+        "url": "https://www.skettyscoutgroup.org.uk/wp-content/uploads/minute-to-win-it-finished.pdf",
+        "original": "Drop Sink and Clink"
+      },
+      "evaluator": "GPT-6",
+      "evaluationRunId": "/root/wheel_web_judge_c"
+    },
+    {
+      "batch": "c",
+      "candidateId": "candidate-6",
+      "title": "滚停粘线",
+      "decision": "revise",
+      "fingerprint": "0c71f6760f846631f19f0008d2ee607401f1cd9dce8a60d9ee92fdea63edef23",
+      "score": 73.75,
+      "reason": "原位坐着贴双面胶、摆纸质起点，题卡有1个固定挑战。玩家沿桌滚出球，触胶停一秒即过关，滚过或五秒没推出则挑战者输，无平局。约22–29秒。现稿的“偏离”缺少可见边界，也没明确初推后手能否再碰球，主判断有争议。",
+      "scores": {
+        "rules": 2,
+        "start": 3,
+        "feedback": 4,
+        "pace": 3,
+        "distinction": 3
+      },
+      "flags": [
+        "host_judgment"
+      ],
+      "revisionNote": "写明球只能从起线用一根手指推一次，推出后碰球即输。把偏离改成球从胶条任一端通过或离开桌面，标出起线、胶线与滚动方向。",
+      "evidence": {
+        "publisher": "Sketty Scout Group",
+        "url": "https://www.skettyscoutgroup.org.uk/wp-content/uploads/minute-to-win-it-finished.pdf",
+        "original": "Sticky Balls"
+      },
+      "evaluator": "GPT-6",
+      "evaluationRunId": "/root/wheel_web_judge_c"
+    },
+    {
+      "batch": "c",
+      "candidateId": "candidate-10",
+      "title": "三片拼图",
+      "decision": "reject",
+      "fingerprint": "a8bd69175f46d936a131a507deea77dcd39af48b339f77bf85b8da779f6a97f4",
+      "score": 67.5,
+      "reason": "原位坐着，现场择有图卡片、竖切并打乱，题卡有1个需备实物的图案复原任务。六秒内拼回原图则过关，漏片、反拼、超时由挑战者输，无平局。含裁片约34–42秒。竖切三片只有两道切缝，要求核对“三个断口”不明确；画图猜词和口头排序均与拼合图案有别。",
+      "scores": {
+        "rules": 2,
+        "start": 2,
+        "feedback": 4,
+        "pace": 2,
+        "distinction": 4
+      },
+      "flags": [
+        "host_judgment"
+      ],
+      "revisionNote": "改成“两道切缝都对齐，图案连贯”，附一张选定的三片卡和原图，规定可接受的缝隙，主持人可提前备卡。",
+      "evidence": {
+        "publisher": "Greenlight",
+        "url": "https://greenlight.com/learning-center/parenting-and-family/minute-to-win-it-games-for-kids",
+        "original": "Cereal box puzzle"
+      },
+      "evaluator": "GPT-6",
+      "evaluationRunId": "/root/wheel_web_judge_c"
+    },
+    {
+      "batch": "c",
+      "candidateId": "candidate-11",
+      "title": "气推套杯",
+      "decision": "revise",
+      "fingerprint": "6da49ff2caa5b823b8b3cae9beb4b27fff1f0a92b90a23860a560919a2c86ea3",
+      "score": 77.5,
+      "reason": "原位坐着排两只同尺寸纸杯，题卡有1个固定挑战。挑战者用气移动远杯并套进固定杯，未套入或超时由挑战者输，无平局，约22–29秒。但远杯底已正对固定杯口，要求同从远杯底端吹，方向会混淆，翻滚出路线也未画界。",
+      "scores": {
+        "rules": 2,
+        "start": 3,
+        "feedback": 4,
+        "pace": 3,
+        "distinction": 4
+      },
+      "flags": [
+        "host_judgment"
+      ],
+      "revisionNote": "加俯视图，标出吹气者、可动杯口、可动杯底、固定杯口及箭头；将文字统一为从可动杯口一侧朝固定杯方向吹，改为六秒内两杯套入一指深即过关。",
+      "evidence": {
+        "publisher": "Greenlight",
+        "url": "https://greenlight.com/learning-center/parenting-and-family/minute-to-win-it-games-for-kids",
+        "original": "Cup blow tower"
+      },
+      "evaluator": "GPT-6",
+      "evaluationRunId": "/root/wheel_web_judge_c"
+    },
+    {
+      "batch": "c",
+      "candidateId": "candidate-12",
+      "title": "桌上少一件",
+      "decision": "review",
+      "fingerprint": "fd51b3067ef740f9567fbf9550459e1006ca83fdbbf9f13dda2013d106cabab8",
+      "score": 82.5,
+      "reason": "原位坐着摆五种指定物品，题卡给1个完整固定道具组，任选拿走其中一件就能直接重开，不用现场编题。挑战者观察三秒后闭眼，少一件再睁眼；三秒内一次答对则拿物者输，答错或超时则挑战者输，无平局。约22–30秒。与归档DG092、DG093接近，桌面固定物品、实际取走并报物名有区别。",
+      "scores": {
+        "rules": 4,
+        "start": 3,
+        "feedback": 4,
+        "pace": 3,
+        "distinction": 2
+      },
+      "flags": [],
+      "evidence": {
+        "publisher": "英国 Scouts · Kim's Game",
+        "url": "https://www.scouts.org.uk/activities/play-kims-game/",
+        "original": "Kim's Game"
+      },
+      "evaluator": "GPT-6",
+      "evaluationRunId": "/root/wheel_web_judge_c"
+    },
+    {
+      "batch": "c",
+      "candidateId": "candidate-13",
+      "title": "汤勺转纸球",
+      "decision": "review",
+      "fingerprint": "5375aeff631b3bab206b2f6587ae860b6baa758e12cd9313d7389f54e4610e3c",
+      "score": 82.5,
+      "reason": "原位坐着备汤匙、盘、三团纸和宽口杯，题卡为1个完整固定挑战。执勺逐个把三团送到杯里，八秒后少一团或动另一手、挪杯盘即判挑战者输，无平局。含揉纸团和摆设约22–30秒。与DG155同属桌面纸团移送，换成勺运进杯，也与镊夹找钱接近。",
+      "scores": {
+        "rules": 4,
+        "start": 3,
+        "feedback": 4,
+        "pace": 3,
+        "distinction": 2
+      },
+      "flags": [],
+      "evidence": {
+        "publisher": "Print & Party Games",
+        "url": "https://printandpartygames.com/games/minute-to-win-it/",
+        "original": "Spoon Transfer"
+      },
+      "evaluator": "GPT-6",
+      "evaluationRunId": "/root/wheel_web_judge_c"
+    },
+    {
+      "batch": "c",
+      "candidateId": "candidate-14",
+      "title": "镊夹找钱",
+      "decision": "revise",
+      "fingerprint": "b92ce4f9e01bc20aff93a3e30d4c0244e172822cc341a12c7f551b7bee57d31a",
+      "score": 80,
+      "reason": "原位坐着混放硬币和回形针、拿圆头镊子及杯，题卡为1个完整固定挑战。玩家从混合物中择币并逐个夹入杯，夹错、犯规或八秒未成则挑战者输，无平局。约22–30秒。与DG155同属夹取，但筛选目标、用工具提币与落杯有区分。",
+      "scores": {
+        "rules": 3,
+        "start": 3,
+        "feedback": 4,
+        "pace": 3,
+        "distinction": 3
+      },
+      "flags": [],
+      "revisionNote": "把“拿错”定明为“任何回形针离开桌面即输”，避免和“没夹回形针入杯”出现两个不同的判罚边界。",
+      "evidence": {
+        "publisher": "英国 Scouts",
+        "url": "https://www.scouts.org.uk/activities/play-minute-to-win-it/",
+        "original": "Tic tac tweezers"
+      },
+      "evaluator": "GPT-6",
+      "evaluationRunId": "/root/wheel_web_judge_c"
+    },
+    {
+      "batch": "c",
+      "candidateId": "candidate-16",
+      "title": "四片复方",
+      "decision": "reject",
+      "fingerprint": "56259d55836dcbe23f70f47ebb5652488d9cee11303924e47ad684a0d8ec5c02",
+      "score": 51.25,
+      "reason": "原位坐着，题卡1个固定春夏秋冬排版任务。玩家将四片正面朝上复位，六秒内摆错或逾时由挑战者输，无平局。长方卡一刀十字未必切成四个方片，“边对齐”与允许小缝也缺裁判标准；含现场找卡、画线、裁切、写字、摆片约48–58秒。与三片拼图核心相同，均是限时把打乱的纸片拼回明示位置，建议保留三片拼图并修订。",
+      "scores": {
+        "rules": 2,
+        "start": 2,
+        "feedback": 4,
+        "pace": 1,
+        "distinction": 1
+      },
+      "flags": [
+        "duplicate",
+        "host_judgment",
+        "game_slow_round"
+      ],
+      "revisionNote": "若另做玩法，改为只看一次号码序列后把四张同尺寸卡按序扣放，核对顺序，以记忆取代图案复原，并改用现成卡片。",
+      "evidence": {
+        "publisher": "Collaub Games",
+        "url": "https://games.collaub.com/minute",
+        "original": "Box Puzzle"
+      },
+      "evaluator": "GPT-6",
+      "evaluationRunId": "/root/wheel_web_judge_c"
+    },
+    {
+      "batch": "c",
+      "candidateId": "candidate-17",
+      "title": "击勺弹杯",
+      "decision": "review",
+      "fingerprint": "74d4b7214fbeb865032d1167614f91f1cfab6b275979da638627e31c3d2c7a85",
+      "score": 80,
+      "reason": "原位坐着摆塑料勺与宽口纸碗，题卡为1个完整固定挑战。用手里的勺敲桌上勺柄一次，使桌上那只完整留在碗中，击空、落外或五秒不出手则挑战者输，无平局。约18–25秒。与按勺翘片同用杠杆弹起，击打工具、被弹物及落碗目标不同；也不同于DG151的手投。",
+      "scores": {
+        "rules": 3,
+        "start": 3,
+        "feedback": 4,
+        "pace": 3,
+        "distinction": 3
+      },
+      "flags": [],
+      "evidence": {
+        "publisher": "Collaub Games",
+        "url": "https://games.collaub.com/minute",
+        "original": "Spoon Jump"
+      },
+      "evaluator": "GPT-6",
+      "evaluationRunId": "/root/wheel_web_judge_c"
+    },
+    {
+      "batch": "c",
+      "candidateId": "candidate-18",
+      "title": "签端稳三豆",
+      "decision": "revise",
+      "fingerprint": "f8d4a689cdd2f24960222a60b9409054a751f4157cce60628182683f860d8070",
+      "score": 78.75,
+      "reason": "原位坐着备宽木签和三粒大豆，题卡为1个完整固定挑战。单手持悬空木签，另一手逐粒上豆，三豆同时稳住一秒过关，有豆滚落、签触桌或八秒未成则挑战者输，无平局。约20–28秒。DG144是双人保持纸巾平衡，此条是单人持签和逐颗加载。",
+      "scores": {
+        "rules": 3,
+        "start": 2,
+        "feedback": 4,
+        "pace": 3,
+        "distinction": 4
+      },
+      "flags": [],
+      "revisionNote": "把“并排”改为“沿木签长度排成一行”，并注明豆与手均离开后开始数一秒。",
+      "evidence": {
+        "publisher": "Greenlight",
+        "url": "https://greenlight.com/learning-center/parenting-and-family/minute-to-win-it-games-for-kids",
+        "original": "Jelly bean balance"
+      },
+      "evaluator": "GPT-6",
+      "evaluationRunId": "/root/wheel_web_judge_c"
+    },
+    {
+      "batch": "d",
+      "candidateId": "candidate-1",
+      "title": "纸块翻面",
+      "decision": "revise",
+      "fingerprint": "ebcc806642460e1832b97a0a6b64d2ef0aac510ae455b3f36123a57e8807a1c5",
+      "score": 73.75,
+      "reason": "可原位坐着，0 道文字题，卡上有 1 套可重复的动作。摆出两块方形折纸后从上方拍一次，目标翻面且留桌才通过，未达成或五秒没出手时挑战者输。单人尝试无平局，成功则本轮无人输。桌上已有折纸约 15–22 秒，抽到后现折通常约 30–42 秒。",
+      "scores": {
+        "rules": 3,
+        "start": 2,
+        "feedback": 4,
+        "pace": 2,
+        "distinction": 4
+      },
+      "flags": [],
+      "revisionNote": "将两块成品折纸列入预备道具，并把提示里的击打块也须留桌写进正式判定，或删掉这条提示。",
+      "evidence": {
+        "publisher": "Korea Streets 游戏手册",
+        "url": "https://koreastreets.com/games",
+        "original": "Ddakji"
+      },
+      "evaluator": "GPT-6",
+      "evaluationRunId": "/root/wheel_web_judge_d"
+    },
+    {
+      "batch": "d",
+      "candidateId": "candidate-2",
+      "title": "抽筷不碰邻",
+      "decision": "reject",
+      "fingerprint": "112d2da2e2b26a3608e93cb707d05e6393349f1f0380f6629168581daf2f7241",
+      "score": 68.75,
+      "reason": "可原位坐着，0 道文字题，1 套可重复的抽取。一手捏住被指定的筷子一端抽出，抽错、带动其他筷子或五秒超时则挑战者输。无平局，成功则本轮无人输。摆三支、讲清手势再抽约 16–24 秒。下面任一根和可判的移动幅度都未固定，出题方的叠法会大幅改变难度。和抽纸留杯同属抽取时维持其他物件稳定，但筷子交叠和选定目标有差别。",
+      "scores": {
+        "rules": 2,
+        "start": 3,
+        "feedback": 3,
+        "pace": 3,
+        "distinction": 3
+      },
+      "flags": [
+        "host_judgment"
+      ],
+      "revisionNote": "补一张俯视图固定三支筷的交点和抽取方向，指定最下面一根，并明确其余筷子只有可见偏离起始位置才算移动。",
+      "evidence": {
+        "publisher": "Boise Art Museum",
+        "url": "https://boiseartmuseum.org/wp-content/uploads/2020/05/Tiddlywinks-and-Pick-Up-Sticks.pdf",
+        "original": "Pick-up Sticks"
+      },
+      "evaluator": "GPT-6",
+      "evaluationRunId": "/root/wheel_web_judge_d"
+    },
+    {
+      "batch": "d",
+      "candidateId": "candidate-3",
+      "title": "压片跳杯",
+      "decision": "revise",
+      "fingerprint": "dbe96e22d669ee48d5ebf983c048b4a09211ebdcfa7f6dcb71d287df10e87da0",
+      "score": 72.5,
+      "reason": "可原位坐着，0 道文字题，1 套可重复的压片。按一次小片近缘，小片最终留在纸碟内才通过，没入碟或五秒未按时挑战者输。单人无平局，成功则本轮无人输。道具齐备约 20–29 秒。文字没有交代大圆片的接触角或向哪边施力，主持人须先讲清什么算一次合法压片。与一球投杯同为入容器，弹射方式有实质差别。",
+      "scores": {
+        "rules": 2,
+        "start": 2,
+        "feedback": 4,
+        "pace": 3,
+        "distinction": 4
+      },
+      "flags": [
+        "host_judgment"
+      ],
+      "revisionNote": "附一张侧视示意或短演示，显示两片相对大小、手压的边、施力方向及纸碟的位置。",
+      "evidence": {
+        "publisher": "International Federation of Tiddlywinks Associations",
+        "url": "https://www.iftwa.org/the-official-rules-of-tiddlywinks/",
+        "original": "Tiddlywinks"
+      },
+      "evaluator": "GPT-6",
+      "evaluationRunId": "/root/wheel_web_judge_d"
+    },
+    {
+      "batch": "d",
+      "candidateId": "candidate-4",
+      "title": "借盖撞进门",
+      "decision": "revise",
+      "fingerprint": "02bab8eafbfd01e947b5ce421af0cd5bf1ec6c190aee0169911545b34bf00c91",
+      "score": 72.5,
+      "reason": "可原位坐着，0 道文字题，1 套可重摆的双盖动作。只弹击打盖一次，目标过门才通过，没过、笔动或超时都由挑战者输。单人无平局，成功则本轮无人输。找齐道具、摆门、说明和出手约 22–30 秒。两笔朝向和目标从侧面绕过笔尖算不算尚需主持人确定。",
+      "scores": {
+        "rules": 2,
+        "start": 2,
+        "feedback": 4,
+        "pace": 3,
+        "distinction": 4
+      },
+      "flags": [
+        "host_judgment"
+      ],
+      "revisionNote": "补俯视图固定两支笔的笔尖为门线、两盖在门线同侧并对准门中，注明整个目标盖必须穿过门线两端之间。",
+      "evidence": {
+        "publisher": "Woodestic",
+        "url": "https://woodestic.com/game-rules/",
+        "original": "Carrom"
+      },
+      "evaluator": "GPT-6",
+      "evaluationRunId": "/root/wheel_web_judge_d"
+    },
+    {
+      "batch": "d",
+      "candidateId": "candidate-5",
+      "title": "夹在两张牌之间",
+      "decision": "revise",
+      "fingerprint": "0eaa20b7970c6bd1fd35756764cd30b3505401ec2128f6422c546f42a4ddc5dd",
+      "score": 86.25,
+      "reason": "可原位坐着，0 道预写题，牌堆可当场生成多组完整题。看两张明牌后三秒内猜暗牌是否严格居中，翻牌即时判定，猜错或超时挑战者输。边界相等归不在中间，没有平局，猜对则无人输。备好牌堆约 16–24 秒。类似猜大小的随机结果预判，双边界随明牌变化有区分。",
+      "scores": {
+        "rules": 4,
+        "start": 3,
+        "feedback": 4,
+        "pace": 3,
+        "distinction": 3
+      },
+      "flags": [],
+      "revisionNote": "若两张明牌相同或相邻，预测结果恒为不在中间。可以发到有至少一档空位时才开始计时。",
+      "evidence": {
+        "publisher": "Pagat · In Between",
+        "url": "https://www.pagat.com/banking/in-between.html",
+        "original": "In Between"
+      },
+      "evaluator": "GPT-6",
+      "evaluationRunId": "/root/wheel_web_judge_d"
+    },
+    {
+      "batch": "d",
+      "candidateId": "candidate-6",
+      "title": "抽掉孤牌",
+      "decision": "review",
+      "fingerprint": "1ac2b893dfc284a3d70661b240dc4dade3d27dc64f799b5b7cc6220cbfdf6279",
+      "score": 81.25,
+      "reason": "可原位坐着，0 道文字题，预设 1 组三张完整牌局，可洗回重复。挑战者任选翻一张，翻到 Q 或三秒未选挑战者输，翻到 5 则出题方输，无平局。找出指定牌、展示、盖住打乱、再翻约 18–28 秒。和猜大小一样受随机结果主导，但藏孤牌且必有一方输的流程独立。",
+      "scores": {
+        "rules": 4,
+        "start": 2,
+        "feedback": 4,
+        "pace": 3,
+        "distinction": 3
+      },
+      "flags": [],
+      "evidence": {
+        "publisher": "Bicycle Cards · Old Maid",
+        "url": "https://bicyclecards.com/how-to-play/old-maid/",
+        "original": "Old Maid"
+      },
+      "evaluator": "GPT-6",
+      "evaluationRunId": "/root/wheel_web_judge_d"
+    },
+    {
+      "batch": "d",
+      "candidateId": "candidate-7",
+      "title": "暗牌留大",
+      "decision": "revise",
+      "fingerprint": "fcb037a67151507bccb6404834fc95b0f076ed0cc1f0fdce95c63afc61c61e35",
+      "score": 80,
+      "reason": "可原位坐着，0 道预写题，牌堆能生成多局。双方看私牌，两秒内同时报留或换，按座次补牌再翻，低点数或超时者输，同点明确为平。牌堆去掉王后约 17–25 秒。和比大小都看末尾点数，但多一次盲换决策。双方同时超时的结果可合理理解为两人都输，卡面可再写明。",
+      "scores": {
+        "rules": 3,
+        "start": 3,
+        "feedback": 4,
+        "pace": 3,
+        "distinction": 3
+      },
+      "flags": [],
+      "revisionNote": "写明同时超时则两人都输，并把去掉大小王的提示移入准备步骤。",
+      "evidence": {
+        "publisher": "Pagat · War Group",
+        "url": "https://www.pagat.com/war/",
+        "original": "War"
+      },
+      "evaluator": "GPT-6",
+      "evaluationRunId": "/root/wheel_web_judge_d"
+    },
+    {
+      "batch": "d",
+      "candidateId": "candidate-8",
+      "title": "眨眼找发送者",
+      "decision": "reject",
+      "fingerprint": "5feb85f4fa18e9f9f8c50919b0f95d510d5e0affb5a70e81d90dc59c03f95790",
+      "score": 68.75,
+      "reason": "可原位坐着，0 道文字题，1 套可重复的信号局。主持人无声选发送者，观察者睁眼后看眨眼或接收者举手，只能指一次。指对发送者输，指错或超时观察者输，五秒未收到则发送者输，未设平局。观察者提前猜错且五秒无人举手会触发两种输法，先后不清。约 23–30 秒，标签的两人可玩和至少四人冲突。与美杜莎和听见来源共享找信号对象的要素，但有接收者与发送者两个角色。",
+      "scores": {
+        "rules": 2,
+        "start": 3,
+        "feedback": 3,
+        "pace": 3,
+        "distinction": 3
+      },
+      "flags": [
+        "host_judgment"
+      ],
+      "revisionNote": "接收者举手后才接受观察者指认，并明确十秒从睁眼还是从举手起算。五秒无人举手则直接结束。改为至少四人的标签并说明主持人是否计入。",
+      "evidence": {
+        "publisher": "Ultimate Camp Resource",
+        "url": "https://ultimatecampresource.com/camp-games/dramatic-games/wink-elimination/",
+        "original": "Wink Detective"
+      },
+      "evaluator": "GPT-6",
+      "evaluationRunId": "/root/wheel_web_judge_d"
+    },
+    {
+      "batch": "d",
+      "candidateId": "candidate-9",
+      "title": "左躲右捉",
+      "decision": "revise",
+      "fingerprint": "88d0ac740dc49543a0f3a24ee3b8cb798f224f38e99d685c375b06adcd3aec6e",
+      "score": 75,
+      "reason": "三人自然够到两侧时可原位坐着，够不到按卡面跳过。0 道文字题，有收与放 2 个可直接用的口令。收时一手缩指一手合掌，放时不动。被轻触或误动的人输，可多人共输，没人中招全员通过。讲解、摆手和口令约 18–27 秒。与反向口令及抢答拍点相近，双手同时攻防及按邻座判负有差别。",
+      "scores": {
+        "rules": 3,
+        "start": 3,
+        "feedback": 3,
+        "pace": 3,
+        "distinction": 3
+      },
+      "flags": [],
+      "revisionNote": "把标签改为至少三人，点明三人需天然围坐到能首尾相接的位置。",
+      "evidence": {
+        "publisher": "Surf Office",
+        "url": "https://www.surfoffice.com/activities/large-group-icebreakers",
+        "original": "Finger Grab"
+      },
+      "evaluator": "GPT-6",
+      "evaluationRunId": "/root/wheel_web_judge_d"
+    },
+    {
+      "batch": "d",
+      "candidateId": "candidate-10",
+      "title": "交叉手拍线",
+      "decision": "revise",
+      "fingerprint": "8c4cc542aa5885c89db0797ace7bd9b17f8920cdec24992b376c0e0fe20494af",
+      "score": 73.75,
+      "reason": "两位相邻玩家可原位坐着，0 道文字题，有 1 条完整四手顺序。按摆好的位置轮流拍四下，拍错、抢拍或过秒的人输，四下无误全员通过。没有独立平局，抢拍与漏拍同时出现时结束规则未说明。讲解、摆手和四拍约 17–25 秒。约一秒与满一秒没拍叠用，但没有统一拍点向玩家说明何时变成抢拍。和传节拍或桌上三拍的区分来自交叉手的空间顺序。",
+      "scores": {
+        "rules": 2,
+        "start": 4,
+        "feedback": 3,
+        "pace": 3,
+        "distinction": 3
+      },
+      "flags": [
+        "host_judgment"
+      ],
+      "revisionNote": "补一张从上方显示四只手和座位的摆位图，由主持人匀速说“一、二、三、四”，同一拍只许对应的手拍桌，并明确同拍犯规的人都输。",
+      "evidence": {
+        "publisher": "Online Scout Manager",
+        "url": "https://www.onlinescoutmanager.co.uk/programme.php?action=view&id=50041",
+        "original": "Hand Game"
+      },
+      "evaluator": "GPT-6",
+      "evaluationRunId": "/root/wheel_web_judge_d"
+    },
+    {
+      "batch": "d",
+      "candidateId": "candidate-11",
+      "title": "四片盒盖还原",
+      "decision": "revise",
+      "fingerprint": "f764bfc4e74924ea4a79acc9ede5c8e527b5c0977ace0801269fcd4af8f401ad",
+      "score": 73.75,
+      "reason": "可原位坐着，0 道文字题，卡上只有 1 种拼图模板，须有预制的 1 组四片图案，或按卡面现场裁。按原顺序将纸条正面朝上排齐，八秒未完成或犯规挑战者输。单人无平局，成功则本轮无人输。有裁好的四片时约 15–23 秒，盒面已拆好且材料齐备时现场剪切到出结果约 30–45 秒。拼图实体复原与已有顺序记忆玩法有差异。",
+      "scores": {
+        "rules": 3,
+        "start": 2,
+        "feedback": 4,
+        "pace": 2,
+        "distinction": 4
+      },
+      "flags": [],
+      "revisionNote": "将预切四片写入准备，挑四片都有明显连续线条的盒面，并在每片背面预标 1 到 4 供主持人核对。",
+      "evidence": {
+        "publisher": "Manitowoc Public School District",
+        "url": "https://www.manitowocpublicschools.org/common/pages/DisplayFile.aspx?itemId=892170",
+        "original": "Breakfast Scramble"
+      },
+      "evaluator": "GPT-6",
+      "evaluationRunId": "/root/wheel_web_judge_d"
+    },
+    {
+      "batch": "d",
+      "candidateId": "candidate-13",
+      "title": "三骰同点",
+      "decision": "reject",
+      "fingerprint": "8b3580bbed8e7ecaf860706c5c31e281d3a4c5a462aece8e564055d68696dfc2",
+      "score": 68.75,
+      "reason": "可原位坐着，0 道预写题，骰子生成结果。第一掷选一个已有点数，保留对应骰再重掷其余，限十秒或三掷，三颗同点才通过，其他结果挑战者输。单人无平局，成功则本轮无人输。拿三骰和空盘、说明和尝试约 20–29 秒。第二掷的新匹配骰能否拿出保留、出盘是否消耗投掷次数需要明确。与点数类游戏共享骰子，但锁定目标后逐步留骰有区分。",
+      "scores": {
+        "rules": 2,
+        "start": 2,
+        "feedback": 4,
+        "pace": 3,
+        "distinction": 3
+      },
+      "flags": [
+        "host_judgment"
+      ],
+      "revisionNote": "说明三掷含第一掷，每次新掷出目标点数的骰立即保留，出盘仍算用掉此次投掷并且该骰不得计作匹配。",
+      "evidence": {
+        "publisher": "The Official Game Rules",
+        "url": "https://officialgamerules.org/game-rules/tenzi-rules/",
+        "original": "Tenzi"
+      },
+      "evaluator": "GPT-6",
+      "evaluationRunId": "/root/wheel_web_judge_d"
+    },
+    {
+      "batch": "d",
+      "candidateId": "candidate-14",
+      "title": "掌心卷纸",
+      "decision": "revise",
+      "fingerprint": "435a27edefe2db255fd88d85423e267c89f97953c87b2c6523d1da3da9f93a93",
+      "score": 72.5,
+      "reason": "可原位坐着，0 道文字题，1 套可重复的摆纸动作。单手从近端卷到远端并拿起一秒，破纸、违规或六秒超时挑战者输。单人无平局，成功则本轮无人输。拿纸、平铺、示范到判定约 19–28 秒。可提起的卷和压成团界线不够直观，提示里不能直接抓远端也未写进规则。与抽纸留杯及折线一夹的道具或单手限制相似，连续成卷有区分。",
+      "scores": {
+        "rules": 2,
+        "start": 3,
+        "feedback": 3,
+        "pace": 3,
+        "distinction": 4
+      },
+      "flags": [
+        "host_judgment"
+      ],
+      "revisionNote": "附一张合格卷成品和第一圈动作图，写清不得碰远端及可否提起纸卷后重新抓握。",
+      "evidence": {
+        "publisher": "Sketty Scout Group",
+        "url": "https://www.skettyscoutgroup.org.uk/wp-content/uploads/minute-to-win-it-finished.pdf",
+        "original": "Roll with it"
+      },
+      "evaluator": "GPT-6",
+      "evaluationRunId": "/root/wheel_web_judge_d"
+    },
+    {
+      "batch": "d",
+      "candidateId": "candidate-15",
+      "title": "木签十字撑",
+      "decision": "revise",
+      "fingerprint": "944cdb9b86af108a527bcbf2d968f2d9b8ff1bf2f0454da1060f7062ddcf7164",
+      "score": 75,
+      "reason": "可原位坐着，0 道文字题，1 套可重复的搭架。两根木签在纸筒口先横后纵，八秒内松手并稳一秒通过，否则挑战者输。单人无平局，成功则本轮无人输。把预备道具放好后约 18–27 秒。和五秒倒杯塔、桌边竖笔同属限时架稳，十字接点及筒口平衡目标有区别。",
+      "scores": {
+        "rules": 3,
+        "start": 2,
+        "feedback": 4,
+        "pace": 3,
+        "distinction": 3
+      },
+      "flags": [],
+      "revisionNote": "把两根木签应长于筒口、十字交点应在筒口上方写进正式规则，并说明稳定的一秒计入八秒。",
+      "evidence": {
+        "publisher": "英国 Scouts",
+        "url": "https://www.scouts.org.uk/activities/play-minute-to-win-it/",
+        "original": "Lolly stick balance"
+      },
+      "evaluator": "GPT-6",
+      "evaluationRunId": "/root/wheel_web_judge_d"
+    },
+    {
+      "batch": "d",
+      "candidateId": "candidate-16",
+      "title": "四牌放勺信号",
+      "decision": "reject",
+      "fingerprint": "9bc7ac17bf73f73e7d5b31e8f30b49ad9f4f82b60bbf426fb43dc8db8bd01a58",
+      "score": 46.25,
+      "reason": "可原位坐着，0 道文字题，卡面配置 1 组六张牌，可重洗。两人同步交换一张以凑齐同点，再摸勺。详情按三张 7 触发，标题和玩法要求四张，三张手牌无法执行四张规则。按详情，抢摸者或两秒没跟上的对手输，三轮无组合平局，但及时跟摸和同一轮双方违规则没有判法，需补规则才能选人。找牌、分发、理解再换到揭晓约 32–45 秒，凑牌后触勺的复合动作与手速王有区别。",
+      "scores": {
+        "rules": 1,
+        "start": 2,
+        "feedback": 1,
+        "pace": 2,
+        "distinction": 4
+      },
+      "flags": [
+        "host_judgment",
+        "game_no_loser"
+      ],
+      "revisionNote": "统一为三张 7，并明确每轮交换几秒、二秒内跟触后的结果及同时误触的处理。",
+      "evidence": {
+        "publisher": "美国 National Park Service",
+        "url": "https://www.nps.gov/articles/spoons.htm",
+        "original": "Spoons"
+      },
+      "evaluator": "GPT-6",
+      "evaluationRunId": "/root/wheel_web_judge_d"
+    },
+    {
+      "batch": "e",
+      "candidateId": "candidate-1",
+      "title": "十秒不眨",
+      "decision": "revise",
+      "fingerprint": "f2c7ab2cd8152b77b2b3c45634b1afdb82e3328a97907407ed0e3af1d0a4ee27",
+      "score": 80,
+      "reason": "原位对视，零题卡。两人睁眼看对方，先眨眼或转脸者输；同时眨眼均输，十秒未眨均过关。说明加一轮约 12–15 秒。两位玩家之外还需一位计时者。",
+      "scores": {
+        "rules": 3,
+        "start": 3,
+        "feedback": 3,
+        "pace": 4,
+        "distinction": 3
+      },
+      "flags": [],
+      "revisionNote": "两人桌改用手机十秒倒计时，任一人先眨眼或转脸即停。",
+      "evidence": {
+        "publisher": "Staring Contest Wiki",
+        "url": "https://staring-contest.fandom.com/wiki/Rules",
+        "original": "First blink"
+      },
+      "evaluator": "gpt-6.2-sol",
+      "evaluationRunId": "/root/wheel_web_judge_e"
+    },
+    {
+      "batch": "e",
+      "candidateId": "candidate-2",
+      "title": "猜硬币在左还是右",
+      "decision": "revise",
+      "fingerprint": "815da0d426cbed0657d32b7f56b3ec689a5bd5ca66c837bf0e1c3c16a54a16c6",
+      "score": 85,
+      "reason": "原位坐玩，零题卡。藏一枚硬币，猜者二秒内指拳；猜中或藏币者未同时开拳由藏币者输，猜错或不指由猜者输，无平局。拿硬币、说明到揭晓约 10–15 秒。",
+      "scores": {
+        "rules": 3,
+        "start": 3,
+        "feedback": 4,
+        "pace": 4,
+        "distinction": 3
+      },
+      "flags": [],
+      "revisionNote": "一句话玩法改为「只指一只拳，然后两手同时翻开」。",
+      "evidence": {
+        "publisher": "Fenton History Center",
+        "url": "https://fentonhistorycenter.org/wp-content/uploads/2021/04/Fenton-Kids-Activity-Button-Button-Whos-Got-The-Button.pdf",
+        "original": "Button, Button"
+      },
+      "evaluator": "gpt-6.2-sol",
+      "evaluationRunId": "/root/wheel_web_judge_e"
+    },
+    {
+      "batch": "e",
+      "candidateId": "candidate-6",
+      "title": "盖对三支笔",
+      "decision": "review",
+      "fingerprint": "cba86d88ef9edf3c0477bbc90211f6050f1680d3405d0aa5c12b261d41fdde1c",
+      "score": 76.25,
+      "reason": "原位坐玩，零题卡。需先找齐三支帽和杆同色的笔并把帽取下混放，挑战者逐支盖回；六秒后任一帽错误、缺失或未盖牢由挑战者输，全部盖好过关，无平局。首轮约 20–30 秒。",
+      "scores": {
+        "rules": 4,
+        "start": 2,
+        "feedback": 3,
+        "pace": 3,
+        "distinction": 3
+      },
+      "flags": [],
+      "evidence": {
+        "publisher": "KraftyLab",
+        "url": "https://www.kraftylab.com/blog/minute-to-win-it-games",
+        "original": "Marker caps"
+      },
+      "evaluator": "gpt-6.2-sol",
+      "evaluationRunId": "/root/wheel_web_judge_e"
+    },
+    {
+      "batch": "e",
+      "candidateId": "candidate-7",
+      "title": "纸进信封",
+      "decision": "review",
+      "fingerprint": "11e6039301a0f8f1a954a533b8d2228590b4c13ac72830f93dae21ad00deb164",
+      "score": 72.5,
+      "reason": "原位坐玩，零题卡。备好 A5 纸和可装 A6 的信封，挑战者沿指定位置对折一次后装袋；纸露在外、信封破损或八秒超时由挑战者输，装妥过关，无平局。首轮约 20–30 秒。核心是限时完成熟悉杂务，游戏变化有限。",
+      "scores": {
+        "rules": 4,
+        "start": 2,
+        "feedback": 3,
+        "pace": 3,
+        "distinction": 2
+      },
+      "flags": [],
+      "evidence": {
+        "publisher": "KraftyLab",
+        "url": "https://www.kraftylab.com/blog/minute-to-win-it-games",
+        "original": "Envelope stuffing"
+      },
+      "evaluator": "gpt-6.2-sol",
+      "evaluationRunId": "/root/wheel_web_judge_e"
+    },
+    {
+      "batch": "e",
+      "candidateId": "candidate-9",
+      "title": "闭眼补鼻子",
+      "decision": "review",
+      "fingerprint": "bf131474e3d600dfa9a401e8bc9e7c159bbc992e39246c7b3ae03d7751baba3c",
+      "score": 72.5,
+      "reason": "原位坐玩，零题卡。先画鼻圈，观察两秒后闭眼单点；压线、二次点笔或超时由挑战者输，点全落圈内过关，无平局。画图及说明共约 20–30 秒。与 DG156 同是闭眼笔尖定位，但目标、动作和计分不同。",
+      "scores": {
+        "rules": 4,
+        "start": 2,
+        "feedback": 3,
+        "pace": 3,
+        "distinction": 2
+      },
+      "flags": [],
+      "evidence": {
+        "publisher": "KraftyLab",
+        "url": "https://www.kraftylab.com/blog/minute-to-win-it-games",
+        "original": "Blind drawing"
+      },
+      "evaluator": "gpt-6.2-sol",
+      "evaluationRunId": "/root/wheel_web_judge_e"
+    },
+    {
+      "batch": "e",
+      "candidateId": "candidate-10",
+      "title": "三牌顺排",
+      "decision": "revise",
+      "fingerprint": "9269c5afd0b8edc5b19bf881b4da12547c46b4c19c75620157c3cef1de3683f6",
+      "score": 72.5,
+      "reason": "原位坐玩，零题卡。先找出并打乱 2、5、9；单手在四秒内把牌从左到右正面排好，错序、牌扣面或双手操作由挑战者输，排序正确过关，无平局。翻找和摆牌后约 17–27 秒。近似 DG095 的三项排序，区别在实物操作。",
+      "scores": {
+        "rules": 4,
+        "start": 2,
+        "feedback": 3,
+        "pace": 3,
+        "distinction": 2
+      },
+      "flags": [],
+      "revisionNote": "第三步加上「四秒截止时双手须已离牌」，使短玩法要求和判罚一致。",
+      "evidence": {
+        "publisher": "KraftyLab",
+        "url": "https://www.kraftylab.com/blog/minute-to-win-it-games",
+        "original": "Pencil order"
+      },
+      "evaluator": "gpt-6.2-sol",
+      "evaluationRunId": "/root/wheel_web_judge_e"
+    },
+    {
+      "batch": "e",
+      "candidateId": "candidate-11",
+      "title": "猜这一张是不是 A",
+      "decision": "reject",
+      "fingerprint": "633298863e7170048f1a5ad74cd714ad786a990d7e9b1cdb78ba72f605fc3ed0",
+      "score": 83.75,
+      "reason": "原位坐玩，一套完整的二元猜牌材料（A 与非 A，可每轮换牌）。玩家在两秒内猜暗牌是否为 A；猜中出牌者输，猜错或超时挑战者输，无平局。取牌及说明后约 11–15 秒。保留 candidate-2：两者都是由藏方秘密选择两种状态之一，另一方在两秒内无提示猜一次并按猜中与否判负。",
+      "scores": {
+        "rules": 4,
+        "start": 3,
+        "feedback": 4,
+        "pace": 4,
+        "distinction": 1
+      },
+      "flags": [
+        "duplicate"
+      ],
+      "evidence": {
+        "publisher": "英国 Scouts · 纸牌玩法清单",
+        "url": "https://www.scouts.org.uk/news/2023/december/10-fast-and-fun-card-games-for-scouts/",
+        "original": "Cheat"
+      },
+      "evaluator": "gpt-6.2-sol",
+      "evaluationRunId": "/root/wheel_web_judge_e"
+    },
+    {
+      "batch": "e",
+      "candidateId": "candidate-12",
+      "title": "牌面接庄",
+      "decision": "reject",
+      "fingerprint": "984c2a6588bc2867f68cbab0a07e5255dca64bfcc26fb877f8436ebdcfcfdef4",
+      "score": 66.25,
+      "reason": "原位坐玩，只有一套完整题，正确牌为黑桃 7。三秒内按同点数或同花色指一张，错选或超时由挑战者输，猜对过关，无平局。首轮找齐四张指定牌、摆好并说明约 24–35 秒；已揭晓后继续轮换需主持人临时另组牌题。",
+      "scores": {
+        "rules": 4,
+        "start": 1,
+        "feedback": 3,
+        "pace": 2,
+        "distinction": 3
+      },
+      "flags": [
+        "game_live_prompts"
+      ],
+      "revisionNote": "随卡增加可轮换的完整牌组，每组预写起始牌、三张候选、唯一合法牌和核验理由。",
+      "evidence": {
+        "publisher": "英国 Scouts · 纸牌玩法清单",
+        "url": "https://www.scouts.org.uk/news/2023/december/10-fast-and-fun-card-games-for-scouts/",
+        "original": "Crazy Eights"
+      },
+      "evaluator": "gpt-6.2-sol",
+      "evaluationRunId": "/root/wheel_web_judge_e"
+    },
+    {
+      "batch": "e",
+      "candidateId": "candidate-13",
+      "title": "三五接牌",
+      "decision": "revise",
+      "fingerprint": "94578141bc7238e5029cedd22a8c97e32864159766de63931797f71c75a26318",
+      "score": 70,
+      "reason": "原位坐玩，零题卡。备好四张 5 和两张 3，随机分牌后轮流跟同点；无匹配牌、超时或对手先出完由对应玩家输，无平局。找牌、随机分牌和说明加最多约五手，首轮约 26–38 秒。规则短，但初始手牌很大程度决定结果。",
+      "scores": {
+        "rules": 3,
+        "start": 2,
+        "feedback": 4,
+        "pace": 2,
+        "distinction": 3
+      },
+      "flags": [],
+      "revisionNote": "把「抽成六张」明确改成「把六张牌洗匀，背面朝上随机发给两人各三张」。",
+      "evidence": {
+        "publisher": "英国 Scouts · 纸牌玩法清单",
+        "url": "https://www.scouts.org.uk/news/2023/december/10-fast-and-fun-card-games-for-scouts/",
+        "original": "Snip snap snorem"
+      },
+      "evaluator": "gpt-6.2-sol",
+      "evaluationRunId": "/root/wheel_web_judge_e"
+    },
+    {
+      "batch": "e",
+      "candidateId": "candidate-14",
+      "title": "翻牌两次免罚",
+      "decision": "reject",
+      "fingerprint": "eae3abbc987fa5d9880880c23715698ddb690ccd571dbf6bb668307244631a3d",
+      "score": 55,
+      "reason": "原位坐玩，零题卡。挑战者在五秒内依次翻自己两张牌，出现 J/Q/K 即过关，两张均未中或超时由挑战者输，无平局。通常需洗牌、发牌及找出一张 J，约 24–35 秒。短玩法称翻出人头牌后开表，细则另摆 J，且未说明 J 何时从抽牌堆移出，主持人需先统一。",
+      "scores": {
+        "rules": 2,
+        "start": 2,
+        "feedback": 3,
+        "pace": 2,
+        "distinction": 2
+      },
+      "flags": [
+        "host_judgment"
+      ],
+      "revisionNote": "删去对手未使用的两张牌和起始 J。先洗好整副牌，挑战者在开始口令后依次翻顶牌，最多两张。",
+      "evidence": {
+        "publisher": "英国 Scouts · 纸牌玩法清单",
+        "url": "https://www.scouts.org.uk/news/2023/december/10-fast-and-fun-card-games-for-scouts/",
+        "original": "Beggar-my-neighbour"
+      },
+      "evaluator": "gpt-6.2-sol",
+      "evaluationRunId": "/root/wheel_web_judge_e"
+    },
+    {
+      "batch": "e",
+      "candidateId": "candidate-15",
+      "title": "掌上纸球三拍",
+      "decision": "review",
+      "fingerprint": "2fa47670b1973aeb2e9a9cee6bc7fd7eaf21a8be562b0644d31cf7839d2cc633",
+      "score": 81.25,
+      "reason": "原位坐玩，零题卡。单掌连续三次把纸球击离掌并接住，落桌、借另一手或五秒超时由挑战者输，达标过关，无平局。揉纸团、说明和尝试约 15–23 秒。区别于 DG151 的单次投准和 DG159 的接落物。",
+      "scores": {
+        "rules": 4,
+        "start": 3,
+        "feedback": 3,
+        "pace": 3,
+        "distinction": 3
+      },
+      "flags": [],
+      "evidence": {
+        "publisher": "The Salvation Army 青少年活动指南",
+        "url": "https://www.salvationarmy.org.uk/sites/default/files/resources/2021-04/Social%20Distancing%20Games%20for%20Children%20and%20Youth%20Online_final.pdf",
+        "original": "Paper ball keepy ups"
+      },
+      "evaluator": "gpt-6.2-sol",
+      "evaluationRunId": "/root/wheel_web_judge_e"
+    },
+    {
+      "batch": "e",
+      "candidateId": "candidate-16",
+      "title": "两杯抽卡套叠",
+      "decision": "reject",
+      "fingerprint": "31970aa10384e016a0a84a843b155cde081e424e704ad2e06e84a944d48b4a87",
+      "score": 66.25,
+      "reason": "原位坐玩，零题卡。同号纸杯之间垫硬卡，水平一抽让上杯套进下杯；五秒未抽、未套入或翻杯由挑战者输，成功过关，无平局。取道具、组装、说明和尝试约 20–30 秒。接近 DG153 抽垫和 DG154 套杯，但两动作结合及成败条件有差异。",
+      "scores": {
+        "rules": 3,
+        "start": 2,
+        "feedback": 3,
+        "pace": 3,
+        "distinction": 2
+      },
+      "flags": [],
+      "evidence": {
+        "publisher": "Chelsea School District · 活动手册",
+        "url": "https://campussuite-storage.s3.amazonaws.com/prod/1558552/3ab3882e-5535-11e8-afbb-0a0f7059ce40/2078681/ed2ee4a0-78d6-11ea-b7a5-0a52e86096db/file/chelsea_resources_wellness_and_at_home_activities_-JbKLW.pdf",
+        "original": "Yank Me"
+      },
+      "evaluator": "gpt-6.2-sol",
+      "evaluationRunId": "/root/wheel_web_judge_e"
+    },
+    {
+      "batch": "e",
+      "candidateId": "candidate-17",
+      "title": "指门弹高球",
+      "decision": "reject",
+      "fingerprint": "b943ec4eff99399e5c905f44e2ed09e58cb867b98b11c94fabe512762fb91b27",
+      "score": 58.75,
+      "reason": "原位坐玩，零题卡。用一指将纸三角弹过另一人的手门；五秒未出手、未穿过或碰门柱由挑战者输，合规穿过过关，无平局。需准备纸片并摆好手门，说明到判定约 25–35 秒。两掌的起点、三角尺寸及球是否可从指尖上方掠过没有定死，未附图。",
+      "scores": {
+        "rules": 2,
+        "start": 2,
+        "feedback": 3,
+        "pace": 2,
+        "distinction": 3
+      },
+      "flags": [
+        "host_judgment"
+      ],
+      "revisionNote": "补一张摆放和穿越示意图，标纸三角边长、从双拇指门线起量的两掌起弹点，以及两食指内侧和指尖以下的有效门面。",
+      "evidence": {
+        "publisher": "The Salvation Army 青少年活动指南",
+        "url": "https://www.salvationarmy.org.uk/sites/default/files/resources/2021-04/Social%20Distancing%20Games%20for%20Children%20and%20Youth%20Online_final.pdf",
+        "original": "Paper football goal"
+      },
+      "evaluator": "gpt-6.2-sol",
+      "evaluationRunId": "/root/wheel_web_judge_e"
+    },
+    {
+      "batch": "e",
+      "candidateId": "candidate-18",
+      "title": "纸扇推球过线",
+      "decision": "reject",
+      "fingerprint": "5b0bc0820c053468b35088ddc7ec4ccc2656e8bc1980a4ec64df982ef6242c47",
+      "score": 58.75,
+      "reason": "原位坐玩，零题卡。纸扇隔空推乒乓球，六秒内整体过线过关；出界、触球、掉桌或超时由挑战者输，无平局。取球、折纸、设线及说明约 25–35 秒。实体笔、两端投影与可绕笔的描述冲突，主持人得先自定目标线及过线判法。",
+      "scores": {
+        "rules": 2,
+        "start": 2,
+        "feedback": 3,
+        "pace": 2,
+        "distinction": 3
+      },
+      "flags": [
+        "host_judgment"
+      ],
+      "revisionNote": "只保留画线版本，画一条一掌长的线，球从线中央正前方一掌处起球。首次过线时球整体跨过两端之间算过，补一张俯视摆放图。",
+      "evidence": {
+        "publisher": "KraftyLab",
+        "url": "https://www.kraftylab.com/blog/minute-to-win-it-games",
+        "original": "Balloon fan race"
+      },
+      "evaluator": "gpt-6.2-sol",
+      "evaluationRunId": "/root/wheel_web_judge_e"
+    },
+    {
+      "batch": "r",
+      "candidateId": "candidate-5",
+      "title": "肘上接币",
+      "decision": "review",
+      "fingerprint": "34b2074fc2841276303782d978a2f5963d2c7bf2a1fbd664b20dd5d486a2ef09",
+      "score": 80,
+      "reason": "原位坐玩，0道题，固定动作。同桌把币放肘上，挑战者降肘并用同侧手接一次；三秒内接住过关，未接住或借手则挑战者输，无平局。讲清抬肘方向、放币到结算约16–22秒。与手背翻接有共通点，但释放部位与接取动作不同。",
+      "scores": {
+        "rules": 3,
+        "start": 3,
+        "feedback": 4,
+        "pace": 3,
+        "distinction": 3
+      },
+      "flags": [],
+      "evidence": {
+        "publisher": "Jessie H. Bancroft，传统游戏手册",
+        "url": "https://www.cyberlibrary.org/en/books/games-for-the-playground-home-school-and-gymnasium-25660/chapters/21/",
+        "original": "Catch Penny"
+      },
+      "evaluator": "gpt-6.2-sol",
+      "evaluationRunId": "/root/wheel_web_judge_r"
+    },
+    {
+      "batch": "r",
+      "candidateId": "candidate-6",
+      "title": "跟杯找豆",
+      "decision": "revise",
+      "fingerprint": "e54c161d1c1decf21a8d6573df01aad54204153efe7c1f16b69558025d2c4296",
+      "score": 78.75,
+      "reason": "原位坐玩，0道题，固定观察任务。三杯盖硬币，限时换两次相邻杯，再限时指杯；指对、露币或换位没完成则换杯者输，猜错或没指则挑战者输，无平局。取杯摆位到结算约23–30秒。桌面追踪同一实体的要求区别于听两次座位序列。",
+      "scores": {
+        "rules": 3,
+        "start": 2,
+        "feedback": 4,
+        "pace": 3,
+        "distinction": 4
+      },
+      "flags": [],
+      "revisionNote": "标题和道具统一用硬币或豆，并在二次换杯完成时明确给猜杯者发出开始信号。",
+      "evidence": {
+        "publisher": "Greenlight",
+        "url": "https://greenlight.com/learning-center/parenting-and-family/minute-to-win-it-games-for-kids",
+        "original": "Cup shuffle"
+      },
+      "evaluator": "gpt-6.2-sol",
+      "evaluationRunId": "/root/wheel_web_judge_r"
+    },
+    {
+      "batch": "r",
+      "candidateId": "candidate-7",
+      "title": "双色分拣",
+      "decision": "review",
+      "fingerprint": "6359cf0b560e7ce1a6447bfdb99286c8e183fafe623956620455f02eb52ca649",
+      "score": 81.25,
+      "reason": "原位坐玩，0道题，颜色就是固定判断标准。单手逐张把三红三黑放到两侧，限时可修正；六秒到时全部正确则过关，并拿或错放则挑战者输，无平局。挑牌、混摆并划两区到判定约19–25秒。与桌上分区同有分区，逐张单手分配实体牌且按终态判负。",
+      "scores": {
+        "rules": 4,
+        "start": 2,
+        "feedback": 4,
+        "pace": 3,
+        "distinction": 3
+      },
+      "flags": [],
+      "evidence": {
+        "publisher": "Greenlight",
+        "url": "https://greenlight.com/learning-center/parenting-and-family/minute-to-win-it-games-for-kids",
+        "original": "Color sort"
+      },
+      "evaluator": "gpt-6.2-sol",
+      "evaluationRunId": "/root/wheel_web_judge_r"
+    },
+    {
+      "batch": "r",
+      "candidateId": "candidate-8",
+      "title": "半瓶翻立",
+      "decision": "reject",
+      "fingerprint": "1dcb01ea14de34c637ab41596b20f339e4b5e7e1f84e9ccfefdef4518244a0b7",
+      "score": 63.75,
+      "reason": "原位坐玩，0道题，固定动作。捏瓶颈低甩一把，瓶底站稳一秒过关，否则挑战者输，无平局；站在腿面或地上、开始时瓶体朝向和半圈起算点未约定，需要临场判定。取瓶到结算约15–20秒。和桌边翻杯共用翻立目标，但由手持瓶颈甩出。",
+      "scores": {
+        "rules": 2,
+        "start": 3,
+        "feedback": 2,
+        "pace": 3,
+        "distinction": 3
+      },
+      "flags": [
+        "host_judgment"
+      ],
+      "revisionNote": "限瓶在水平桌面起落，指定出手前瓶口朝上、低甩高度和翻转判法，并给一段从侧面拍摄的完整示范。",
+      "evidence": {
+        "publisher": "Print & Party Games",
+        "url": "https://printandpartygames.com/games/minute-to-win-it/",
+        "original": "瓶翻"
+      },
+      "evaluator": "gpt-6.2-sol",
+      "evaluationRunId": "/root/wheel_web_judge_r"
+    },
+    {
+      "batch": "r",
+      "candidateId": "candidate-9",
+      "title": "筷子架桥",
+      "decision": "revise",
+      "fingerprint": "0f46cb782a05938ce19c4c806f44d0d4f8d75d1da1aabc7e48cd9e796e75bf4e",
+      "score": 80,
+      "reason": "原位坐玩，0道题，固定动作。五秒内把三根筷子分别横架在倒扣纸杯底，离手稳一秒过关；倒杯、落筷、触桌或超时则挑战者输，无平局。取三筷一杯和示范到结算约17–23秒。是静态平衡题，增加了同杯并排多根的要求。",
+      "scores": {
+        "rules": 3,
+        "start": 3,
+        "feedback": 4,
+        "pace": 3,
+        "distinction": 3
+      },
+      "flags": [],
+      "revisionNote": "把摘要的「平行」统一到详细玩法，写明三根并排并且不叠放。",
+      "evidence": {
+        "publisher": "英国 Scouts",
+        "url": "https://www.scouts.org.uk/activities/play-minute-to-win-it/",
+        "original": "Lolly stick balance"
+      },
+      "evaluator": "gpt-6.2-sol",
+      "evaluationRunId": "/root/wheel_web_judge_r"
+    },
+    {
+      "batch": "r",
+      "candidateId": "candidate-10",
+      "title": "双牌立棚",
+      "decision": "review",
+      "fingerprint": "82ff37bc3834a3e7be0208197b8daa5c05d97a03bc9f309e261877c5f5f44b50",
+      "score": 81.25,
+      "reason": "原位坐玩，0道题，固定动作。两牌下缘着同一纸垫、上缘相靠，六秒内松手并撑住一秒过关，倒下或超时则挑战者输，无平局。取两牌一垫到结算约17–23秒。与筷子架桥同验稳定，具体要领是两牌互撑。",
+      "scores": {
+        "rules": 4,
+        "start": 2,
+        "feedback": 4,
+        "pace": 3,
+        "distinction": 3
+      },
+      "flags": [],
+      "evidence": {
+        "publisher": "Tally & Table",
+        "url": "https://tallyandtable.com/60-second-party-games/",
+        "original": "Card house"
+      },
+      "evaluator": "gpt-6.2-sol",
+      "evaluationRunId": "/root/wheel_web_judge_r"
+    },
+    {
+      "batch": "r",
+      "candidateId": "candidate-14",
+      "title": "变招追同拳",
+      "decision": "reject",
+      "fingerprint": "582af6974c300210a50ea37c9e196f0da3dcda0c17a789755831b1588c078281",
+      "score": 76.25,
+      "reason": "原位坐玩，0道题，固定猜拳。先定进攻权，之后同拳时非进攻者输，抢先或迟出者输；三手均不同明确计平局，却没有受罚者，这一分支在正常玩法中可出现。解释及最多四手至结算约17–25秒。比石头剪刀布接龙多了动态进攻权和同拳结算。",
+      "scores": {
+        "rules": 4,
+        "start": 4,
+        "feedback": 1,
+        "pace": 3,
+        "distinction": 3
+      },
+      "flags": [
+        "game_no_loser"
+      ],
+      "revisionNote": "给三手均不同的终局指定受罚者，例如最后一手普通猜拳的败方，同时明确双方同拍违规的处理。",
+      "evidence": {
+        "publisher": "Settle it",
+        "url": "https://rockpaperscissors.one/rules/muk-jji-ppa",
+        "original": "Muk-jji-ppa"
+      },
+      "evaluator": "gpt-6.2-sol",
+      "evaluationRunId": "/root/wheel_web_judge_r"
+    },
+    {
+      "batch": "r",
+      "candidateId": "candidate-15",
+      "title": "最后一根归谁",
+      "decision": "admit",
+      "fingerprint": "b969d6d13b51c21f3e2c93aa0900fdfed1e3ed87c1f895e53f4e9f3b9e319924",
+      "score": 85,
+      "reason": "原位坐玩，0道题，固定轮流取物。五件起，每手两秒取一或二件，取完最后一件或超时、取数违规者输，无平局。备五件、解释到结算约18–25秒。与最后一个留给谁的预判玩法不同，双方主动控制剩余数。",
+      "scores": {
+        "rules": 4,
+        "start": 2,
+        "feedback": 4,
+        "pace": 3,
+        "distinction": 4
+      },
+      "flags": [],
+      "evidence": {
+        "publisher": "International Day of Mathematics",
+        "url": "https://static.idm314.org/resources/activities/idm-2024-games-en.pdf",
+        "original": "一堆取物"
+      },
+      "evaluator": "gpt-6.2-sol",
+      "evaluationRunId": "/root/wheel_web_judge_r"
+    },
+    {
+      "batch": "r",
+      "candidateId": "candidate-16",
+      "title": "弹球杯接",
+      "decision": "review",
+      "fingerprint": "923b15541d5482698ae83784333be157c2d21374c2b88861c2b880cf7fab662c",
+      "score": 81.25,
+      "reason": "原位坐玩，0道题，固定动作。从一掌内放球，在桌上弹一次后用持杯手接；三秒内进杯不滚出才过关，碰球、接空、超时则挑战者输，无平局。拿球杯、清出小块桌面到判定约17–25秒。不同于一球投杯的直接投，球先触桌，杯由玩家移动接球。",
+      "scores": {
+        "rules": 4,
+        "start": 2,
+        "feedback": 4,
+        "pace": 3,
+        "distinction": 3
+      },
+      "flags": [],
+      "evidence": {
+        "publisher": "哔哩哔哩《玩转乒乓球之纸杯接球》",
+        "url": "https://www.bilibili.com/video/BV1Yf4y1U7Xb/",
+        "original": "纸杯接球"
+      },
+      "evaluator": "gpt-6.2-sol",
+      "evaluationRunId": "/root/wheel_web_judge_r"
+    },
+    {
+      "batch": "r",
+      "candidateId": "candidate-17",
+      "title": "镊夹找钱",
+      "decision": "review",
+      "fingerprint": "f0709b53990d88e77fd8232ef6a7b4e4874c332701c3dbf4dca4fdde4ca1ef81",
+      "score": 76.25,
+      "reason": "原位坐玩，0道题，固定动作。单手用镊子逐枚夹币入碟，夹离任一回形针即挑战者输，六秒内两枚进碟才过关，无平局。未备齐镊子、小碟、硬币和回形针时，从找齐混摆到判定约31–40秒。和折线一夹共享夹取，但加入工具限定与不可夹离的干扰物。",
+      "scores": {
+        "rules": 4,
+        "start": 2,
+        "feedback": 4,
+        "pace": 2,
+        "distinction": 3
+      },
+      "flags": [],
+      "evidence": {
+        "publisher": "英国 Scouts",
+        "url": "https://www.scouts.org.uk/activities/play-minute-to-win-it/",
+        "original": "Tic tac tweezers"
+      },
+      "evaluator": "gpt-6.2-sol",
+      "evaluationRunId": "/root/wheel_web_judge_r"
+    },
+    {
+      "batch": "r",
+      "candidateId": "candidate-18",
+      "title": "击勺弹杯",
+      "decision": "reject",
+      "fingerprint": "7611d9e3a8e2cded04cd5576e4f32792e2b5329d071c9738d4554b7a6564bafe",
+      "score": 58.75,
+      "reason": "原位坐玩，0道题，固定动作。只击第一把勺的柄一次，四秒内整勺入碗过关，未入、重复击或超时判挑战者输，无平局。平放勺的斜度、受击点和碗相对飞出方向不足以一次摆准，从选勺、试摆到判定约34–45秒。相比翻杯和弹球杯接，多了用一件道具击起另一件的动作。",
+      "scores": {
+        "rules": 2,
+        "start": 2,
+        "feedback": 3,
+        "pace": 2,
+        "distinction": 3
+      },
+      "flags": [
+        "host_judgment"
+      ],
+      "revisionNote": "标题与说明统一杯或碗，并用俯视图标出勺柄悬出多少、击打点、碗的位置和预期飞行方向，再实测一次。",
+      "evidence": {
+        "publisher": "Collaub Games",
+        "url": "https://games.collaub.com/minute",
+        "original": "Spoon Jump"
+      },
+      "evaluator": "gpt-6.2-sol",
+      "evaluationRunId": "/root/wheel_web_judge_r"
+    },
+    {
+      "batch": "r",
+      "candidateId": "candidate-19",
+      "title": "签端稳三豆",
+      "decision": "review",
+      "fingerprint": "4fd1a36805a45cbbe7a64f51cd58a8e578b10525cdcbcc0c3f3b0aea85181e6f",
+      "score": 81.25,
+      "reason": "原位坐玩，0道题，固定动作。短端捏签使其悬空，另一手逐粒排三豆，八秒内离手稳一秒才过关；落豆、签碰桌或超时则挑战者输，无平局。签豆在桌边可取时，选签、摆豆到判定约22–29秒。不同于静止底座上的架桥，这里一手本身是悬空支点。",
+      "scores": {
+        "rules": 4,
+        "start": 2,
+        "feedback": 4,
+        "pace": 3,
+        "distinction": 3
+      },
+      "flags": [],
+      "evidence": {
+        "publisher": "Greenlight",
+        "url": "https://greenlight.com/learning-center/parenting-and-family/minute-to-win-it-games-for-kids",
+        "original": "Jelly bean balance"
+      },
+      "evaluator": "gpt-6.2-sol",
+      "evaluationRunId": "/root/wheel_web_judge_r"
+    },
+    {
+      "batch": "r",
+      "candidateId": "candidate-20",
+      "title": "三骰同点",
+      "decision": "reject",
+      "fingerprint": "c73276f84ccbdd42649b4c301cd802782ec2738753e8f5fa65320ca876cc52bc",
+      "score": 67.5,
+      "reason": "原位坐玩，0道题，固定掷骰任务。首掷选点，此后留同点重掷余骰，十秒或第三掷截停；三骰同点过关，其他挑战者输，无平局。首掷全部出碟无法按规则选有效点数，需临场给处理。取三骰和碟、说明及判定约20–28秒。与比大小、猜大小的单掷判定不同，要在有限次数内锁点并留骰。",
+      "scores": {
+        "rules": 2,
+        "start": 2,
+        "feedback": 3,
+        "pace": 3,
+        "distinction": 4
+      },
+      "flags": [
+        "host_judgment"
+      ],
+      "revisionNote": "写明首掷无有效骰的结算，例如直接判挑战者输，并明确后续出碟骰只可在剩余合法掷次中补掷。",
+      "evidence": {
+        "publisher": "The Official Game Rules",
+        "url": "https://officialgamerules.org/game-rules/tenzi-rules/",
+        "original": "Tenzi"
+      },
+      "evaluator": "gpt-6.2-sol",
+      "evaluationRunId": "/root/wheel_web_judge_r"
+    },
+    {
+      "batch": "f",
+      "candidateId": "candidate-1",
+      "title": "双拳撤一只",
+      "decision": "revise",
+      "fingerprint": "4abbd7aeada082634b4d60a667c71477d3c04d4ca1e4083dfe39d621857a1baa",
+      "score": 73.75,
+      "reason": "两人原位坐，无题卡题目。喊「出、撤」后各亮双拳、撤一拳，剩下的拳按常规判负，改拳也输。首把可能同拳，卡片只判平，没说怎么收尾。约 8–12 秒能判出这一把的结果，同拳会留下无受罚者的整轮。",
+      "scores": {
+        "rules": 2,
+        "start": 4,
+        "feedback": 2,
+        "pace": 4,
+        "distinction": 3
+      },
+      "flags": [
+        "host_judgment"
+      ],
+      "revisionNote": "补同拳时的固定处理，并写明两人都抢改、漏撤或撤了两只时怎么判。",
+      "evidence": {
+        "publisher": "Encyclopedia of Games",
+        "url": "https://pedia.games/en/games/rock-paper-scissors/rules/rock-paper-scissors-minus-one",
+        "original": "Minus one"
+      },
+      "evaluator": "GPT-6",
+      "evaluationRunId": "/root/wheel_web_judge_f"
+    },
+    {
+      "batch": "f",
+      "candidateId": "candidate-2",
+      "title": "一球手指板球",
+      "decision": "revise",
+      "fingerprint": "a39184f0018ec58d46aa251c317a4acbf5c7044e747dc9fa3bbbe8d7d4a33250",
+      "score": 90,
+      "reason": "两人原位坐，无题卡题目。第三拍各亮一至五根手指，同数打者输，异数投手输，正常行动没有平局。迟出或改数直接输，约 8–12 秒。和 DG036 都是亮手指，本卡改成双方角色固定、直接比两数是否相同。",
+      "scores": {
+        "rules": 3,
+        "start": 4,
+        "feedback": 4,
+        "pace": 4,
+        "distinction": 3
+      },
+      "flags": [],
+      "revisionNote": "补两人同时迟出或改数时均输，并写明谁担任投手。",
+      "evidence": {
+        "publisher": "Pass & Play Games",
+        "url": "https://passandplaygames.com/blog/hand-games-for-two",
+        "original": "Hand cricket"
+      },
+      "evaluator": "GPT-6",
+      "evaluationRunId": "/root/wheel_web_judge_f"
+    },
+    {
+      "batch": "f",
+      "candidateId": "candidate-4",
+      "title": "自拍对拍三组",
+      "decision": "reject",
+      "fingerprint": "e75922ea7470acad8218282e37174d74c50e9f45bb6dceb73a6e2bc1c63dd10a",
+      "score": 63.75,
+      "reason": "两人相对原位坐，无题卡题目。按自拍加右、左、双手对拍完成三组，先错者输，同时错都输。两人都做对便双方过关，六秒到了却未拍完且没人出现明列错误时无判法，互相拍空也可能看不出谁先错。含讲解练顺序约 16–24 秒。",
+      "scores": {
+        "rules": 2,
+        "start": 4,
+        "feedback": 1,
+        "pace": 3,
+        "distinction": 3
+      },
+      "flags": [
+        "host_judgment",
+        "game_no_loser"
+      ],
+      "revisionNote": "画出右对右和左对左的俯视摆位，给每组节拍与六秒未完成的处理。若轮盘每轮须选人，两人过关后补一个可直接执行的决胜动作。",
+      "evidence": {
+        "publisher": "Pass & Play Games",
+        "url": "https://passandplaygames.com/blog/hand-games-for-two",
+        "original": "Clapping games"
+      },
+      "evaluator": "GPT-6",
+      "evaluationRunId": "/root/wheel_web_judge_f"
+    },
+    {
+      "batch": "f",
+      "candidateId": "candidate-5",
+      "title": "听数收食指",
+      "decision": "revise",
+      "fingerprint": "31f831663d10db6271120ec7a38d0cc4878f85ddc33cb3ee93daf4ffd4ca6f54",
+      "score": 75,
+      "reason": "两人面对面原位坐。卡上有 2 套可照读的完整口令，不用临场编题。食指轻点对方掌心，听「三」才可撤指或轻合掌。收回则掌心方输，没收回则挑战者输，其他数字先动者输，正常结果无平局。发声者也负责闭掌，闭掌是否抢在「三」前较难判定，双方同拍误动没定义。约 10–15 秒，和 DG077、DG078 的目标口令动作接近。",
+      "scores": {
+        "rules": 2,
+        "start": 4,
+        "feedback": 3,
+        "pace": 4,
+        "distinction": 2
+      },
+      "flags": [
+        "host_judgment"
+      ],
+      "revisionNote": "由第三人按卡读数，将开口和闭掌分开。说明用什么现象判断掌心方已经闭合，以及两人同时提前动作如何结算。",
+      "evidence": {
+        "publisher": "Surf Office",
+        "url": "https://www.surfoffice.com/activities/large-group-icebreakers",
+        "original": "Finger Grab"
+      },
+      "evaluator": "GPT-6",
+      "evaluationRunId": "/root/wheel_web_judge_f"
+    },
+    {
+      "batch": "f",
+      "candidateId": "candidate-6",
+      "title": "两双拳藏币",
+      "decision": "revise",
+      "fingerprint": "82f57d3b13990ff1a8fd1800052c404b4daea74654119b7767c4dedea4566db1",
+      "score": 75,
+      "reason": "已有同桌并排两人、对面一人的座位时可不离座，否则须先凑出适合桌下传币的三人位置。无题卡题目，备一枚硬币，桌下传藏五秒后摊出四拳，观察者三秒指一拳。猜中持币者输，猜错或超时观察者输，藏币违规则两位藏家都输，正常结果无平局。已有硬币及座位约 19–27 秒。",
+      "scores": {
+        "rules": 3,
+        "start": 2,
+        "feedback": 4,
+        "pace": 3,
+        "distinction": 3
+      },
+      "flags": [],
+      "revisionNote": "标签改为至少三人，并明确谁领取硬币和观察者从哪一拍起可以指。",
+      "evidence": {
+        "publisher": "University of California 4-H 手册",
+        "url": "https://ucanr.edu/sites/default/files/2022-02/362970.pdf",
+        "original": "Up Jenkins"
+      },
+      "evaluator": "GPT-6",
+      "evaluationRunId": "/root/wheel_web_judge_f"
+    },
+    {
+      "batch": "f",
+      "candidateId": "candidate-7",
+      "title": "只听主持人说",
+      "decision": "reject",
+      "fingerprint": "7ea790e5096d36b5c6b13717487fb4082a0fd5c3556fbb6070c63ebe11708d26",
+      "score": 61.25,
+      "reason": "全员原位坐，卡上有 2 套完整的三句口令。玩家只做有前缀的动作，漏做或误做的人均可判输，同时误做并不冲突。首轮无人错就结束，有整轮没人输的情况。第一轮约 10–15 秒，但多轮后两套答案都已记熟，保持挑战需临场另编动作。和 DG108 都按口令有无标记切换反应。",
+      "scores": {
+        "rules": 3,
+        "start": 2,
+        "feedback": 1,
+        "pace": 4,
+        "distinction": 2
+      },
+      "flags": [
+        "game_live_prompts",
+        "game_no_loser"
+      ],
+      "revisionNote": "补多组不同长度和目标分布的完整口令，并规定无错时怎样直接结束或用现成的决胜口令。",
+      "evidence": {
+        "publisher": "Christian Resource Center NH",
+        "url": "https://www.crcnh.org/downloads/youth-ministry/games-and-other/Classic-Outdoor-Games.pdf",
+        "original": "Simon Says"
+      },
+      "evaluator": "GPT-6",
+      "evaluationRunId": "/root/wheel_web_judge_f"
+    },
+    {
+      "batch": "f",
+      "candidateId": "candidate-8",
+      "title": "手接还是让落",
+      "decision": "reject",
+      "fingerprint": "35c8cd121d7a1060c9071629c3db79d37a43f36276dc9b842fab5e7c331249ef",
+      "score": 68.75,
+      "reason": "两人面对面坐，取一个软纸团，无题卡题目。挑战者听「接」接住、听「放」让纸落桌，失败则挑战者输，五秒未有效放纸则放球者输，正确完成即过关，没有需要比较的平局。判负句未把「纸没接到」限在「接」上，放纸的同时才发声且落距不到一掌，实际反应窗口也很难统一。约 15–24 秒。",
+      "scores": {
+        "rules": 2,
+        "start": 3,
+        "feedback": 3,
+        "pace": 3,
+        "distinction": 3
+      },
+      "flags": [
+        "host_judgment"
+      ],
+      "revisionNote": "分别写明「接」和「放」的判定；由放球者先发完整口令，约定隔一拍再松手。用明确的纸团初始高度和手的起始位置。",
+      "evidence": {
+        "publisher": "英国 Scouts · Heads or Hands",
+        "url": "https://www.scouts.org.uk/activities/heads-or-hands/",
+        "original": "Heads or hands"
+      },
+      "evaluator": "GPT-6",
+      "evaluationRunId": "/root/wheel_web_judge_f"
+    },
+    {
+      "batch": "f",
+      "candidateId": "candidate-9",
+      "title": "双手交替点鼻耳",
+      "decision": "revise",
+      "fingerprint": "f0848d1d19db505bc91db54d5297430f2aa1721744d3c5eceda09b6231280575",
+      "score": 78.75,
+      "reason": "挑战者原位坐，无题卡题目。主持人喊三次「换」，挑战者同时交替点鼻尖和耳外侧。漏换、碰错或明显先后即挑战者输，三次都对过关，无平局。卡片没有动作图，「对侧」要自行理解为点耳手的另一侧，手部先后也只能目测。约 12–15 秒。",
+      "scores": {
+        "rules": 2,
+        "start": 4,
+        "feedback": 3,
+        "pace": 4,
+        "distinction": 3
+      },
+      "flags": [
+        "host_judgment"
+      ],
+      "revisionNote": "逐帧写清右手鼻左手右耳、左手鼻右手左耳，再回起始，附一张两姿势示意图。",
+      "evidence": {
+        "publisher": "Jessie H. Bancroft，传统游戏手册",
+        "url": "https://www.cyberlibrary.org/en/books/games-for-the-playground-home-school-and-gymnasium-25660/chapters/21/",
+        "original": "Finger on Nose"
+      },
+      "evaluator": "GPT-6",
+      "evaluationRunId": "/root/wheel_web_judge_f"
+    },
+    {
+      "batch": "f",
+      "candidateId": "candidate-10",
+      "title": "一绳套方",
+      "decision": "reject",
+      "fingerprint": "52771e5686ffa536e5d7449c3966c181548550db57026cf27c9de857b7854d0f",
+      "score": 63.75,
+      "reason": "挑战者可原位坐，无题卡题目。须先有已打结棉绳环，用两手的拇指、小指离桌撑出四角。交叉、没拉开或超时均由挑战者输，合格即过关，无平局。只有文字，四指穿环方向和「两掌周长」尺寸不够可复现，四边拉得是否够直要目测。预备好绳环约 20–28 秒，临时找绳打结可能达到 31–45 秒。",
+      "scores": {
+        "rules": 2,
+        "start": 2,
+        "feedback": 3,
+        "pace": 3,
+        "distinction": 3
+      },
+      "flags": [
+        "host_judgment"
+      ],
+      "revisionNote": "补绳环周长范围和穿指、拉成形的图，说明打结和裁绳完成后才上桌。",
+      "evidence": {
+        "publisher": "Christian Resource Center NH",
+        "url": "https://www.crcnh.org/downloads/youth-ministry/games-and-other/Classic-Outdoor-Games.pdf",
+        "original": "Cat's Cradle"
+      },
+      "evaluator": "GPT-6",
+      "evaluationRunId": "/root/wheel_web_judge_f"
+    },
+    {
+      "batch": "f",
+      "candidateId": "candidate-11",
+      "title": "一句点名找对牌",
+      "decision": "revise",
+      "fingerprint": "0927a64dd3f7a3dcc8302e8ccd434746ae53549f43458b290b556793a66f8f20",
+      "score": 75,
+      "reason": "两人原位坐，无题卡题目，需去王的扑克牌。各看一张手牌，挑战者在两秒内报自己的点数，对方有同点即亮，没有则挑战者补摸一张，最终无同点或错报、超时都由挑战者输，匹配即过关，无平局。牌在手边并去王约 17–25 秒，成败主要由抽牌决定。",
+      "scores": {
+        "rules": 3,
+        "start": 2,
+        "feedback": 4,
+        "pace": 3,
+        "distinction": 3
+      },
+      "flags": [],
+      "revisionNote": "对方说没有时同步翻开手牌，结算时挑战者也亮首张。明确报数的起算口令。",
+      "evidence": {
+        "publisher": "英国 Scouts · 纸牌玩法清单",
+        "url": "https://www.scouts.org.uk/news/2023/december/10-fast-and-fun-card-games-for-scouts/",
+        "original": "Go Fish"
+      },
+      "evaluator": "GPT-6",
+      "evaluationRunId": "/root/wheel_web_judge_f"
+    },
+    {
+      "batch": "f",
+      "candidateId": "candidate-12",
+      "title": "三掷留最高",
+      "decision": "revise",
+      "fingerprint": "3ae51cc5ca3813d8032bda0f6127ed1af90ec6fb31435e3f0727f435ea9eeb55",
+      "score": 75,
+      "reason": "挑战者原位坐，无题卡题目。备三颗骰和空盘，按三颗、两颗、一颗共掷三次，每次只留当轮最高，十秒内总分不足十五或超时由挑战者输，达到即过关，无平局。同点取任一颗，出盘按零，和 DG042、DG044 的单掷猜点或比点有实质区别。备妥道具约 22–29 秒。",
+      "scores": {
+        "rules": 3,
+        "start": 2,
+        "feedback": 4,
+        "pace": 3,
+        "distinction": 3
+      },
+      "flags": [],
+      "revisionNote": "说明出盘骰该掷记零后是否可拿回参加下一掷，并从首掷或开局口令中的一个明确时点计时。",
+      "evidence": {
+        "publisher": "Tally & Table 骰子玩法",
+        "url": "https://tallyandtable.com/dice-games/",
+        "original": "Going to Boston"
+      },
+      "evaluator": "GPT-6",
+      "evaluationRunId": "/root/wheel_web_judge_f"
+    },
+    {
+      "batch": "f",
+      "candidateId": "candidate-13",
+      "title": "单筷退环",
+      "decision": "revise",
+      "fingerprint": "80140f516ea63746186f40c3ef9e391d83b18e61d100f80e5b0e1dd726cf55f4",
+      "score": 70,
+      "reason": "挑战者和主持人可坐着，无题卡题目。须预备两根筷子和两只适配垫圈，主持人竖持一根，挑战者用另一根从下拨环。八秒内两环脱出过关，摸环、杆脱手或超时即本轮失败，无平局。材料备妥约 21–29 秒，竖筷脱手由主持人造成时责任容易落错。",
+      "scores": {
+        "rules": 3,
+        "start": 2,
+        "feedback": 3,
+        "pace": 3,
+        "distinction": 3
+      },
+      "flags": [],
+      "revisionNote": "明确只有挑战者碰环或超时才由挑战者输，主持人脱手重新摆放并重计时。",
+      "evidence": {
+        "publisher": "North Carolina Association of Student Councils 玩法手册",
+        "url": "https://www.ncasc.us/uploads/1/6/2/7/16272292/minute_to_win_it_packet.pdf",
+        "original": "Nutstacker"
+      },
+      "evaluator": "GPT-6",
+      "evaluationRunId": "/root/wheel_web_judge_f"
+    },
+    {
+      "batch": "f",
+      "candidateId": "candidate-14",
+      "title": "指尖平架笔",
+      "decision": "review",
+      "fingerprint": "f31b9f2123b8cd7698a42aeef676469e0bd62fc326399c47babaf91ef05d0de3",
+      "score": 82.5,
+      "reason": "挑战者原位坐，无题卡题目。取一支盖好的笔，五秒内将笔横在一根食指上并松开另一手，单指托稳三秒过关。放手后再碰、笔落下或未按时松手都由挑战者输，无平局。含讲解、取笔和判定约 16–22 秒，和 DG157 同样是三秒静态稳笔，支撑面和横竖方向不同。",
+      "scores": {
+        "rules": 4,
+        "start": 3,
+        "feedback": 4,
+        "pace": 3,
+        "distinction": 2
+      },
+      "flags": [],
+      "evidence": {
+        "publisher": "KraftyLab",
+        "url": "https://www.kraftylab.com/blog/minute-to-win-it-games",
+        "original": "Ruler balance"
+      },
+      "evaluator": "GPT-6",
+      "evaluationRunId": "/root/wheel_web_judge_f"
+    },
+    {
+      "batch": "f",
+      "candidateId": "candidate-15",
+      "title": "瓶盖拨进碗",
+      "decision": "review",
+      "fingerprint": "e734e215e486d4a68fd6108f5baea45ac873ec2e11fa79bb904bce0504dc20b7",
+      "score": 75,
+      "reason": "有合适桌沿时可全程坐着，无题卡题目。摆出桌沿塑料盖并将宽口碗扶在下方腿上，另一手只拨一次。五秒内入碗且留在碗内过关，落外、碰盖或超时都由挑战者输，无平局。准备并说明约 22–29 秒。与 DG151 同是向容器投送，桌沿单指拨盖和腿上接碗带来实质变化。",
+      "scores": {
+        "rules": 3,
+        "start": 2,
+        "feedback": 4,
+        "pace": 3,
+        "distinction": 3
+      },
+      "flags": [],
+      "evidence": {
+        "publisher": "Sketty Scout Group",
+        "url": "https://www.skettyscoutgroup.org.uk/wp-content/uploads/minute-to-win-it-finished.pdf",
+        "original": "Pop top"
+      },
+      "evaluator": "GPT-6",
+      "evaluationRunId": "/root/wheel_web_judge_f"
+    },
+    {
+      "batch": "g",
+      "candidateId": "candidate-2",
+      "title": "掌心送豆",
+      "decision": "review",
+      "fingerprint": "c614cf9c2f095e8de6a6d4464f8711e4d6f635585389ee6455733fec4e31bf7e",
+      "score": 81.25,
+      "reason": "在座位上玩，0 道问答题。要事先拿两粒大小便于操作的豆，单手从掌心逐粒送到拇指与食指间再放上桌。并落、借手或六秒未完成则挑战者输，过关无需判平局。取豆、说明和操作约 15–25 秒。",
+      "scores": {
+        "rules": 4,
+        "start": 2,
+        "feedback": 4,
+        "pace": 3,
+        "distinction": 3
+      },
+      "flags": [],
+      "evidence": {
+        "publisher": "Fort Wayne Community Schools · 手指操作活动",
+        "url": "https://resources.finalsite.net/images/v1685980345/fwcsk12inus/twbanykrdl2x2ejhyxfu/Activities_to_Promote_Inhand_manipulation_skills.pdf",
+        "original": "Palm to fingertips"
+      },
+      "evaluator": "GPT-6.2",
+      "evaluationRunId": "/root/wheel_web_judge_g"
+    },
+    {
+      "batch": "g",
+      "candidateId": "candidate-3",
+      "title": "指转骰面对",
+      "decision": "admit",
+      "fingerprint": "d95fa8c4fd9970edc04e82cb6ece24a50e563197791f532b84ae078fefcad5a2",
+      "score": 87.5,
+      "reason": "在座位上玩，使用一颗骰子和卡内 1→3 的固定目标，0 道问答题。听口令后用同手指尖转面，允许多次转动，掉骰、碰桌、借另一手或三秒超时即输。过关本轮无输家，无平局。约 10–15 秒。与本包第 1 张同为限时用单手转动小物，不过这里要在多个面中找到指定面，允许重复转动。",
+      "scores": {
+        "rules": 4,
+        "start": 3,
+        "feedback": 4,
+        "pace": 4,
+        "distinction": 2
+      },
+      "flags": [],
+      "evidence": {
+        "publisher": "Fort Wayne Community Schools · 手指操作活动",
+        "url": "https://resources.finalsite.net/images/v1685980345/fwcsk12inus/twbanykrdl2x2ejhyxfu/Activities_to_Promote_Inhand_manipulation_skills.pdf",
+        "original": "Turn dice within fingertips"
+      },
+      "evaluator": "GPT-6.2",
+      "evaluationRunId": "/root/wheel_web_judge_g"
+    },
+    {
+      "batch": "g",
+      "candidateId": "candidate-4",
+      "title": "杯在碰杯杯不在敲",
+      "decision": "reject",
+      "fingerprint": "506f09f6b9059f489eb4228b008d67f7359d8ec7b7051deb43f4e6ca402747e1",
+      "score": 63.75,
+      "reason": "两人原位对坐，0 道问答题，一只空纸杯和主持人四拍。杯在桌与离桌时各有两种合法动作，第一位做错或漏拍者输，四拍均对则都过。持杯人用哪只手敲桌、盖与拿是否能同时做，需要开局统一。说明与示范加四拍约 20–30 秒。",
+      "scores": {
+        "rules": 2,
+        "start": 2,
+        "feedback": 3,
+        "pace": 3,
+        "distinction": 3
+      },
+      "flags": [
+        "host_judgment"
+      ],
+      "revisionNote": "补四拍短演示，注明一拍只选一个动作、持杯者何时用哪只手敲桌或放回杯，以及同一动作能否连续用于自己的回合。",
+      "evidence": {
+        "publisher": "Konpira · Ludum Dare 项目",
+        "url": "https://lydian-games.itch.io/konpira",
+        "original": "Konpira Fune Fune"
+      },
+      "evaluator": "GPT-6.2",
+      "evaluationRunId": "/root/wheel_web_judge_g"
+    },
+    {
+      "batch": "g",
+      "candidateId": "candidate-7",
+      "title": "掷一步找终点",
+      "decision": "review",
+      "fingerprint": "ef565c37f92278a9566e2c6ef55365cd180db730299e27cfa6ef1621b22910fa",
+      "score": 75,
+      "reason": "原位进行，0 道问答题，有一条完整的固定文字路线和确切终点。摆骰、杯盖和可指认的路线格，两掷内按点走，过头原地，八秒未准确停在终点则挑战者输，成功无人受罚，无平局。摆位、说明和掷骰约 18–30 秒。",
+      "scores": {
+        "rules": 3,
+        "start": 2,
+        "feedback": 4,
+        "pace": 3,
+        "distinction": 3
+      },
+      "flags": [],
+      "evidence": {
+        "publisher": "NRICH",
+        "url": "https://nrich.maths.org/games/snail-trails",
+        "original": "Snail Trails"
+      },
+      "evaluator": "GPT-6.2",
+      "evaluationRunId": "/root/wheel_web_judge_g"
+    },
+    {
+      "batch": "g",
+      "candidateId": "candidate-8",
+      "title": "指抽杯再拍",
+      "decision": "reject",
+      "fingerprint": "20d064aea8841201e0a0c6251b1a9bde7c035e2e085af836080f747bc17fb685",
+      "score": 58.75,
+      "reason": "两人坐着，0 道问答题，有空纸杯和三拍口令。第三拍一人拍杯一人可撤杯，拍中杯是持杯者输，拍到桌是拍手者输，抢先动者输。合法停住而没有命中杯或桌时未定谁输，两人同时抢动也无结算，标题玩法称可随时撤杯，与第三拍规则冲突。准备、讲解与一轮约 16–25 秒。",
+      "scores": {
+        "rules": 2,
+        "start": 3,
+        "feedback": 1,
+        "pace": 3,
+        "distinction": 3
+      },
+      "flags": [
+        "host_judgment",
+        "game_no_loser"
+      ],
+      "revisionNote": "统一撤杯时点，写明拍手方停在空中时谁输、双方同拍抢动怎样结算，并配一段第三拍短演示，标清持杯抓握处和轻拍区域。",
+      "evidence": {
+        "publisher": "A Girl and a Glue Gun",
+        "url": "https://www.agirlandagluegun.com/ANNUAL-TOURNAMENT-OF-GAMES/",
+        "original": "Cup game"
+      },
+      "evaluator": "GPT-6.2",
+      "evaluationRunId": "/root/wheel_web_judge_g"
+    },
+    {
+      "batch": "g",
+      "candidateId": "candidate-9",
+      "title": "袜团入盒",
+      "decision": "reject",
+      "fingerprint": "ae89f97d3391681e8d2f9f199d8c6e1c902d2b43046483ac7ec4fb0d7b4e7447",
+      "score": 70,
+      "reason": "坐在原位，0 道问答题。准备干净袜团和空盒，距桌沿两掌轻抛一次，五秒内整个袜团留在盒内则过关，否则挑战者输，无对抗平局。卷袜、摆盒、说明与投掷约 18–30 秒。与 DG151「一球投杯」的核心同为坐姿单投软团入容器、投不中受罚，建议保留 DG151。",
+      "scores": {
+        "rules": 4,
+        "start": 2,
+        "feedback": 4,
+        "pace": 3,
+        "distinction": 0
+      },
+      "flags": [
+        "duplicate"
+      ],
+      "evidence": {
+        "publisher": "Print & Party Games",
+        "url": "https://printandpartygames.com/games/minute-to-win-it/",
+        "original": "Sock Toss"
+      },
+      "evaluator": "GPT-6.2",
+      "evaluationRunId": "/root/wheel_web_judge_g"
+    },
+    {
+      "batch": "g",
+      "candidateId": "candidate-11",
+      "title": "纸团套橡圈",
+      "decision": "review",
+      "fingerprint": "77423f81f1c36b41024afd8843021bba82a383b8a8067f7b368599e68c5db117",
+      "score": 81.25,
+      "reason": "原位桌面操作，0 道问答题。要备一团干纸和三个大小松紧合适的橡皮圈，双手一次套一圈，八秒内三圈都留在纸团上并放手才过关，超时或脱落则挑战者输，无平局。挑圈、说明到结算约 18–30 秒。",
+      "scores": {
+        "rules": 4,
+        "start": 2,
+        "feedback": 4,
+        "pace": 3,
+        "distinction": 3
+      },
+      "flags": [],
+      "evidence": {
+        "publisher": "KraftyLab",
+        "url": "https://www.kraftylab.com/blog/minute-to-win-it-games",
+        "original": "Rubber band ball"
+      },
+      "evaluator": "GPT-6.2",
+      "evaluationRunId": "/root/wheel_web_judge_g"
+    },
+    {
+      "batch": "g",
+      "candidateId": "candidate-12",
+      "title": "袜子翻面配对",
+      "decision": "reject",
+      "fingerprint": "a9a82e64b7bd72fa8ab0f8d6846c813d1b772829c57b13c2a7a29bfafd86e5cf",
+      "score": 65,
+      "reason": "原位玩，题卡给一套配对配置和明确答案条件，出题者只须摆两只同款、一只不同的袜子，不需临场编题。按详细步骤揭纸后一次指出一双，三秒内成功是出题者输，否则挑战者输，无平局。摘要里的翻反扣袜口没有出现在步骤，且未定两只袜子怎样算一次指选。展示明显同款会让调换和盖纸几乎不起作用。凑齐用物到判负约 18–30 秒。",
+      "scores": {
+        "rules": 2,
+        "start": 2,
+        "feedback": 4,
+        "pace": 3,
+        "distinction": 2
+      },
+      "flags": [
+        "host_judgment"
+      ],
+      "revisionNote": "确定是翻袜口观察还是揭纸后直接配对，并明确两只袜子用两指同时指出。若保留翻袜口，让配对证据在翻开后才出现。",
+      "evidence": {
+        "publisher": "Tally & Table",
+        "url": "https://tallyandtable.com/60-second-party-games/",
+        "original": "Sock match dash"
+      },
+      "evaluator": "GPT-6.2",
+      "evaluationRunId": "/root/wheel_web_judge_g"
+    },
+    {
+      "batch": "g",
+      "candidateId": "candidate-14",
+      "title": "格内碰停",
+      "decision": "review",
+      "fingerprint": "5625a628c2d3491bd7f805f3d8c903f6531158b2162899a2b95288027d2aa273",
+      "score": 80,
+      "reason": "坐在原位，0 道问答题。需画圈、固定纸张、选同面额硬币并定起点，用一指弹一次让原币出圈且新币完整停进圈。压线、二弹或五秒未满足条件则挑战者输，过关无受罚者，无平局。计入画圈和固定纸张约 28–40 秒。",
+      "scores": {
+        "rules": 4,
+        "start": 2,
+        "feedback": 4,
+        "pace": 2,
+        "distinction": 4
+      },
+      "flags": [],
+      "evidence": {
+        "publisher": "Chinese Historical & Cultural Project",
+        "url": "https://chcp.org/Games",
+        "original": "Throwing the Square"
+      },
+      "evaluator": "GPT-6.2",
+      "evaluationRunId": "/root/wheel_web_judge_g"
+    },
+    {
+      "batch": "h",
+      "candidateId": "candidate-2",
+      "title": "杯沿定圈",
+      "decision": "reject",
+      "fingerprint": "e9adf4f84fde0dff101db9d2530d6a22f041281418bcbb26667d9216c6dda725",
+      "score": 58.75,
+      "reason": "原位坐着，0 道题，用杯、纸和扑克牌，约 20–28 秒。挑战者从圆外贴桌滑一次，四秒内停稳压线才过关，未压线、重复推、未推出或超时由挑战者输，无对抗平局。简介要求滑进圆内，细则规定压线，而且手指沿杯口描一圈无法在纸上留下可判定的线，主持人要先补摆法和命中标准。",
+      "scores": {
+        "rules": 2,
+        "start": 2,
+        "feedback": 2,
+        "pace": 3,
+        "distinction": 3
+      },
+      "flags": [
+        "host_judgment"
+      ],
+      "revisionNote": "改为用笔沿倒扣杯的杯口在纸上画圈，移开杯后把纸铺平或固定。用牌的最终位置判定，并统一简介与细则究竟以「碰到圆线」还是「停在圆内」为命中。",
+      "evidence": {
+        "publisher": "A Girl and a Glue Gun",
+        "url": "https://www.agirlandagluegun.com/ANNUAL-TOURNAMENT-OF-GAMES/",
+        "original": "Cup game"
+      },
+      "evaluator": "GPT-6.2",
+      "evaluationRunId": "/root/wheel_web_judge_h"
+    },
+    {
+      "batch": "h",
+      "candidateId": "candidate-5",
+      "title": "顺序一眼记",
+      "decision": "reject",
+      "fingerprint": "bb10ece2f4d684416acb32f82e057c2a2b0794dc89449854cbbbc4d1e623a91c",
+      "score": 60,
+      "reason": "两人原位，卡载 3 件指定物品，可直接排成 6 种顺序，无需现场编题。看两秒再倒序报，三秒全对则换位者输，报错或超时则挑战者输，无平局。备筷子、纸巾、瓶盖及遮挡纸并结算约 22–30 秒。「读牌」与物品设置不一致，也未说明能否念出顺序。倒序报三项接近 DG090，实体位置提供视觉记忆。",
+      "scores": {
+        "rules": 2,
+        "start": 2,
+        "feedback": 3,
+        "pace": 3,
+        "distinction": 2
+      },
+      "flags": [
+        "host_judgment"
+      ],
+      "revisionNote": "将「从左到右读牌」写为「默看桌上三件物品两秒，不出声，由出题者盖住」，并把简介也写成「盖住后从右往左复述」。",
+      "evidence": {
+        "publisher": "英国 Scouts · Kim's Game",
+        "url": "https://www.scouts.org.uk/activities/play-kims-game/",
+        "original": "Kim's Game"
+      },
+      "evaluator": "GPT-6.2",
+      "evaluationRunId": "/root/wheel_web_judge_h"
+    },
+    {
+      "batch": "h",
+      "candidateId": "candidate-7",
+      "title": "推片进靶心",
+      "decision": "reject",
+      "fingerprint": "e0981f89e71b6796f02bdf2891d685607c8fcb20732a2c387d3692ccd627322d",
+      "score": 53.75,
+      "reason": "两人原位，0 道题。桌上画双圈并准备异色瓶盖，先后贴桌推一次，允许后手撞盖。盖心所在分区较远者输，同区平，五秒未推者输。盖心正压线及纸第二次被碰动的处理未写；备具、画圈、示范及结算约 27–37 秒。",
+      "scores": {
+        "rules": 2,
+        "start": 2,
+        "feedback": 2,
+        "pace": 2,
+        "distinction": 3
+      },
+      "flags": [
+        "host_judgment"
+      ],
+      "revisionNote": "固定纸张，明确两道线上压线的盖心一律归外侧区域，并从各自的开始口令计五秒。可给一张俯视小图标共同出手点与两条判定线。",
+      "evidence": {
+        "publisher": "Walmart Games 2024 挑战手册",
+        "url": "https://www.walmartworld.com/content/dam/wholehealth/documents/MinutetoWinItRules9.12.24.pdf",
+        "original": "Tabletop curling"
+      },
+      "evaluator": "GPT-6.2",
+      "evaluationRunId": "/root/wheel_web_judge_h"
+    },
+    {
+      "batch": "h",
+      "candidateId": "candidate-8",
+      "title": "本轮掷六",
+      "decision": "reject",
+      "fingerprint": "65a0d5d567fd2c87fcc279885c805495a7e4984de62f6ac98567fd6198597b2a",
+      "score": 63.75,
+      "reason": "两人原位，0 道题，用三颗骰和空盘。轮流各掷一次，盘外不计，六点骰较少者输，数量相同判平，三秒不掷者输。取骰、掷两次及比数约 15–23 秒。双方掷同数骰后按各自成绩比较，保留现有 DG044「比大小」；数六取代总点及轮流掷骰仍是同一核心，且少量计分档位会常见平局。",
+      "scores": {
+        "rules": 4,
+        "start": 2,
+        "feedback": 2,
+        "pace": 3,
+        "distinction": 1
+      },
+      "flags": [
+        "duplicate"
+      ],
+      "evidence": {
+        "publisher": "Tally & Table 骰子玩法",
+        "url": "https://tallyandtable.com/dice-games/",
+        "original": "Bunco"
+      },
+      "evaluator": "GPT-6.2",
+      "evaluationRunId": "/root/wheel_web_judge_h"
+    },
+    {
+      "batch": "h",
+      "candidateId": "candidate-9",
+      "title": "念到牌点才拍",
+      "decision": "review",
+      "fingerprint": "4bdfd8e1cc462bba037d37bb49fe512bec7d0a4c467da686e83b655708466506",
+      "score": 80,
+      "reason": "主持人与挑战者原位坐着，足够用一轮的四张 J 和四张 Q，0 道问答题。主持人逐秒翻牌并交替念 J、Q，首次音画相同后一秒内拍自己桌面即过关；错拍、漏拍挑战者输，整叠无匹配则主持人输，无平局。若从普通整副牌中挑牌，备牌、洗牌、讲解与结算约 30–42 秒。",
+      "scores": {
+        "rules": 4,
+        "start": 2,
+        "feedback": 4,
+        "pace": 2,
+        "distinction": 4
+      },
+      "flags": [],
+      "evidence": {
+        "publisher": "英国 Scouts · 纸牌玩法清单",
+        "url": "https://www.scouts.org.uk/news/2023/december/10-fast-and-fun-card-games-for-scouts/",
+        "original": "Irish snap"
+      },
+      "evaluator": "GPT-6.2",
+      "evaluationRunId": "/root/wheel_web_judge_h"
+    },
+    {
+      "batch": "h",
+      "candidateId": "candidate-12",
+      "title": "上唇夹笔",
+      "decision": "revise",
+      "fingerprint": "8ce612ee41e5bc34eda6ceb8c9a8583e77be3d2f1e7eec998dadde9bfc4581a5",
+      "score": 77.5,
+      "reason": "原位坐着，0 道题，用一支盖好的短轻笔。挑战者放手后用上唇和鼻下夹笔，碰手、咬笔或掉落即输，无对抗平局，约 9–15 秒。「三秒内松手后能持续三秒」混了松手时限和保持时长，主持人须先确定从哪刻起算。",
+      "scores": {
+        "rules": 2,
+        "start": 3,
+        "feedback": 3,
+        "pace": 4,
+        "distinction": 4
+      },
+      "flags": [
+        "host_judgment"
+      ],
+      "revisionNote": "写明「听到开始即松手，从双手离开笔起计三秒。三秒内笔不掉落且无碰手或咬笔即过关」。如也要限制迟迟不松手，另明确该时限。",
+      "evidence": {
+        "publisher": "Print & Party Games",
+        "url": "https://printandpartygames.com/games/minute-to-win-it/",
+        "original": "Pencil Balance"
+      },
+      "evaluator": "GPT-6.2",
+      "evaluationRunId": "/root/wheel_web_judge_h"
+    },
+    {
+      "batch": "h",
+      "candidateId": "candidate-13",
+      "title": "两指贴纸",
+      "decision": "review",
+      "fingerprint": "eb6a5decd845a8ef8c7e61e362a220a85de3fcaf2756f3e4b8f0fe803480d9a9",
+      "score": 75,
+      "reason": "挑战者原位坐着，0 道题。先掀起三枚贴纸一角，挑战者按简介用惯用手拇指和食指，逐枚贴到另一手食指、中指和无名指的指甲上。八秒内各贴一枚并粘住即过关，漏贴、重复或超时由挑战者输，无平局。取贴纸、预揭角、说明及结算约 18–28 秒。和 DG155 都用两指捏小物，粘贴至三处指定指甲是额外动作。",
+      "scores": {
+        "rules": 3,
+        "start": 2,
+        "feedback": 4,
+        "pace": 3,
+        "distinction": 3
+      },
+      "flags": [],
+      "evidence": {
+        "publisher": "Greenlight",
+        "url": "https://greenlight.com/learning-center/parenting-and-family/minute-to-win-it-games-for-kids",
+        "original": "Sticker attack"
+      },
+      "evaluator": "GPT-6.2",
+      "evaluationRunId": "/root/wheel_web_judge_h"
+    },
+    {
+      "batch": "s",
+      "candidateId": "candidate-3",
+      "title": "跟杯找硬币",
+      "decision": "review",
+      "fingerprint": "3f2d91962b307b18afe115c8f52b384e533d4a6ee736f473df6d7cf80b79cea8",
+      "score": 70,
+      "reason": "原位坐着，不离座，0 道题。布置三只不透明纸杯和一枚硬币，从左杯开始，五秒内做两次相邻交换，再两秒指一杯。猜中换杯者输，猜错或未指挑战者输，少换或露币换杯者输，无普通平局。两次交换同一对会回到左杯，但换杯者仍可选其他路径，不构成必胜绕法。含摆放和说明约 23–30 秒。",
+      "scores": {
+        "rules": 3,
+        "start": 2,
+        "feedback": 3,
+        "pace": 3,
+        "distinction": 3
+      },
+      "flags": [],
+      "evidence": {
+        "publisher": "Greenlight",
+        "url": "https://greenlight.com/learning-center/parenting-and-family/minute-to-win-it-games-for-kids",
+        "original": "Cup shuffle"
+      },
+      "evaluator": "gpt-6.2-sol",
+      "evaluationRunId": "/root/wheel_web_judge_s"
+    },
+    {
+      "batch": "s",
+      "candidateId": "candidate-7",
+      "title": "双牌立棚",
+      "decision": "admit",
+      "fingerprint": "3b62cc755ee70456ebf909014041697cc145ebfd4d650502d8c1d288c236d588",
+      "score": 86.25,
+      "reason": "原位坐着，不离座，0 道题。用两张牌在餐巾纸上搭倒 V，上缘相靠、下缘分开，一次放手，五秒内搭好且独立稳一秒过关。未达成则挑战者输，无平局。含取牌、铺底和说明约 18–25 秒。",
+      "scores": {
+        "rules": 4,
+        "start": 3,
+        "feedback": 4,
+        "pace": 3,
+        "distinction": 3
+      },
+      "flags": [],
+      "evidence": {
+        "publisher": "Tally & Table",
+        "url": "https://tallyandtable.com/60-second-party-games/",
+        "original": "Card house"
+      },
+      "evaluator": "gpt-6.2-sol",
+      "evaluationRunId": "/root/wheel_web_judge_s"
+    },
+    {
+      "batch": "s",
+      "candidateId": "candidate-8",
+      "title": "变招追同拳",
+      "decision": "revise",
+      "fingerprint": "696b1cc8e58be486f5d0e36d6ac8758426619949cc1a6dbe4028d8df1224e3d6",
+      "score": 73.75,
+      "reason": "原位坐着，不离座，0 道题。先普通猜拳定进攻权，正式出拳相同则非进攻者输，不同则按普通猜拳传进攻权，最多三手，第三手仍不同时当手失利者输。双方都抢先或迟出判都输，单人违规未规定，需主持人临场填补。正常约 18–28 秒。",
+      "scores": {
+        "rules": 2,
+        "start": 4,
+        "feedback": 3,
+        "pace": 3,
+        "distinction": 3
+      },
+      "flags": [
+        "host_judgment"
+      ],
+      "revisionNote": "补上统一的出拳拍点和单方违规判定。可写为「主持人口令第三拍同时定手势，单人抢出、迟出或改势则该人直接输，两人都违规则都输」。",
+      "evidence": {
+        "publisher": "Settle it",
+        "url": "https://rockpaperscissors.one/rules/muk-jji-ppa",
+        "original": "Muk-jji-ppa"
+      },
+      "evaluator": "gpt-6.2-sol",
+      "evaluationRunId": "/root/wheel_web_judge_s"
+    },
+    {
+      "batch": "s",
+      "candidateId": "candidate-9",
+      "title": "弹球杯接",
+      "decision": "review",
+      "fingerprint": "e1f0d62365358d5b00516b8f97f74729a248d22fcb14bd82ffb0d770d11a604d",
+      "score": 81.25,
+      "reason": "原位坐着，不离座，0 道题。取空杯及乒乓球，桌上一掌高以内放球，只允许一次触桌，再用手持杯接住。三秒内接住且球不弹出即过关，其他情况挑战者输，无平局。含取物和动作示范约 17–25 秒。与 DG151 同用杯接物，但这里必须先弹桌并移动手持杯。",
+      "scores": {
+        "rules": 4,
+        "start": 2,
+        "feedback": 4,
+        "pace": 3,
+        "distinction": 3
+      },
+      "flags": [],
+      "evidence": {
+        "publisher": "哔哩哔哩《玩转乒乓球之纸杯接球》",
+        "url": "https://www.bilibili.com/video/BV1Yf4y1U7Xb/",
+        "original": "纸杯接球"
+      },
+      "evaluator": "gpt-6.2-sol",
+      "evaluationRunId": "/root/wheel_web_judge_s"
+    },
+    {
+      "batch": "s",
+      "candidateId": "candidate-10",
+      "title": "夹在两张牌之间",
+      "decision": "review",
+      "fingerprint": "02cdf75a6c7d2367e99a3a4cbe54fac8b28228844c04fa46f5850ad1fe5fa3e2",
+      "score": 77.5,
+      "reason": "原位坐着，不离座，0 道题。备好 3、9 两张明牌和面朝下的数字牌，先在两秒内押区间内外，再翻顶牌，4 到 8 算中间。猜错或超时挑战者输，猜对过关，无平局。只需小叠但需筛牌和混牌，约 20–30 秒。与 DG042、DG043 的二类押注及 DG104 的中间数字接近，实牌给出客观结果。",
+      "scores": {
+        "rules": 4,
+        "start": 2,
+        "feedback": 4,
+        "pace": 3,
+        "distinction": 2
+      },
+      "flags": [],
+      "evidence": {
+        "publisher": "Pagat · In Between",
+        "url": "https://www.pagat.com/banking/in-between.html",
+        "original": "In Between"
+      },
+      "evaluator": "gpt-6.2-sol",
+      "evaluationRunId": "/root/wheel_web_judge_s"
+    },
+    {
+      "batch": "s",
+      "candidateId": "candidate-11",
+      "title": "抽掉孤牌",
+      "decision": "reject",
+      "fingerprint": "9b640c87f55e53d249f541f3802c6c671c728447e9b4b4f0c18b39277468d62f",
+      "score": 65,
+      "reason": "原位坐着，不离座，0 道题。亮过 Q 和两张非 Q 后扣牌换位，挑战者两秒翻一张，抽到 Q、超时或多翻则挑战者输，否则换牌者输，无平局。换牌的次数、限时和能否遮住牌均未定，换牌者可以用反复交换拖长或完全遮挡。正常快换时含备牌约 17–24 秒。同批第 3 张也追踪遮挡物换位，本张改为避开目标。",
+      "scores": {
+        "rules": 2,
+        "start": 3,
+        "feedback": 3,
+        "pace": 3,
+        "distinction": 2
+      },
+      "flags": [
+        "host_judgment"
+      ],
+      "revisionNote": "规定固定换位次数及动作边界。可写为「牌背朝上排成直线，出题者四秒内交换任意两张三次，三张始终贴着桌面可见，违规出题者输」。",
+      "evidence": {
+        "publisher": "Bicycle Cards · Old Maid",
+        "url": "https://bicyclecards.com/how-to-play/old-maid/",
+        "original": "Old Maid"
+      },
+      "evaluator": "gpt-6.2-sol",
+      "evaluationRunId": "/root/wheel_web_judge_s"
+    },
+    {
+      "batch": "s",
+      "candidateId": "candidate-12",
+      "title": "暗牌留大",
+      "decision": "reject",
+      "fingerprint": "25cbb163130f75319b5fbf2e8661476bcfeb2be406b55ede915e1d73be8b8bac",
+      "score": 68.75,
+      "reason": "原位坐着，不离座，0 道题。两人暗抽后同拍报留或换，再亮牌比点，低点输、同点平局，漏报者输、都漏报则都输。留换前能否看自己的牌及两人同换谁拿叠顶未写明，会改变策略及两张牌的归属。按常规理解计约 20–28 秒。",
+      "scores": {
+        "rules": 2,
+        "start": 3,
+        "feedback": 3,
+        "pace": 3,
+        "distinction": 3
+      },
+      "flags": [
+        "host_judgment"
+      ],
+      "revisionNote": "明确两人各看自己的暗牌，听第三拍同时报留换。双方都换时由抽卡者先拿顶牌，另一人拿紧接的一张，换到的牌直接亮。",
+      "evidence": {
+        "publisher": "Pagat · War Group",
+        "url": "https://www.pagat.com/war/",
+        "original": "War"
+      },
+      "evaluator": "gpt-6.2-sol",
+      "evaluationRunId": "/root/wheel_web_judge_s"
+    },
+    {
+      "batch": "s",
+      "candidateId": "candidate-15",
+      "title": "掌心送豆",
+      "decision": "review",
+      "fingerprint": "060c81a0a853ee4e8e957478be6305eab0426fdd7ae088d221b0a75a621da5b8",
+      "score": 80,
+      "reason": "原位坐着，不离座，0 道题。两小纸团置于一手掌心，只用该手逐个推到拇食指间并放桌，五秒内两颗成功就过关，双掉、借手或超时挑战者输，无平局。取纸团并说明约 15–20 秒。与 DG155 同用手指夹纸团，但移动从掌心开始，且不能用桌面上的夹回动作替代。",
+      "scores": {
+        "rules": 3,
+        "start": 3,
+        "feedback": 4,
+        "pace": 3,
+        "distinction": 3
+      },
+      "flags": [],
+      "evidence": {
+        "publisher": "Fort Wayne Community Schools · 手指操作活动",
+        "url": "https://resources.finalsite.net/images/v1685980345/fwcsk12inus/twbanykrdl2x2ejhyxfu/Activities_to_Promote_Inhand_manipulation_skills.pdf",
+        "original": "Palm to fingertips"
+      },
+      "evaluator": "gpt-6.2-sol",
+      "evaluationRunId": "/root/wheel_web_judge_s"
+    },
+    {
+      "batch": "s",
+      "candidateId": "candidate-17",
+      "title": "三掷留最高",
+      "decision": "review",
+      "fingerprint": "1a0dc76a4bcc38184b5efcabf5aa2456ee27d035a4cba7d2525e7a3e7cf8dfce",
+      "score": 78.75,
+      "reason": "原位坐着，不离座，0 道题。空盘内掷三骰选最高留住，余两颗再掷留最高，最后一颗再掷，十秒内累计至少十五过关。骰出盘、低于十五或超时挑战者输，最大点并列可任选，无结果平局。含备物和分步说明约 22–29 秒。与 DG042、DG044 均用骰，但逐掷固定留最大及累计门槛不同。",
+      "scores": {
+        "rules": 3,
+        "start": 2,
+        "feedback": 4,
+        "pace": 3,
+        "distinction": 4
+      },
+      "flags": [],
+      "evidence": {
+        "publisher": "Tally & Table 骰子玩法",
+        "url": "https://tallyandtable.com/dice-games/",
+        "original": "Going to Boston"
+      },
+      "evaluator": "gpt-6.2-sol",
+      "evaluationRunId": "/root/wheel_web_judge_s"
+    },
+    {
+      "batch": "s",
+      "candidateId": "candidate-18",
+      "title": "盖对三支笔",
+      "decision": "review",
+      "fingerprint": "0355da23ff44e77cb722a2be44953004150b15a9a9bf1b0df4b6f4eb2a51c20f",
+      "score": 77.5,
+      "reason": "原位坐着，不离座，0 道题。先取三支有同色帽的彩笔，卸下帽混放，五秒内逐个配色、盖牢并放回，错盖或超时挑战者输，限时内可纠正，无平局。含找笔、卸帽和说明约 17–25 秒。与同批第 4 张均为限时颜色配对，盖帽动作有所不同。",
+      "scores": {
+        "rules": 4,
+        "start": 2,
+        "feedback": 4,
+        "pace": 3,
+        "distinction": 2
+      },
+      "flags": [],
+      "evidence": {
+        "publisher": "Greenlight",
+        "url": "https://greenlight.com/learning-center/parenting-and-family/minute-to-win-it-games-for-kids",
+        "original": "Marker caps"
+      },
+      "evaluator": "gpt-6.2-sol",
+      "evaluationRunId": "/root/wheel_web_judge_s"
+    },
+    {
+      "batch": "s",
+      "candidateId": "candidate-19",
+      "title": "纸块翻面",
+      "decision": "reject",
+      "fingerprint": "704cf4a4e5005910441357e360e25b5fb465ceed5c0c7422a027c93b9fc9a955",
+      "score": 67.5,
+      "reason": "原位坐着，不离座，0 道题。撕纸再折成同厚纸块，四秒内拍一次，目标翻面且留桌可过关，没翻、掉桌或超时则挑战者输，无平局。规则同时要求「拍击桌面那张」「不直接碰它」，未说明后者禁止手还是禁止作为拍具的纸块，也无随卡图。正常备纸、演示及判定约 23–30 秒。",
+      "scores": {
+        "rules": 2,
+        "start": 2,
+        "feedback": 3,
+        "pace": 3,
+        "distinction": 4
+      },
+      "flags": [
+        "host_judgment"
+      ],
+      "revisionNote": "明确是用手里的纸块碰目标边缘，手和手指不能碰目标。若想让气流掀翻，改写为拍目标边上的桌面，并给一张标拍击点的图或短演示。",
+      "evidence": {
+        "publisher": "Korea Streets 游戏手册",
+        "url": "https://koreastreets.com/games",
+        "original": "Ddakji"
+      },
+      "evaluator": "gpt-6.2-sol",
+      "evaluationRunId": "/root/wheel_web_judge_s"
+    },
+    {
+      "batch": "s",
+      "candidateId": "candidate-20",
+      "title": "镊夹找钱",
+      "decision": "review",
+      "fingerprint": "c884d1d9d676affbdabd582610060f9c30fbaf4c65cf9e0e7decfe5c126562bb",
+      "score": 81.25,
+      "reason": "原位坐着，不离座，0 道题。备圆头镊子、硬币及两个回形针，四秒内捏一次，硬币离桌并稳住一秒过关。夹针、用手、掉币或超时挑战者输，无平局。道具齐备时含混放和演示约 16–23 秒。和 DG155 都是精细夹取，镊具、干扰物及单捏规则形成区别。",
+      "scores": {
+        "rules": 4,
+        "start": 2,
+        "feedback": 4,
+        "pace": 3,
+        "distinction": 3
+      },
+      "flags": [],
+      "evidence": {
+        "publisher": "英国 Scouts",
+        "url": "https://www.scouts.org.uk/activities/play-minute-to-win-it/",
+        "original": "Tic tac tweezers"
+      },
+      "evaluator": "gpt-6.2-sol",
+      "evaluationRunId": "/root/wheel_web_judge_s"
+    },
+    {
+      "batch": "i",
+      "candidateId": "candidate-2",
+      "title": "一掌一拳交换",
+      "decision": "revise",
+      "fingerprint": "ebe325bd9dda99a63bdafcff92102b3c47f3162e1de5f3971e3aa3de20f550d2",
+      "score": 78.75,
+      "reason": "无需道具，三次换手的动作直观，漏换由挑战者输，整轮约 10–15 秒。提示以「下一个口令前」定格判断，末次没有下一个口令，玩家可拖延末次交换，裁判也缺少统一截点。",
+      "scores": {
+        "rules": 2,
+        "start": 4,
+        "feedback": 3,
+        "pace": 4,
+        "distinction": 3
+      },
+      "flags": [
+        "host_judgment"
+      ],
+      "revisionNote": "给第三声设同样的一秒判定窗口，例如三次「换」后隔一秒喊「停」，每次只按下一声前的最终手势判定。",
+      "evidence": {
+        "publisher": "University of Birmingham · 双手与手指协调任务",
+        "url": "https://etheses.bham.ac.uk/id/eprint/14458/7/Kim2024PhD.pdf",
+        "original": "Reciprocal palm and fist"
+      },
+      "evaluator": "wheel_web_judge_i",
+      "evaluationRunId": "/root/wheel_web_judge_i"
+    },
+    {
+      "batch": "i",
+      "candidateId": "candidate-4",
+      "title": "盲分正反面",
+      "decision": "revise",
+      "fingerprint": "734e5da1a5240cfbfa895ac066b7004092d96ca739974ef0cdd92dbd9690199e",
+      "score": 72.5,
+      "reason": "一枚硬币即可，用摸面辨别正反有区别，双方输赢条件也明确。简述要求摸边缘，详细规则却要求摸上表面。更关键的是题面先摆放硬币，再让挑战者闭眼，能直接看见朝上的面。",
+      "scores": {
+        "rules": 2,
+        "start": 3,
+        "feedback": 3,
+        "pace": 3,
+        "distinction": 4
+      },
+      "flags": [
+        "host_judgment"
+      ],
+      "revisionNote": "让挑战者先闭眼、出题者再摆硬币，统一规定只摸朝上的币面两秒，并在计时前约定两面的名称。",
+      "evidence": {
+        "publisher": "Fort Wayne Community Schools · 手指操作活动",
+        "url": "https://resources.finalsite.net/images/v1685980345/fwcsk12inus/twbanykrdl2x2ejhyxfu/Activities_to_Promote_Inhand_manipulation_skills.pdf",
+        "original": "Flip a coin in fingers"
+      },
+      "evaluator": "wheel_web_judge_i",
+      "evaluationRunId": "/root/wheel_web_judge_i"
+    },
+    {
+      "batch": "i",
+      "candidateId": "candidate-5",
+      "title": "三币穿门",
+      "decision": "review",
+      "fingerprint": "638e6ffc45d9088e6ab11e50dedf1e5d32787c919e4f5a15ff4c220dd8f669da",
+      "score": 76.25,
+      "reason": "需要同规格三币并摆出两指宽的门和一掌起点。挑战者只弹一次，币体完全穿门、未撞柱才过关，边界清楚。整轮约 18–28 秒，与吹球穿笔门共享过门目标，控制手法不同。",
+      "scores": {
+        "rules": 4,
+        "start": 2,
+        "feedback": 3,
+        "pace": 3,
+        "distinction": 3
+      },
+      "flags": [],
+      "evidence": {
+        "publisher": "Encyclopedia of Games",
+        "url": "https://pedia.games/en/games/penny-football",
+        "original": "Three coin football"
+      },
+      "evaluator": "wheel_web_judge_i",
+      "evaluationRunId": "/root/wheel_web_judge_i"
+    },
+    {
+      "batch": "i",
+      "candidateId": "candidate-6",
+      "title": "掷出再对照",
+      "decision": "review",
+      "fingerprint": "8deb67a2fdc4bf38c7cd8151413141557533a7a361c180b2ad07ccf246972ec5",
+      "score": 76.25,
+      "reason": "准备三骰，先公开掷出目标并留在一侧，再同时掷另两骰一次。桌上有匹配就过关，均不符或超时由挑战者输，掉桌骰如何处理已有规定。整轮约 15–25 秒，和猜大小、比大小同属骰点判定，但改为匹配公开目标。",
+      "scores": {
+        "rules": 4,
+        "start": 2,
+        "feedback": 3,
+        "pace": 3,
+        "distinction": 3
+      },
+      "flags": [],
+      "evidence": {
+        "publisher": "Tally & Table 骰子玩法",
+        "url": "https://tallyandtable.com/dice-games/",
+        "original": "Bunco"
+      },
+      "evaluator": "wheel_web_judge_i",
+      "evaluationRunId": "/root/wheel_web_judge_i"
+    },
+    {
+      "batch": "i",
+      "candidateId": "candidate-7",
+      "title": "币塔顶定点",
+      "decision": "review",
+      "fingerprint": "05b7df4d6c35ac2be2791d95cc704e3391fca276ac140825939ef6a1d6578315",
+      "score": 76.25,
+      "reason": "同规格两币摆好，一枚横捏于另一枚上方两指高。只许松手一次且禁止下按，挑战币停在底币上并离桌即可判定，失败由挑战者输。整轮约 16–25 秒，与杯塔同属叠放，但主动叠杯改为自由落币。",
+      "scores": {
+        "rules": 4,
+        "start": 2,
+        "feedback": 3,
+        "pace": 3,
+        "distinction": 3
+      },
+      "flags": [],
+      "evidence": {
+        "publisher": "英国 Scouts",
+        "url": "https://www.scouts.org.uk/activities/play-minute-to-win-it/",
+        "original": "Coin stacking"
+      },
+      "evaluator": "wheel_web_judge_i",
+      "evaluationRunId": "/root/wheel_web_judge_i"
+    },
+    {
+      "batch": "i",
+      "candidateId": "candidate-8",
+      "title": "纸片掀盖",
+      "decision": "reject",
+      "fingerprint": "3e5d54161061bf673842866c73d9dad1a66fea4cf368cf22e3f8d01d68a90dfb",
+      "score": 63.75,
+      "reason": "瓶盖留在卡上一秒和手摸盖的判定明确。常见瓶盖的盖沿倒扣后贴桌，卡片按规则平贴桌面可能只会推着瓶盖走，现场要先决定能否翘卡边或调整接触位置。道具合适时整轮约 20–30 秒。",
+      "scores": {
+        "rules": 2,
+        "start": 2,
+        "feedback": 3,
+        "pace": 3,
+        "distinction": 3
+      },
+      "flags": [
+        "host_judgment"
+      ],
+      "revisionNote": "补一个普通卡片与瓶盖的短演示，标出卡片插入的位置和允许的入射角，并说明能否先轻推瓶盖再掀起。",
+      "evidence": {
+        "publisher": "哔哩哔哩 · 爆笑办公室Officia 合集",
+        "url": "https://www.bilibili.com/list/628968902/?bvid=BV1iaqwBfEoz&oid=115847817334779",
+        "original": "铲瓶盖"
+      },
+      "evaluator": "wheel_web_judge_i",
+      "evaluationRunId": "/root/wheel_web_judge_i"
+    },
+    {
+      "batch": "i",
+      "candidateId": "candidate-9",
+      "title": "背勺翻盖",
+      "decision": "review",
+      "fingerprint": "6f7299978190263356b643de069a195d141ba3307b26d3d7bda0968bbd9ed364",
+      "score": 81.25,
+      "reason": "倒扣塑料瓶盖并取小勺即可，勺背拨边限一次。瓶盖停稳后看开口方向即可判，四秒不拨也输。说明、取道具和结算约 15–23 秒，和纸片掀盖都操控瓶盖，但翻正后的落地状态与留在卡上的目标不同。",
+      "scores": {
+        "rules": 4,
+        "start": 3,
+        "feedback": 3,
+        "pace": 3,
+        "distinction": 3
+      },
+      "flags": [],
+      "evidence": {
+        "publisher": "Print & Party Games",
+        "url": "https://printandpartygames.com/games/minute-to-win-it/",
+        "original": "Spoon Transfer"
+      },
+      "evaluator": "wheel_web_judge_i",
+      "evaluationRunId": "/root/wheel_web_judge_i"
+    },
+    {
+      "batch": "i",
+      "candidateId": "candidate-10",
+      "title": "吹球穿笔门",
+      "decision": "review",
+      "fingerprint": "994a3beb3235b79240b8befa112040ab92fac0f46942d67b958e5c8744cbba2a",
+      "score": 72.5,
+      "reason": "需找到乒乓球并摆出两笔尖和起点，五秒内可连续吹，球体完整越过两笔尖连线才过关，碰笔、绕行、超时由挑战者输。道具在手边时约 20–30 秒，与三币穿门共享限时控物过门的核心和判负，只换推进方式与道具。",
+      "scores": {
+        "rules": 4,
+        "start": 2,
+        "feedback": 3,
+        "pace": 3,
+        "distinction": 2
+      },
+      "flags": [],
+      "evidence": {
+        "publisher": "Greenlight",
+        "url": "https://greenlight.com/learning-center/parenting-and-family/minute-to-win-it-games-for-kids",
+        "original": "Ping pong blow"
+      },
+      "evaluator": "wheel_web_judge_i",
+      "evaluationRunId": "/root/wheel_web_judge_i"
+    },
+    {
+      "batch": "t",
+      "candidateId": "candidate-5",
+      "title": "推片过短线",
+      "decision": "review",
+      "fingerprint": "d0d0d73b66897552351788f821318ccf521f3090ed77ac34acd4d1e7f362b3b7",
+      "score": 78.75,
+      "reason": "不离座，零道题且无需题。纸边外一指摆小片，挑战者只用大圆片压小片远纸边的一缘一次；整片五秒内落纸算过，未落整片、碰手、落桌外或超时则挑战者输，无平局。合适圆片在手时约20–30秒，片缘厚度与桌面会影响起跳。压片起跳有别于硬币旋转及两指夹纸。",
+      "scores": {
+        "rules": 3,
+        "start": 2,
+        "feedback": 4,
+        "pace": 3,
+        "distinction": 4
+      },
+      "flags": [],
+      "evidence": {
+        "publisher": "Boise Art Museum",
+        "url": "https://boiseartmuseum.org/wp-content/uploads/2020/05/Tiddlywinks-and-Pick-Up-Sticks.pdf",
+        "original": "Tiddlywinks"
+      },
+      "evaluator": "GPT-6",
+      "evaluationRunId": "/root/wheel_web_judge_t"
+    },
+    {
+      "batch": "t",
+      "candidateId": "candidate-7",
+      "title": "三掷留最高",
+      "decision": "review",
+      "fingerprint": "006979e7236790053993562f480a1daeede6bbabfd2b7397a5b747d4d89f9bb2",
+      "score": 80,
+      "reason": "不离座，零道题且无需题。挑战者依次掷三、二、一颗，每次留当前最高面值，十秒内累计十五点即过；落桌外、超时或不足十五点就输。并列最大骰留哪颗不影响结果，单人回合无平局。三颗骰已就近时含讲解与计分约20–28秒，斜骰面在边缘情况需要约定。与猜大小、比大小共享道具，但按轮保留和定总分不同。",
+      "scores": {
+        "rules": 3,
+        "start": 3,
+        "feedback": 4,
+        "pace": 3,
+        "distinction": 3
+      },
+      "flags": [],
+      "evidence": {
+        "publisher": "Tally & Table 骰子玩法",
+        "url": "https://tallyandtable.com/dice-games/",
+        "original": "Going to Boston"
+      },
+      "evaluator": "GPT-6",
+      "evaluationRunId": "/root/wheel_web_judge_t"
+    },
+    {
+      "batch": "t",
+      "candidateId": "candidate-8",
+      "title": "背勺翻盖",
+      "decision": "admit",
+      "fingerprint": "e9e10a7a33460dc6ce2c2e09e8125040e577fdb70f13a9a34cda6ddd7aa337cc",
+      "score": 90,
+      "reason": "不离座，零道题且无需题。挑战者把瓶盖开口朝下放桌，用握住的勺背自下向上拨边一次；瓶盖开口向上停稳才过，手接、侧躺、掉桌或超时则挑战者输，无平局。勺和瓶盖在桌边时含演示约14–21秒。工具拨翻后以朝向判定，与桌边竖笔和纸团夹取不同。",
+      "scores": {
+        "rules": 4,
+        "start": 3,
+        "feedback": 4,
+        "pace": 3,
+        "distinction": 4
+      },
+      "flags": [],
+      "evidence": {
+        "publisher": "Print & Party Games",
+        "url": "https://printandpartygames.com/games/minute-to-win-it/",
+        "original": "Spoon Transfer"
+      },
+      "evaluator": "GPT-6",
+      "evaluationRunId": "/root/wheel_web_judge_t"
+    },
+    {
+      "batch": "t",
+      "candidateId": "candidate-9",
+      "title": "顺序一眼记",
+      "decision": "reject",
+      "fingerprint": "48da9da32acacd082fc71cc31f9a7ac1102f9a2c60e72d2db8a545fd3f7a60e9",
+      "score": 72.5,
+      "reason": "不离座，零道书面题，自带杯筷纸这一组可直接排成答案，主持人无需编题。玩家看一秒后闭眼，从右往左在两秒内说齐；全对出题者输，否则挑战者输，无平局，含摆物和说明约15–22秒。归档反序三词 DG090 同样是短时记住三项并倒序复述，实物提供视觉材料，判定仍是三项倒序记忆。",
+      "scores": {
+        "rules": 3,
+        "start": 3,
+        "feedback": 4,
+        "pace": 3,
+        "distinction": 1
+      },
+      "flags": [
+        "duplicate"
+      ],
+      "revisionNote": "若继续作为独立款，可改为只报发生换位的两件实物，固定一轮先看原序、闭眼后只互换两件，避免与反序三词使用同一核心动作。",
+      "evidence": {
+        "publisher": "英国 Scouts · Kim's Game",
+        "url": "https://www.scouts.org.uk/activities/play-kims-game/",
+        "original": "Kim's Game"
+      },
+      "evaluator": "GPT-6",
+      "evaluationRunId": "/root/wheel_web_judge_t"
+    },
+    {
+      "batch": "t",
+      "candidateId": "candidate-10",
+      "title": "双筷顺着圈",
+      "decision": "reject",
+      "fingerprint": "ce50561c18cecd288238f372f9691655f1d6f69bf17241a412458a391368629e",
+      "score": 67.5,
+      "reason": "不离座，零道题且无需题。挑战者只用一根筷子依次挑圈并穿入别人竖握的筷，六秒两个都套上过关，摸圈或超时挑战者输；持杆者移动来协助则其输。轻微晃动与主动移杆协助难以客观划界，且两人同违例没有明确判法。道具齐时约20–30秒。挑起再从顶端套入的精细动作区别于已有摆放和夹取。",
+      "scores": {
+        "rules": 2,
+        "start": 2,
+        "feedback": 3,
+        "pace": 3,
+        "distinction": 4
+      },
+      "flags": [
+        "host_judgment"
+      ],
+      "revisionNote": "明确持杆手抵在桌面固定点，筷尖横移即判持杆者违规，并说明双方同违例的判法。补一幅标出握位、筷尖和挑圈入杆路径的图或短演示。",
+      "evidence": {
+        "publisher": "North Carolina Association of Student Councils 玩法手册",
+        "url": "https://www.ncasc.us/uploads/1/6/2/7/16272292/minute_to_win_it_packet.pdf",
+        "original": "Nutstacker"
+      },
+      "evaluator": "GPT-6",
+      "evaluationRunId": "/root/wheel_web_judge_t"
+    },
+    {
+      "batch": "t",
+      "candidateId": "candidate-11",
+      "title": "弹币过杯沿",
+      "decision": "revise",
+      "fingerprint": "bcaac9b7585e101e33a84370523548613d3e2b36ec23f9284f71577ffe8382ce",
+      "score": 70,
+      "reason": "不离座，零道题且无需题。挑战者朝固定纸杯前的桌面弹一次硬币，必须先触桌并留在杯里才过；直入、没入杯或超时即输，无平局。卡面只说握币并弹放，未给硬币在手上的起始位置或使它抬跳的出手方式；含现场解释约20–30秒。与一球投杯及本包弹球杯接共用杯目标，一次弹桌和固定杯有差别。",
+      "scores": {
+        "rules": 2,
+        "start": 3,
+        "feedback": 4,
+        "pace": 3,
+        "distinction": 2
+      },
+      "flags": [
+        "host_judgment"
+      ],
+      "revisionNote": "补一个可复现的起手姿势、手指出力方向和能配合币弹跳的杯高，用短演示标明首次落桌区域；现场试过以后再定三秒内的成功界线。",
+      "evidence": {
+        "publisher": "Walmart Games 2024 挑战手册",
+        "url": "https://www.walmartworld.com/content/dam/wholehealth/documents/MinutetoWinItRules9.12.24.pdf",
+        "original": "Quarters"
+      },
+      "evaluator": "GPT-6",
+      "evaluationRunId": "/root/wheel_web_judge_t"
+    },
+    {
+      "batch": "t",
+      "candidateId": "candidate-12",
+      "title": "双人吹球越边",
+      "decision": "reject",
+      "fingerprint": "e348f360a9e84f0b4ed26e148c9d8536e37213b52ed2ee10b7c93220e01ab0b8",
+      "score": 57.5,
+      "reason": "对坐者可不离座，零道题且无需题。两人用筷划各自底线并吹桌中乒乓球，球越谁的一端或谁用筷挡球则谁输；侧出或五秒没越线都平局，无受罚者。筷与桌沿是否留距离、球何时算完全越线和移线如何处罚均不明确。含摆球划线约18–27秒即可结束一回合，判不出输家时没有补判。对抗式吹球区别于轮盘已有的投杯和桌面平衡。",
+      "scores": {
+        "rules": 2,
+        "start": 2,
+        "feedback": 1,
+        "pace": 3,
+        "distinction": 4
+      },
+      "flags": [
+        "host_judgment",
+        "game_no_loser"
+      ],
+      "revisionNote": "固定两端底线与桌沿的距离，并用示意图标出底线、侧界和完全越线的判定；写清移线判负，再为侧出或五秒未过线补一个可立即决定输家的平局规则。",
+      "evidence": {
+        "publisher": "University of California 4-H 手册",
+        "url": "https://ucanr.edu/sites/default/files/2022-02/362970.pdf",
+        "original": "Ping Pong Soccer"
+      },
+      "evaluator": "GPT-6",
+      "evaluationRunId": "/root/wheel_web_judge_t"
+    },
+    {
+      "batch": "j",
+      "candidateId": "candidate-1",
+      "title": "隔桌打平结",
+      "decision": "revise",
+      "fingerprint": "4963d66aca3b4f6fd6ca4ed54230a1eaba12ede0a060282bcff6616f87b6c9d4",
+      "score": 73.75,
+      "reason": "可原位坐着玩；题卡含一道完整操作题。先拿一根拆下的鞋带，交叉打两次并轻拉；六秒内打成平结过关，反绕、未紧或超时由挑战者受罚，无平局。取带、演示、打结到核对约20–30秒。平结结构和牢度是主要判定，与池中其他桌面手巧任务有可辨差异。",
+      "scores": {
+        "rules": 3,
+        "start": 2,
+        "feedback": 3,
+        "pace": 3,
+        "distinction": 4
+      },
+      "flags": [],
+      "revisionNote": "补一张两种颜色的带端交叉示意，并用两端拉紧后绳股是否成对并排来区分平结与同向结。",
+      "evidence": {
+        "publisher": "英国 Scouts · Tie the tarp",
+        "url": "https://www.scouts.org.uk/activities/tie-the-tarp/",
+        "original": "Tie the tarp"
+      },
+      "evaluator": "gpt-6.2-sol",
+      "evaluationRunId": "/root/wheel_web_judge_j"
+    },
+    {
+      "batch": "j",
+      "candidateId": "candidate-2",
+      "title": "红黑两次",
+      "decision": "review",
+      "fingerprint": "1acd12a76701998b77d3075de727076e378191afe98983ec66884a5821e64d52",
+      "score": 77.5,
+      "reason": "全程原位坐；题卡是一道完整翻牌挑战，牌堆现出题。每翻一张前猜红或黑，五秒内连中两张才过关；首错或超时挑战者受罚，无平局。现取牌、去王、讲解及结算约15–25秒。连续盲猜的判负结构近于 DG043 猜单双，但改成牌色且要连对两张。",
+      "scores": {
+        "rules": 4,
+        "start": 2,
+        "feedback": 4,
+        "pace": 3,
+        "distinction": 2
+      },
+      "flags": [],
+      "evidence": {
+        "publisher": "Bicycle Cards · Red or Black",
+        "url": "https://bicyclecards.com/how-to-play/red-or-black",
+        "original": "Red or Black"
+      },
+      "evaluator": "gpt-6.2-sol",
+      "evaluationRunId": "/root/wheel_web_judge_j"
+    },
+    {
+      "batch": "j",
+      "candidateId": "candidate-3",
+      "title": "骨牌一格接起",
+      "decision": "revise",
+      "fingerprint": "9f3a216f649087c69ed043d55e6e57213860d077f467d5e4e30b69b9f833f60a",
+      "score": 78.75,
+      "reason": "原位即可；题卡给两道完整题，均有候选和答案。一组读完后三秒内从三项中指或念一块，与指定点数匹配即过关，答错或超时是挑战者受罚，无平局。讲规则、读组选项及结算约15–20秒。与 DG123 的听选项快答近似，端点匹配的判断方式不同。题面称方框左接右却无方框，结算又允许任一端匹配，主持人要先统一接法。",
+      "scores": {
+        "rules": 2,
+        "start": 4,
+        "feedback": 4,
+        "pace": 3,
+        "distinction": 3
+      },
+      "flags": [
+        "host_judgment"
+      ],
+      "revisionNote": "删掉方框和左右起始的叙述，明确骨牌可转向，候选任一端等于指定点数即可；如保留左右接法，给出摆放示意并据此重核选项。",
+      "evidence": {
+        "publisher": "Pagat · Draw Dominoes",
+        "url": "https://www.pagat.com/domino/line/draw.html",
+        "original": "Draw Dominoes"
+      },
+      "evaluator": "gpt-6.2-sol",
+      "evaluationRunId": "/root/wheel_web_judge_j"
+    },
+    {
+      "batch": "j",
+      "candidateId": "candidate-4",
+      "title": "一指穿两环",
+      "decision": "revise",
+      "fingerprint": "36fc27413e8e99ddbae71ff7bf4b46521e064a60cd0517ed2c0d98fe8a572f2e",
+      "score": 78.75,
+      "reason": "道具齐备可原位坐；题卡含一道任务。同桌持稳鞋带硬头，挑战者用一只手逐个穿两环且不能碰线头；五秒内两环留在线上过关，否则挑战者受罚，无平局。试孔径、摆两环、说明及裁定约20–30秒。池内已有单手转移物件，这题以逐个对孔穿线为核心。",
+      "scores": {
+        "rules": 3,
+        "start": 2,
+        "feedback": 4,
+        "pace": 3,
+        "distinction": 4
+      },
+      "flags": [],
+      "revisionNote": "标题改为「单手穿两环」，与可以用一只手抓环的正文一致。",
+      "evidence": {
+        "publisher": "Tally & Table",
+        "url": "https://tallyandtable.com/60-second-party-games/",
+        "original": "Cereal necklace"
+      },
+      "evaluator": "gpt-6.2-sol",
+      "evaluationRunId": "/root/wheel_web_judge_j"
+    },
+    {
+      "batch": "j",
+      "candidateId": "candidate-5",
+      "title": "吸起纸片换区",
+      "decision": "reject",
+      "fingerprint": "717c3ff852f0a1d4cfe4711a8149633edc4897a5e4b63836b2f66e3e942adb93",
+      "score": 68.75,
+      "reason": "道具到位即可原位坐；题卡含一道任务。参与者用自己的吸管轻吸纸片，移到杯口并松吸；五秒内进杯过关，违规或超时由挑战者受罚，无平局。取并摆好三个物品、讲解到裁定约18–30秒。与 DG151 同为送纸进杯，吸附搬运和投掷不同。「碰手」没说谁碰什么，按规定握吸管本身便用手，裁定需补边界。",
+      "scores": {
+        "rules": 2,
+        "start": 2,
+        "feedback": 4,
+        "pace": 3,
+        "distinction": 3
+      },
+      "flags": [
+        "host_judgment"
+      ],
+      "revisionNote": "明确可以用手握吸管，从开始到进杯任何一只手都不得接触纸片；纸片以不粘桌的干纸面预置。",
+      "evidence": {
+        "publisher": "MadBright · One-Minute Party Games",
+        "url": "https://madbright.com/party-games/one-minute-games",
+        "original": "Straw paper pickup"
+      },
+      "evaluator": "gpt-6.2-sol",
+      "evaluationRunId": "/root/wheel_web_judge_j"
+    },
+    {
+      "batch": "j",
+      "candidateId": "candidate-7",
+      "title": "两手指尖加法",
+      "decision": "revise",
+      "fingerprint": "da7e6ca976a56e5af39a5290696bc9bd0b8031dab1b6d3249d6e9841b180f8ab",
+      "score": 83.75,
+      "reason": "原位两人空手开玩；题卡含一道完整对抗。各从一根手指起，轮流轻点对手并把己方根数加给对方，达五、加错或超时者受罚，无平局。讲加法加上三轮动作约15–20秒。按从一根开始、轮盘抽中者先手算，状态必为 1:1、1:2、3:2、3:5，双方无可选择的手，正常对局固定后手输；与 DG075 同属手指数递增，但既有规则逢五归一，未达实质重复。",
+      "scores": {
+        "rules": 4,
+        "start": 4,
+        "feedback": 4,
+        "pace": 3,
+        "distinction": 1
+      },
+      "flags": [],
+      "revisionNote": "改成各伸两只手，每轮可在自己仍有效的手和对方仍有效的手之间选目标，补清归零或出局规则，并设总回合上限。",
+      "evidence": {
+        "publisher": "Early Family Math · Chopsticks Hand Game",
+        "url": "https://earlyfamilymath.org/activities/chopsticks-hand-game/",
+        "original": "Chopsticks Hand Game"
+      },
+      "evaluator": "gpt-6.2-sol",
+      "evaluationRunId": "/root/wheel_web_judge_j"
+    },
+    {
+      "batch": "j",
+      "candidateId": "candidate-8",
+      "title": "翻扑克牌找人头",
+      "decision": "review",
+      "fingerprint": "31436a8a2b76a77e2c1b564098393eb5015f7cf8be10d0e1429bbc2f7e49c0f8",
+      "score": 75,
+      "reason": "两人可原位坐；题卡含一道任务，实际牌面由扣好的两张牌给出。主持人翻亮，挑战者两秒内拍全 J/Q/K 并避开其他牌。误拍、漏拍或超时由挑战者受罚，无平局。从挑两张、扣放、说明到判定约15–22秒。与 DG078 类同为只响应指定目标，但这题是视觉识别且要拍全两个可能目标。",
+      "scores": {
+        "rules": 3,
+        "start": 2,
+        "feedback": 4,
+        "pace": 3,
+        "distinction": 3
+      },
+      "flags": [],
+      "evidence": {
+        "publisher": "Pagat · Slapjack",
+        "url": "https://www.pagat.com/war/slapjack.html",
+        "original": "Slapjack"
+      },
+      "evaluator": "gpt-6.2-sol",
+      "evaluationRunId": "/root/wheel_web_judge_j"
+    },
+    {
+      "batch": "j",
+      "candidateId": "candidate-9",
+      "title": "三指转笔半周",
+      "decision": "revise",
+      "fingerprint": "9a3be3dbed94e458fd7f28eb454347cad10baa780975d7ce19929f2b31447b98",
+      "score": 80,
+      "reason": "取手边一支有盖轻笔后原位坐；题卡含一道任务。三指捏中段，把笔在空中转到笔帽朝右并握稳；掉笔、碰桌或超时由挑战者受罚，无平局。取笔、展示握法、计时约15–18秒。与 DG157 共用笔类道具，但该题看悬空转向而非桌面立住。",
+      "scores": {
+        "rules": 3,
+        "start": 3,
+        "feedback": 4,
+        "pace": 3,
+        "distinction": 3
+      },
+      "flags": [],
+      "revisionNote": "把「不可抛笔或碰身体」写入最后一条判负条件，统一把违规判作挑战者输。",
+      "evidence": {
+        "publisher": "Fort Wayne Community Schools · 手指操作活动",
+        "url": "https://resources.finalsite.net/images/v1685980345/fwcsk12inus/twbanykrdl2x2ejhyxfu/Activities_to_Promote_Inhand_manipulation_skills.pdf",
+        "original": "Palm to fingertip"
+      },
+      "evaluator": "gpt-6.2-sol",
+      "evaluationRunId": "/root/wheel_web_judge_j"
+    },
+    {
+      "batch": "u",
+      "candidateId": "candidate-1",
+      "title": "单手穿两环",
+      "decision": "review",
+      "fingerprint": "df2a0c6f2a3ebde49c3b8f5585e684de7331dcf49da8396fba3282dd067e4e83",
+      "score": 75,
+      "reason": "两人原位坐，零道口头题。搭档固定鞋带塑料头，挑战者单手把两个现成圆环逐个穿在带上。两环在五秒内留在带上就过关；挑战者换手或超时输，搭档移动带头帮穿则由搭档输。双方同一刻违规时未规定优先级，通常无需处理。道具在桌边时，摆放、讲清和结算约18–25秒；匹配的圆环和鞋带需要提前准备。",
+      "scores": {
+        "rules": 3,
+        "start": 2,
+        "feedback": 4,
+        "pace": 3,
+        "distinction": 3
+      },
+      "flags": [],
+      "evidence": {
+        "publisher": "Tally & Table",
+        "url": "https://tallyandtable.com/60-second-party-games/",
+        "original": "Cereal necklace"
+      },
+      "evaluator": "GPT-6",
+      "evaluationRunId": "/root/wheel_web_judge_u"
+    },
+    {
+      "batch": "u",
+      "candidateId": "candidate-2",
+      "title": "听完再接纸",
+      "decision": "review",
+      "fingerprint": "ede72d40e450d49117e9bb75bc7e565facdbfc18867bf7aa8489a0b0f715a349",
+      "score": 80,
+      "reason": "两人原位对坐，零道题，两条固定口令。放纸方在摊开的手掌上方放下纸团，挑战者听「接」才接，听「放」则让纸团落桌。做反、接漏或抢动的挑战者输，放纸方过早或五秒不放则输，按先发生的错误判；若真同时违规则未指定平局处置。含揉纸、摆手、解释和判罚约15–22秒。相比接落尺增加口令控制的接或不接，成败也不比较下落距离。",
+      "scores": {
+        "rules": 3,
+        "start": 3,
+        "feedback": 4,
+        "pace": 3,
+        "distinction": 3
+      },
+      "flags": [],
+      "evidence": {
+        "publisher": "英国 Scouts · Heads or Hands",
+        "url": "https://www.scouts.org.uk/activities/heads-or-hands/",
+        "original": "Heads or Hands"
+      },
+      "evaluator": "GPT-6",
+      "evaluationRunId": "/root/wheel_web_judge_u"
+    },
+    {
+      "batch": "u",
+      "candidateId": "candidate-3",
+      "title": "一句点名找对牌",
+      "decision": "revise",
+      "fingerprint": "a8bffbc02902081142537daaffa76b4f8fb70043989578f12ff82d6d44bcf3cf",
+      "score": 71.25,
+      "reason": "两人原位坐，零道固定题。挑战者读出手中点数，双方翻牌，未同点就补翻一次；任一次同点过关，报错、超时或补牌不匹配则挑战者输，点数打平正是成功条件。已经去王、可直接抽牌时，听规则到结算约15–22秒。除读出自己牌点以外，成败主要由抽牌决定，搭档也不实际寻找牌。",
+      "scores": {
+        "rules": 3,
+        "start": 2,
+        "feedback": 4,
+        "pace": 3,
+        "distinction": 2
+      },
+      "flags": [],
+      "revisionNote": "将摘要改成「报点翻牌，对方同点或补牌同点就过关」。若保留双人挑战定位，可增加能影响成败的一次明牌选择，并明确其时限和唯一结算方式。",
+      "evidence": {
+        "publisher": "英国 Scouts · 纸牌玩法清单",
+        "url": "https://www.scouts.org.uk/news/2023/december/10-fast-and-fun-card-games-for-scouts/",
+        "original": "Go Fish"
+      },
+      "evaluator": "GPT-6",
+      "evaluationRunId": "/root/wheel_web_judge_u"
+    },
+    {
+      "batch": "u",
+      "candidateId": "candidate-7",
+      "title": "同拍连三次",
+      "decision": "review",
+      "fingerprint": "70fda6975c34f25e281c68bbf608112659adbf858b3620b2acf45cb7a4d62110",
+      "score": 81.25,
+      "reason": "两名挑战者原位面对面坐，无道具，零道题，另需主持人匀速数六拍。奇数拍自己的手，偶数双手轻碰搭档；先错或慢一拍者输，同时犯规两人输，全对一起过关。对齐坐姿、说明、数六拍到结算约16–22秒。与已归档同拍接住都是双人同步拍手，但这里还有固定自己拍与对拍的切换规则。",
+      "scores": {
+        "rules": 3,
+        "start": 4,
+        "feedback": 4,
+        "pace": 3,
+        "distinction": 2
+      },
+      "flags": [],
+      "evidence": {
+        "publisher": "Pass & Play Games",
+        "url": "https://passandplaygames.com/blog/hand-games-for-two",
+        "original": "Clapping games"
+      },
+      "evaluator": "GPT-6",
+      "evaluationRunId": "/root/wheel_web_judge_u"
+    },
+    {
+      "batch": "u",
+      "candidateId": "candidate-8",
+      "title": "纸片翻面不离桌",
+      "decision": "revise",
+      "fingerprint": "2aa94e01432f97bd9cfd743798bb84febae96a9b583a9e8b0c49b415b2ab4db7",
+      "score": 73.75,
+      "reason": "挑战者原位坐，零道题。用单食指按拨桌上纸片，四秒内让无标记面朝上且松手就过关，用其他指头、把纸弄下桌或超时则挑战者输，无双方平局。拿现成扑克牌时约15–22秒。卡中无操作图，题名「不离桌」和正文「不能把纸带下桌沿」对纸片短暂全部腾空的判定不同，平贴桌面的牌也缺少可照做的起手示例。",
+      "scores": {
+        "rules": 2,
+        "start": 3,
+        "feedback": 4,
+        "pace": 3,
+        "distinction": 3
+      },
+      "flags": [
+        "host_judgment"
+      ],
+      "revisionNote": "明确可否短暂腾空。若要求始终接触桌面，可给三帧图或文字演示：用食指拨起一条边，另一条边仍触桌，再推过竖直位置翻面。",
+      "evidence": {
+        "publisher": "Fort Wayne Community Schools · 手指操作活动",
+        "url": "https://resources.finalsite.net/images/v1685980345/fwcsk12inus/twbanykrdl2x2ejhyxfu/Activities_to_Promote_Inhand_manipulation_skills.pdf",
+        "original": "Finger manipulation"
+      },
+      "evaluator": "GPT-6",
+      "evaluationRunId": "/root/wheel_web_judge_u"
+    }
+  ]
+}

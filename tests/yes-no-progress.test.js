@@ -45,6 +45,6 @@ test('进度摘要包含总数、已看数量和整数百分比', () => {
   assert.deepEqual(summary, {
     totalCount: QUESTION_BANK.questions.length,
     seenCount: 2,
-    percent: 1
+    percent: Math.round(200 / QUESTION_BANK.questions.length)
   })
 })

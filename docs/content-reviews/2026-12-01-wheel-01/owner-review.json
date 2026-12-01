@@ -1,0 +1,22 @@
+{
+  "batchId": "2026-12-01-wheel-01",
+  "contentVersion": "1.2.8",
+  "rubricVersion": "party-rubric-5",
+  "gamePropPolicy": "venue-ready-2",
+  "records": [
+    {
+      "candidateId": "W01-001",
+      "fingerprint": "12ec3a2152f0351240f3b9f5f2e4c889ecffec3e04e70c21f2e4f4bc218cca04",
+      "modelScore": 80,
+      "modelRecommendation": "revise",
+      "ownerScore": null,
+      "ownerDecision": "入库",
+      "ownerFeedback": "没问题，录入到游戏轮盘中",
+      "resolution": "用户明确同意保留已评版本，原评分和改稿建议继续留档。",
+      "executionStatus": "imported",
+      "publishedId": "DG214",
+      "appliedContentVersion": "1.2.9",
+      "defaultWheel": true
+    }
+  ]
+}

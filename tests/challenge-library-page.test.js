@@ -26,7 +26,10 @@ test('轮盘题库注册为独立页面，直接展示全部玩法', () => {
   assert.equal(page.data.filteredGames.length, DRINKING_GAMES.length)
   assert.equal(new Set(page.data.filteredGames.map((game) => game.id)).size, DRINKING_GAMES.length)
   assert.equal(page.data.filteredGames[0].id, 'DG001')
-  assert.equal(page.data.filteredGames.find((game) => game.id === 'DG073').title, '飞花令')
+  assert.equal(page.data.filteredGames.find((game) => game.id === 'DG042').requiresPrep, false)
+  assert.equal(page.data.filteredGames.some((game) => game.id === 'DG166'), false)
+  assert.equal(page.data.filteredGames.some((game) => game.id === 'DG073'), false)
+  assert.equal(require('../data/disabled-content-bank.json').items.find((item) => item.id === 'DG073').content['游戏名'], '飞花令')
   assert.equal(page.data.expandedGameId, '')
 })
 

@@ -10,6 +10,8 @@ const {
   createRuntimeGameBank
 } = require('./generate-drinking-game-bank')
 
+const { validatePromptBank } = require('./generate-party-prompt-bank')
+
 const DEFAULT_SOURCE_PATH = path.join(__dirname, '..', 'data', 'content-bank.json')
 
 function assert(condition, message) {
@@ -27,6 +29,16 @@ function validateContentBank(contentBank) {
 
   validateQuestionBank(contentBank.question_bank)
   validateGameBank(contentBank.wheel_bank)
+  if (contentBank.party_prompt_bank !== undefined) validatePromptBank(contentBank.party_prompt_bank)
+  if (contentBank.edition !== undefined) {
+    assert(Number.isSafeInteger(contentBank.edition) && contentBank.edition >= 1, "题库版次须为正整数")
+    const banks = { Q: contentBank.question_bank.questions, DG: contentBank.wheel_bank.games,
+      G: contentBank.party_prompt_bank.garden, F: contentBank.party_prompt_bank.poetry }
+    for (const [prefix, items] of Object.entries(banks)) {
+      const highest = Math.max(0, ...items.map(({ id }) => Number(id?.slice(prefix.length)) || 0))
+      assert(Number.isSafeInteger(contentBank.next_ids?.[prefix]) && contentBank.next_ids[prefix] > highest, "ID 分配游标无效：" + prefix)
+    }
+  }
 }
 
 function createRuntimeBanks(contentBank) {
@@ -62,6 +74,11 @@ function writeRuntimeBanks(contentBank, projectRoot = path.join(__dirname, '..')
     renderRuntimeModule('wheel_bank', runtimeBanks.wheelBank),
     'utf8'
   )
+
+  if (contentBank.party_prompt_bank) {
+    const promptOutputPath = path.join(projectRoot, 'data', 'party-prompt-bank.js')
+    fs.writeFileSync(promptOutputPath, renderRuntimeModule('party_prompt_bank', contentBank.party_prompt_bank), 'utf8')
+  }
 
   return {
     ...runtimeBanks,

@@ -1,5 +1,6 @@
 const {
   DRINKING_GAMES,
+  BAR_READY_GAMES,
   WHEEL_SEGMENT_COUNT,
   createGameSpin
 } = require('../../utils/challenge-wheel')
@@ -31,11 +32,13 @@ function createWheelItems() {
 Page({
   data: {
     wheelItems: createWheelItems(),
+    wheelStartRotation: 0,
     wheelRotation: 0,
     isSpinning: false,
     selectedGame: null,
     previewTitle: '',
-    gameCount: DRINKING_GAMES.length
+    gameCount: BAR_READY_GAMES.length,
+    libraryCount: DRINKING_GAMES.length
   },
 
   onSpin() {
@@ -43,37 +46,46 @@ Page({
       return
     }
 
-    const spin = createGameSpin(DRINKING_GAMES.length, this.data.wheelRotation)
-    this.pendingGameIndex = spin.gameIndex
+    const spin = createGameSpin(BAR_READY_GAMES, this.data.wheelRotation)
+    this.pendingSpin = spin
     this.setData({
+      wheelStartRotation: this.data.wheelRotation,
       wheelRotation: spin.rotation,
       isSpinning: true,
       selectedGame: null
     })
-    this.previewIndex = (spin.gameIndex + 11) % DRINKING_GAMES.length
+    this.previewIndex = (spin.gameIndex + 11) % BAR_READY_GAMES.length
     this.startPreview()
 
     this.spinTimer = setTimeout(() => {
-      this.finishSpin(this.pendingGameIndex)
+      if (this.pendingSpin === spin) this.finishSpin(spin.gameIndex)
     }, WHEEL_DURATION)
   },
 
+  onSkipSpin() {
+    if (this.pendingSpin) this.finishSpin(this.pendingSpin.gameIndex)
+  },
+
   finishSpin(gameIndex) {
+    this.pendingSpin = null
     this.clearSpinTimers()
     this.setData({
       isSpinning: false,
+      wheelRotation: this.data.wheelRotation % 360,
       previewTitle: '',
-      selectedGame: DRINKING_GAMES[gameIndex]
+      selectedGame: BAR_READY_GAMES[gameIndex]
     })
   },
 
   startPreview() {
     if (this.previewTimer != null) return
-    this.setData({ previewTitle: DRINKING_GAMES[this.previewIndex].title })
+    this.setData({ previewTitle: BAR_READY_GAMES[this.previewIndex].title })
     // 名称轮播只营造抽取过程，不参与最终随机结果的计算。
+    const spin = this.pendingSpin
     this.previewTimer = setInterval(() => {
-      this.previewIndex = (this.previewIndex + 7) % DRINKING_GAMES.length
-      this.setData({ previewTitle: DRINKING_GAMES[this.previewIndex].title })
+      if (this.pendingSpin !== spin) return
+      this.previewIndex = (this.previewIndex + 7) % BAR_READY_GAMES.length
+      this.setData({ previewTitle: BAR_READY_GAMES[this.previewIndex].title })
     }, PREVIEW_INTERVAL)
   },
 
@@ -102,6 +114,7 @@ Page({
   },
 
   onUnload() {
+    this.pendingSpin = null
     this.clearSpinTimers()
   },
 

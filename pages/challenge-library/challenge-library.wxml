@@ -28,6 +28,7 @@
       <text class="library-card__number">{{item.ordinal}}</text>
       <view class="library-card__heading">
         <text class="library-card__title">{{item.title}}</text>
+        <text wx:if="{{item.requiresPrep}}" class="library-card__summary">需自备道具</text>
         <text class="library-card__summary">{{item.summary}}</text>
       </view>
       <text class="library-card__arrow" aria-hidden="true">{{expandedGameId === item.id ? '−' : '+'}}</text>
@@ -37,6 +38,11 @@
       <view wx:for="{{item.steps}}" wx:for-item="step" wx:for-index="stepIndex" wx:key="*this" class="library-step">
         <text class="library-step__number">{{stepIndex + 1}}</text>
         <text class="library-step__copy">{{step}}</text>
+      </view>
+      <image wx:if="{{item.illustration}}" class="library-illustration" src="{{item.illustration}}" mode="widthFix" aria-label="{{item.illustrationAlt}}" />
+      <view wx:if="{{item.examples}}" class="library-tips">
+        <text class="library-detail__heading">现成题目</text>
+        <text wx:for="{{item.examples}}" wx:for-item="example" wx:key="*this" class="library-tip">{{example}}</text>
       </view>
       <view class="library-tips">
         <text class="library-detail__heading">现场提示</text>

@@ -66,17 +66,17 @@ test('匿名红黑提示牌只读，帮助提供准备事项，国王登场图�
   assert.ok(fs.existsSync(path.join(__dirname, '../assets/old-man/king-wish.png')))
 })
 
-test('首页用同一套卡片呈现全部六个游戏', () => {
+test('首页用同一套卡片呈现全部游戏', () => {
   const template = readProjectFile('pages/index/index.wxml')
 
   assert.ok(template.includes('wx:for="{{games}}"'))
-  assert.ok(template.includes('class="game-card game-card--{{item.theme}}"'))
+  assert.ok(template.includes('class="game-card game-card--{{item.theme}} game-card--cols-{{item.columns}}"'))
   assert.ok(template.includes('{{item.title}}'))
   assert.ok(template.includes('{{item.shortDescription}}'))
   assert.equal((template.match(/wx:for="\{\{games\}\}"/g) || []).length, 1)
 })
 
-test('Pop Card 首页使用设计 Token、双行 Hero 和固定双列卡片', () => {
+test('Pop Card 首页使用设计 Token、双行 Hero 和四排卡片', () => {
   const appStyles = readProjectFile('app.wxss')
   const template = readProjectFile('pages/index/index.wxml')
   const styles = readProjectFile('pages/index/index.wxss')
@@ -91,13 +91,16 @@ test('Pop Card 首页使用设计 Token、双行 Hero 和固定双列卡片', ()
   assert.equal(styles.includes('gradient('), false)
 })
 
-test('首页两列由同一网格分配，避免 rpx 取整后两卡加间距超宽', () => {
+test('首页四排跨度由同一网格分配，避免窄屏取整溢出', () => {
   const styles = readProjectFile('pages/index/index.wxss')
   const grid = styles.match(/\.game-grid\s*\{([^}]+)\}/s)[1]
   const card = styles.match(/\.game-card\s*\{([^}]+)\}/s)[1]
 
   assert.match(grid, /display:\s*grid/)
-  assert.match(grid, /grid-template-columns:\s*repeat\(2,\s*minmax\(0,\s*1fr\)\)/)
+  assert.match(grid, /grid-template-columns:\s*repeat\(6,\s*minmax\(0,\s*1fr\)\)/)
+  for (const [columns, span] of [[1, 6], [2, 3], [3, 2]]) {
+    assert.ok(styles.includes(".game-card--cols-" + columns + " { grid-column: span " + span + ";"))
+  }
   assert.match(card, /width:\s*100%\s*!important/)
   assert.equal(card.includes('calc(50%'), false)
   assert.match(card, /min-width:\s*0/)
@@ -185,8 +188,10 @@ test('未抽取编号卡仍有可读文字并且不可点击', () => {
   assert.match(styles, /\.number-card--unseen\s*\{[^}]*color:\s*var\(--text-secondary\)\s*!important/s)
 })
 
-test('六个首页入口都有可离线加载的手绘图标', () => {
-  for (const name of ['drinking', 'relationship', 'trivia', 'quick', 'challenge-wheel', 'old-man', 'cheers', 'brush']) {
+test('首页入口都有可离线加载的手绘图标', () => {
+  const games = require('../utils/game-recommender').GAMES.filter((game) => game.status === 'ready')
+  const assets = new Set([...games.map((game) => game.art || game.id), 'cheers', 'brush'])
+  for (const name of assets) {
     const asset = fs.readFileSync(path.join(__dirname, '..', 'assets', 'doodles', name + '.png'))
     assert.equal(asset.subarray(1, 4).toString(), 'PNG', name)
     assert.ok(asset.length < 150000, name + ' should remain lightweight')
@@ -276,7 +281,7 @@ test('轮盘无固定编号暗示，提供题库入口和完整玩法卡片', ()
   assert.equal(template.includes('item.number'), false)
   assert.equal(template.includes('十二格'), false)
   assert.ok(template.includes('item.symbol'))
-  assert.ok(template.includes('全池随机'))
+  assert.ok(template.includes('现场可玩'))
   assert.ok(template.includes('bindtap="onOpenLibrary"'))
   assert.ok(template.includes('wheel-stage--compact'))
   assert.ok(template.includes('previewTitle'))

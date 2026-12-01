@@ -1,0 +1,7247 @@
+{
+  "schema_version": "1.0.0",
+  "edition": 13,
+  "content_version": "1.2.10",
+  "previous_content_version": "1.2.6",
+  "items": [
+    {
+      "kind": "question",
+      "id": "Q032",
+      "status": "disabled",
+      "decision": "去除",
+      "previous_version": "1.0.2",
+      "disabled_in_version": "1.1.0",
+      "rubric_version": "party-rubric-3",
+      "score": 92.5,
+      "reason": "与改后的 Q004 同问单人可见，只保留覆盖平台更广的 Q004。",
+      "content": {
+        "id": "Q032",
+        "question": "你曾经把朋友圈设置成只给某一个人看吗？",
+        "scene": "酒局",
+        "spice_level": 2,
+        "abstraction_level": 0,
+        "player_count": "3人以上",
+        "values_question": false,
+        "answer_type": "YES_NO",
+        "option_a": "是",
+        "option_b": "否",
+        "option_c": "",
+        "option_d": "",
+        "correct_option": "",
+        "explanation": ""
+      }
+    },
+    {
+      "kind": "question",
+      "id": "Q033",
+      "status": "disabled",
+      "decision": "去除",
+      "previous_version": "1.0.2",
+      "disabled_in_version": "1.1.0",
+      "rubric_version": "party-rubric-3",
+      "score": 81.25,
+      "reason": "指向在场的人，三四人局容易演变成追问和对质。",
+      "content": {
+        "id": "Q033",
+        "question": "你曾经在群聊里吐槽过正在现场的人吗？",
+        "scene": "酒局",
+        "spice_level": 2,
+        "abstraction_level": 0,
+        "player_count": "3人以上",
+        "values_question": false,
+        "answer_type": "YES_NO",
+        "option_a": "是",
+        "option_b": "否",
+        "option_c": "",
+        "option_d": "",
+        "correct_option": "",
+        "explanation": ""
+      }
+    },
+    {
+      "kind": "question",
+      "id": "Q035",
+      "status": "disabled",
+      "decision": "去除",
+      "previous_version": "1.0.2",
+      "disabled_in_version": "1.1.0",
+      "rubric_version": "party-rubric-3",
+      "score": 66.25,
+      "reason": "容易把气氛引向查相册，私人边界成本大于游戏反馈。",
+      "content": {
+        "id": "Q035",
+        "question": "你手机里有不想让现场任何人看到的相册吗？",
+        "scene": "酒局",
+        "spice_level": 1,
+        "abstraction_level": 0,
+        "player_count": "3人以上",
+        "values_question": false,
+        "answer_type": "YES_NO",
+        "option_a": "是",
+        "option_b": "否",
+        "option_c": "",
+        "option_d": "",
+        "correct_option": "",
+        "explanation": ""
+      }
+    },
+    {
+      "kind": "question",
+      "id": "Q073",
+      "status": "disabled",
+      "decision": "去除",
+      "previous_version": "1.0.2",
+      "disabled_in_version": "1.1.0",
+      "rubric_version": "party-rubric-3",
+      "score": 71.25,
+      "reason": "猜正在暧昧的在场对象，容易把匿名答题变成公开指认。",
+      "content": {
+        "id": "Q073",
+        "question": "你觉得现场有人正在对某个人释放暧昧信号吗？",
+        "scene": "酒局",
+        "spice_level": 2,
+        "abstraction_level": 0,
+        "player_count": "3人以上",
+        "values_question": false,
+        "answer_type": "YES_NO",
+        "option_a": "是",
+        "option_b": "否",
+        "option_c": "",
+        "option_d": "",
+        "correct_option": "",
+        "explanation": ""
+      }
+    },
+    {
+      "kind": "quick",
+      "id": "Q128",
+      "status": "disabled",
+      "decision": "去除",
+      "previous_version": "1.0.2",
+      "disabled_in_version": "1.1.0",
+      "rubric_version": "party-rubric-3",
+      "score": 73.75,
+      "reason": "与 Q119 记录或体验的选择重合，主池保留更具体的现场演出场景。",
+      "content": {
+        "id": "Q128",
+        "question": "旅行记录选？",
+        "scene": "快问快答找默契",
+        "spice_level": 0,
+        "abstraction_level": 0,
+        "player_count": "3人以上",
+        "values_question": false,
+        "answer_type": "A_OR_B",
+        "option_a": "拍很多照片",
+        "option_b": "少拍多看",
+        "option_c": "",
+        "option_d": "",
+        "correct_option": "",
+        "explanation": ""
+      }
+    },
+    {
+      "kind": "relationship",
+      "id": "Q162",
+      "status": "disabled",
+      "decision": "去除",
+      "previous_version": "1.0.2",
+      "disabled_in_version": "1.1.0",
+      "rubric_version": "party-rubric-3",
+      "score": 82.5,
+      "reason": "自己消化压力与独处恢复重复，保留更具体的 Q191。",
+      "content": {
+        "id": "Q162",
+        "question": "遇到压力时，你通常倾向于先自己消化吗？",
+        "scene": "交心细聊",
+        "spice_level": 1,
+        "abstraction_level": 1,
+        "player_count": "2人",
+        "values_question": false,
+        "answer_type": "YES_NO_DISCUSS",
+        "option_a": "是／接受",
+        "option_b": "否／不接受",
+        "option_c": "需要商量",
+        "option_d": "跳过",
+        "correct_option": "",
+        "explanation": ""
+      }
+    },
+    {
+      "kind": "relationship",
+      "id": "Q171",
+      "status": "disabled",
+      "decision": "去除",
+      "previous_version": "1.0.2",
+      "disabled_in_version": "1.1.0",
+      "rubric_version": "party-rubric-3",
+      "score": 90,
+      "reason": "与 Q154 的固定独处时间重叠。",
+      "content": {
+        "id": "Q171",
+        "question": "每周都应该保留一段各自安排的时间吗？",
+        "scene": "交心细聊",
+        "spice_level": 1,
+        "abstraction_level": 2,
+        "player_count": "2人",
+        "values_question": true,
+        "answer_type": "YES_NO_DISCUSS",
+        "option_a": "是／接受",
+        "option_b": "否／不接受",
+        "option_c": "需要商量",
+        "option_d": "跳过",
+        "correct_option": "",
+        "explanation": ""
+      }
+    },
+    {
+      "kind": "relationship",
+      "id": "Q175",
+      "status": "disabled",
+      "decision": "去除",
+      "previous_version": "1.0.2",
+      "disabled_in_version": "1.1.0",
+      "rubric_version": "party-rubric-3",
+      "score": 90,
+      "reason": "和 Q163、Q317 的倾听先于建议高度相似，保留更有操作性的问法。",
+      "content": {
+        "id": "Q175",
+        "question": "现在你更需要倾听，而不是建议吗？",
+        "scene": "交心细聊",
+        "spice_level": 0,
+        "abstraction_level": 1,
+        "player_count": "2人",
+        "values_question": false,
+        "answer_type": "YES_NO_DISCUSS",
+        "option_a": "是／接受",
+        "option_b": "否／不接受",
+        "option_c": "需要商量",
+        "option_d": "跳过",
+        "correct_option": "",
+        "explanation": ""
+      }
+    },
+    {
+      "kind": "relationship",
+      "id": "Q181",
+      "status": "disabled",
+      "decision": "去除",
+      "previous_version": "1.0.2",
+      "disabled_in_version": "1.1.0",
+      "rubric_version": "party-rubric-3",
+      "score": 90,
+      "reason": "与 Q161 争执后留时间冷静重叠，保留 Q161。",
+      "content": {
+        "id": "Q181",
+        "question": "你能接受对方暂时不说话，稍后再沟通吗？",
+        "scene": "交心细聊",
+        "spice_level": 1,
+        "abstraction_level": 2,
+        "player_count": "2人",
+        "values_question": true,
+        "answer_type": "YES_NO_DISCUSS",
+        "option_a": "是／接受",
+        "option_b": "否／不接受",
+        "option_c": "需要商量",
+        "option_d": "跳过",
+        "correct_option": "",
+        "explanation": ""
+      }
+    },
+    {
+      "kind": "relationship",
+      "id": "Q201",
+      "status": "disabled",
+      "decision": "去除",
+      "previous_version": "1.0.2",
+      "disabled_in_version": "1.1.0",
+      "rubric_version": "party-rubric-3",
+      "score": 90,
+      "reason": "与 Q200 用文字开启困难沟通相近。",
+      "content": {
+        "id": "Q201",
+        "question": "表达重要感受时，你更喜欢写下来吗？",
+        "scene": "交心细聊",
+        "spice_level": 0,
+        "abstraction_level": 2,
+        "player_count": "2人",
+        "values_question": false,
+        "answer_type": "YES_NO_DISCUSS",
+        "option_a": "是／接受",
+        "option_b": "否／不接受",
+        "option_c": "需要商量",
+        "option_d": "跳过",
+        "correct_option": "",
+        "explanation": ""
+      }
+    },
+    {
+      "kind": "trivia",
+      "id": "Q251",
+      "status": "disabled",
+      "decision": "迁移",
+      "previous_version": "1.0.2",
+      "disabled_in_version": "1.1.0",
+      "rubric_version": "party-rubric-3",
+      "score": 56.25,
+      "reason": "跨语言音译依赖近似读音和参考口径，适合语言专题，主池避免密集判断译音。",
+      "suggested_revision": "语言专题改为听一段经核对的原语音频，再选择词义。中文谐音只作为记忆提示。",
+      "content": {
+        "id": "Q251",
+        "question": "泰语“สวัสดี”（你好），哪组音译最接近？",
+        "scene": "百科竞猜",
+        "spice_level": 0,
+        "abstraction_level": 1,
+        "player_count": "2人以上",
+        "values_question": false,
+        "answer_type": "MULTIPLE_CHOICE_4",
+        "option_a": "沙发底 sa-fa-di",
+        "option_b": "萨瓦滴 sa-wat-dii",
+        "option_c": "撒网去 sa-wang-qu",
+        "option_d": "刷碗滴 shua-wan-di",
+        "correct_option": "B",
+        "explanation": "สวัสดี常转写为 sa-wat-dii。中文音译只是近似，泰语声调仍应以真人发音为准。"
+      }
+    },
+    {
+      "kind": "trivia",
+      "id": "Q252",
+      "status": "disabled",
+      "decision": "迁移",
+      "previous_version": "1.0.2",
+      "disabled_in_version": "1.1.0",
+      "rubric_version": "party-rubric-3",
+      "score": 56.25,
+      "reason": "跨语言音译依赖近似读音和参考口径，适合语言专题，主池避免密集判断译音。",
+      "suggested_revision": "语言专题改为听一段经核对的原语音频，再选择词义。中文谐音只作为记忆提示。",
+      "content": {
+        "id": "Q252",
+        "question": "泰语“ขอบคุณ”（谢谢），哪组音译最接近？",
+        "scene": "百科竞猜",
+        "spice_level": 0,
+        "abstraction_level": 1,
+        "player_count": "2人以上",
+        "values_question": false,
+        "answer_type": "MULTIPLE_CHOICE_4",
+        "option_a": "空空 khong-khong",
+        "option_b": "考古 kao-gu",
+        "option_c": "阔坤 khop-khun",
+        "option_d": "口渴 kou-ke",
+        "correct_option": "C",
+        "explanation": "ขอบคุณ常转写为 khop-khun，意思是“谢谢”。"
+      }
+    },
+    {
+      "kind": "trivia",
+      "id": "Q253",
+      "status": "disabled",
+      "decision": "迁移",
+      "previous_version": "1.0.2",
+      "disabled_in_version": "1.1.0",
+      "rubric_version": "party-rubric-3",
+      "score": 56.25,
+      "reason": "跨语言音译依赖近似读音和参考口径，适合语言专题，主池避免密集判断译音。",
+      "suggested_revision": "语言专题改为听一段经核对的原语音频，再选择词义。中文谐音只作为记忆提示。",
+      "content": {
+        "id": "Q253",
+        "question": "泰语“ไม่เป็นไร”（没关系），哪组音译最接近？",
+        "scene": "百科竞猜",
+        "spice_level": 0,
+        "abstraction_level": 1,
+        "player_count": "2人以上",
+        "values_question": false,
+        "answer_type": "MULTIPLE_CHOICE_4",
+        "option_a": "没本来 mei-ben-lai",
+        "option_b": "买盆来 mai-pen-lai",
+        "option_c": "卖菠萝 mai-bo-luo",
+        "option_d": "迈奔莱 mai-pen-rai",
+        "correct_option": "D",
+        "explanation": "ไม่เป็นไร常转写为 mai-pen-rai，常用于表达“没关系、不要紧”。"
+      }
+    },
+    {
+      "kind": "trivia",
+      "id": "Q254",
+      "status": "disabled",
+      "decision": "迁移",
+      "previous_version": "1.0.2",
+      "disabled_in_version": "1.1.0",
+      "rubric_version": "party-rubric-3",
+      "score": 56.25,
+      "reason": "跨语言音译依赖近似读音和参考口径，适合语言专题，主池避免密集判断译音。",
+      "suggested_revision": "语言专题改为听一段经核对的原语音频，再选择词义。中文谐音只作为记忆提示。",
+      "content": {
+        "id": "Q254",
+        "question": "泰语“ขอโทษ”（对不起），哪组音译最接近？",
+        "scene": "百科竞猜",
+        "spice_level": 0,
+        "abstraction_level": 1,
+        "player_count": "2人以上",
+        "values_question": false,
+        "answer_type": "MULTIPLE_CHOICE_4",
+        "option_a": "阔托 kho-thot",
+        "option_b": "好多 hao-duo",
+        "option_c": "烤兔 kao-tu",
+        "option_d": "口渴 kou-ke",
+        "correct_option": "A",
+        "explanation": "ขอโทษ常转写为 kho-thot，意思是“对不起、打扰了”。"
+      }
+    },
+    {
+      "kind": "trivia",
+      "id": "Q255",
+      "status": "disabled",
+      "decision": "迁移",
+      "previous_version": "1.0.2",
+      "disabled_in_version": "1.1.0",
+      "rubric_version": "party-rubric-3",
+      "score": 56.25,
+      "reason": "跨语言音译依赖近似读音和参考口径，适合语言专题，主池避免密集判断译音。",
+      "suggested_revision": "语言专题改为听一段经核对的原语音频，再选择词义。中文谐音只作为记忆提示。",
+      "content": {
+        "id": "Q255",
+        "question": "泰语“อร่อย”（好吃），哪组音译最接近？",
+        "scene": "百科竞猜",
+        "spice_level": 0,
+        "abstraction_level": 1,
+        "player_count": "2人以上",
+        "values_question": false,
+        "answer_type": "MULTIPLE_CHOICE_4",
+        "option_a": "爱肉啊 ai-rou-a",
+        "option_b": "阿若伊 a-roi",
+        "option_c": "饿了呦 e-le-yo",
+        "option_d": "阿姨好 a-yi-hao",
+        "correct_option": "B",
+        "explanation": "อร่อย常转写为 a-roi，表示“美味、好吃”。"
+      }
+    },
+    {
+      "kind": "trivia",
+      "id": "Q256",
+      "status": "disabled",
+      "decision": "迁移",
+      "previous_version": "1.0.2",
+      "disabled_in_version": "1.1.0",
+      "rubric_version": "party-rubric-3",
+      "score": 56.25,
+      "reason": "跨语言音译依赖近似读音和参考口径，适合语言专题，主池避免密集判断译音。",
+      "suggested_revision": "语言专题改为听一段经核对的原语音频，再选择词义。中文谐音只作为记忆提示。",
+      "content": {
+        "id": "Q256",
+        "question": "泰语“ใช่”（是、对），哪组音译最接近？",
+        "scene": "百科竞猜",
+        "spice_level": 0,
+        "abstraction_level": 1,
+        "player_count": "2人以上",
+        "values_question": false,
+        "answer_type": "MULTIPLE_CHOICE_4",
+        "option_a": "切 qie",
+        "option_b": "晒 shai",
+        "option_c": "猜 chai",
+        "option_d": "菜 cai",
+        "correct_option": "C",
+        "explanation": "ใช่常转写为 chai，表示“是、对”。"
+      }
+    },
+    {
+      "kind": "trivia",
+      "id": "Q257",
+      "status": "disabled",
+      "decision": "迁移",
+      "previous_version": "1.0.2",
+      "disabled_in_version": "1.1.0",
+      "rubric_version": "party-rubric-3",
+      "score": 56.25,
+      "reason": "跨语言音译依赖近似读音和参考口径，适合语言专题，主池避免密集判断译音。",
+      "suggested_revision": "语言专题改为听一段经核对的原语音频，再选择词义。中文谐音只作为记忆提示。",
+      "content": {
+        "id": "Q257",
+        "question": "泰语“ไม่ใช่”（不是），哪组音译最接近？",
+        "scene": "百科竞猜",
+        "spice_level": 0,
+        "abstraction_level": 1,
+        "player_count": "2人以上",
+        "values_question": false,
+        "answer_type": "MULTIPLE_CHOICE_4",
+        "option_a": "卖茶 mai-cha",
+        "option_b": "买菜 mai-cai",
+        "option_c": "没拆 mei-chai",
+        "option_d": "迈猜 mai-chai",
+        "correct_option": "D",
+        "explanation": "ไม่ใช่常转写为 mai-chai，表示“不是、不对”。"
+      }
+    },
+    {
+      "kind": "trivia",
+      "id": "Q258",
+      "status": "disabled",
+      "decision": "迁移",
+      "previous_version": "1.0.2",
+      "disabled_in_version": "1.1.0",
+      "rubric_version": "party-rubric-3",
+      "score": 56.25,
+      "reason": "跨语言音译依赖近似读音和参考口径，适合语言专题，主池避免密集判断译音。",
+      "suggested_revision": "语言专题改为听一段经核对的原语音频，再选择词义。中文谐音只作为记忆提示。",
+      "content": {
+        "id": "Q258",
+        "question": "泰语“เท่าไหร่”（多少钱），哪组音译最接近？",
+        "scene": "百科竞猜",
+        "spice_level": 0,
+        "abstraction_level": 1,
+        "player_count": "2人以上",
+        "values_question": false,
+        "answer_type": "MULTIPLE_CHOICE_4",
+        "option_a": "套莱 thao-rai",
+        "option_b": "太贵 tai-gui",
+        "option_c": "讨来 tao-lai",
+        "option_d": "逃开 tao-kai",
+        "correct_option": "A",
+        "explanation": "เท่าไหร่常转写为 thao-rai，用来询问“多少、多少钱”。"
+      }
+    },
+    {
+      "kind": "trivia",
+      "id": "Q259",
+      "status": "disabled",
+      "decision": "迁移",
+      "previous_version": "1.0.2",
+      "disabled_in_version": "1.1.0",
+      "rubric_version": "party-rubric-3",
+      "score": 56.25,
+      "reason": "跨语言音译依赖近似读音和参考口径，适合语言专题，主池避免密集判断译音。",
+      "suggested_revision": "语言专题改为听一段经核对的原语音频，再选择词义。中文谐音只作为记忆提示。",
+      "content": {
+        "id": "Q259",
+        "question": "泰语“ห้องน้ำ”（洗手间），哪组音译最接近？",
+        "scene": "百科竞猜",
+        "spice_level": 0,
+        "abstraction_level": 1,
+        "player_count": "2人以上",
+        "values_question": false,
+        "answer_type": "MULTIPLE_CHOICE_4",
+        "option_a": "红蓝 hong-lan",
+        "option_b": "洪南 hong-nam",
+        "option_c": "好难 hao-nan",
+        "option_d": "后浪 hou-lang",
+        "correct_option": "B",
+        "explanation": "ห้องน้ำ常转写为 hong-nam，意思是洗手间。"
+      }
+    },
+    {
+      "kind": "trivia",
+      "id": "Q260",
+      "status": "disabled",
+      "decision": "迁移",
+      "previous_version": "1.0.2",
+      "disabled_in_version": "1.1.0",
+      "rubric_version": "party-rubric-3",
+      "score": 56.25,
+      "reason": "跨语言音译依赖近似读音和参考口径，适合语言专题，主池避免密集判断译音。",
+      "suggested_revision": "语言专题改为听一段经核对的原语音频，再选择词义。中文谐音只作为记忆提示。",
+      "content": {
+        "id": "Q260",
+        "question": "泰语“รักคุณ”（爱你），哪组音译最接近？",
+        "scene": "百科竞猜",
+        "spice_level": 0,
+        "abstraction_level": 1,
+        "player_count": "2人以上",
+        "values_question": false,
+        "answer_type": "MULTIPLE_CHOICE_4",
+        "option_a": "热可可 re-ke-ke",
+        "option_b": "拉客啦 la-ke-la",
+        "option_c": "拉坤 rak-khun",
+        "option_d": "来看你 lai-kan-ni",
+        "correct_option": "C",
+        "explanation": "รักคุณ常转写为 rak-khun，意思是“爱你”。"
+      }
+    },
+    {
+      "kind": "trivia",
+      "id": "Q261",
+      "status": "disabled",
+      "decision": "迁移",
+      "previous_version": "1.0.2",
+      "disabled_in_version": "1.1.0",
+      "rubric_version": "party-rubric-3",
+      "score": 56.25,
+      "reason": "跨语言音译依赖近似读音和参考口径，适合语言专题，主池避免密集判断译音。",
+      "suggested_revision": "语言专题改为听一段经核对的原语音频，再选择词义。中文谐音只作为记忆提示。",
+      "content": {
+        "id": "Q261",
+        "question": "泰语“ฝันดี”（晚安、好梦），哪组音译最接近？",
+        "scene": "百科竞猜",
+        "spice_level": 0,
+        "abstraction_level": 1,
+        "player_count": "2人以上",
+        "values_question": false,
+        "answer_type": "MULTIPLE_CHOICE_4",
+        "option_a": "翻地 fan-di",
+        "option_b": "饭低 fan-di",
+        "option_c": "放低 fang-di",
+        "option_d": "凡迪 fan-dii",
+        "correct_option": "D",
+        "explanation": "ฝันดี常转写为 fan-dii，直观上可理解为“好梦”。"
+      }
+    },
+    {
+      "kind": "trivia",
+      "id": "Q262",
+      "status": "disabled",
+      "decision": "迁移",
+      "previous_version": "1.0.2",
+      "disabled_in_version": "1.1.0",
+      "rubric_version": "party-rubric-3",
+      "score": 56.25,
+      "reason": "跨语言音译依赖近似读音和参考口径，适合语言专题，主池避免密集判断译音。",
+      "suggested_revision": "语言专题改为听一段经核对的原语音频，再选择词义。中文谐音只作为记忆提示。",
+      "content": {
+        "id": "Q262",
+        "question": "泰语“เผ็ด”（辣），哪组音译最接近？",
+        "scene": "百科竞猜",
+        "spice_level": 0,
+        "abstraction_level": 1,
+        "player_count": "2人以上",
+        "values_question": false,
+        "answer_type": "MULTIPLE_CHOICE_4",
+        "option_a": "佩特 phet",
+        "option_b": "怕辣 pa-la",
+        "option_c": "配饭 pei-fan",
+        "option_d": "喷嚏 pen-ti",
+        "correct_option": "A",
+        "explanation": "เผ็ด常转写为 phet，意思是“辣”。"
+      }
+    },
+    {
+      "kind": "trivia",
+      "id": "Q263",
+      "status": "disabled",
+      "decision": "迁移",
+      "previous_version": "1.0.2",
+      "disabled_in_version": "1.1.0",
+      "rubric_version": "party-rubric-3",
+      "score": 56.25,
+      "reason": "跨语言音译依赖近似读音和参考口径，适合语言专题，主池避免密集判断译音。",
+      "suggested_revision": "语言专题改为听一段经核对的原语音频，再选择词义。中文谐音只作为记忆提示。",
+      "content": {
+        "id": "Q263",
+        "question": "泰语“น้ำ”（水），哪组音译最接近？",
+        "scene": "百科竞猜",
+        "spice_level": 0,
+        "abstraction_level": 1,
+        "player_count": "2人以上",
+        "values_question": false,
+        "answer_type": "MULTIPLE_CHOICE_4",
+        "option_a": "奶 nai",
+        "option_b": "南 nam",
+        "option_c": "冷 leng",
+        "option_d": "浪 lang",
+        "correct_option": "B",
+        "explanation": "น้ำ常转写为 nam，意思是“水”。"
+      }
+    },
+    {
+      "kind": "trivia",
+      "id": "Q264",
+      "status": "disabled",
+      "decision": "迁移",
+      "previous_version": "1.0.2",
+      "disabled_in_version": "1.1.0",
+      "rubric_version": "party-rubric-3",
+      "score": 56.25,
+      "reason": "跨语言音译依赖近似读音和参考口径，适合语言专题，主池避免密集判断译音。",
+      "suggested_revision": "语言专题改为听一段经核对的原语音频，再选择词义。中文谐音只作为记忆提示。",
+      "content": {
+        "id": "Q264",
+        "question": "泰语“กาแฟ”（咖啡），哪组音译最接近？",
+        "scene": "百科竞猜",
+        "spice_level": 0,
+        "abstraction_level": 1,
+        "player_count": "2人以上",
+        "values_question": false,
+        "answer_type": "MULTIPLE_CHOICE_4",
+        "option_a": "咖喱 ka-li",
+        "option_b": "干饭 gan-fan",
+        "option_c": "嘎啡 ka-fae",
+        "option_d": "高飞 gao-fei",
+        "correct_option": "C",
+        "explanation": "กาแฟ常转写为 ka-fae，意思是咖啡。"
+      }
+    },
+    {
+      "kind": "trivia",
+      "id": "Q265",
+      "status": "disabled",
+      "decision": "迁移",
+      "previous_version": "1.0.2",
+      "disabled_in_version": "1.1.0",
+      "rubric_version": "party-rubric-3",
+      "score": 56.25,
+      "reason": "跨语言音译依赖近似读音和参考口径，适合语言专题，主池避免密集判断译音。",
+      "suggested_revision": "语言专题改为听一段经核对的原语音频，再选择词义。中文谐音只作为记忆提示。",
+      "content": {
+        "id": "Q265",
+        "question": "泰语“ลาก่อน”（再见），哪组音译最接近？",
+        "scene": "百科竞猜",
+        "spice_level": 0,
+        "abstraction_level": 1,
+        "player_count": "2人以上",
+        "values_question": false,
+        "answer_type": "MULTIPLE_CHOICE_4",
+        "option_a": "开工 kai-gong",
+        "option_b": "拉钩 la-gou",
+        "option_c": "老公 lao-gong",
+        "option_d": "拉拱 laa-kon",
+        "correct_option": "D",
+        "explanation": "ลาก่อน常转写为 laa-kon，意思是“再见”。"
+      }
+    },
+    {
+      "kind": "trivia",
+      "id": "Q266",
+      "status": "disabled",
+      "decision": "迁移",
+      "previous_version": "1.0.2",
+      "disabled_in_version": "1.1.0",
+      "rubric_version": "party-rubric-3",
+      "score": 56.25,
+      "reason": "跨语言音译依赖近似读音和参考口径，适合语言专题，主池避免密集判断译音。",
+      "suggested_revision": "语言专题改为听一段经核对的原语音频，再选择词义。中文谐音只作为记忆提示。",
+      "content": {
+        "id": "Q266",
+        "question": "越南语“xin chào”（你好），哪组音译最接近？",
+        "scene": "百科竞猜",
+        "spice_level": 0,
+        "abstraction_level": 1,
+        "player_count": "2人以上",
+        "values_question": false,
+        "answer_type": "MULTIPLE_CHOICE_4",
+        "option_a": "辛招 sin-chao",
+        "option_b": "新潮 xin-chao",
+        "option_c": "心跳 xin-tiao",
+        "option_d": "寻找 xun-zhao",
+        "correct_option": "A",
+        "explanation": "xin chào 的常见近似读法可写作 sin-chao，意思是“你好”。"
+      }
+    },
+    {
+      "kind": "trivia",
+      "id": "Q267",
+      "status": "disabled",
+      "decision": "迁移",
+      "previous_version": "1.0.2",
+      "disabled_in_version": "1.1.0",
+      "rubric_version": "party-rubric-3",
+      "score": 56.25,
+      "reason": "跨语言音译依赖近似读音和参考口径，适合语言专题，主池避免密集判断译音。",
+      "suggested_revision": "语言专题改为听一段经核对的原语音频，再选择词义。中文谐音只作为记忆提示。",
+      "content": {
+        "id": "Q267",
+        "question": "印度尼西亚语“terima kasih”（谢谢），哪组音译最接近？",
+        "scene": "百科竞猜",
+        "spice_level": 0,
+        "abstraction_level": 1,
+        "player_count": "2人以上",
+        "values_question": false,
+        "answer_type": "MULTIPLE_CHOICE_4",
+        "option_a": "提拉米苏 ti-la-mi-su",
+        "option_b": "特里马卡西 te-ri-ma ka-si",
+        "option_c": "特价卡西 te-jia-ka-xi",
+        "option_d": "这里没关系 zhe-li-mei-guan-xi",
+        "correct_option": "B",
+        "explanation": "terima kasih 是印度尼西亚语“谢谢”，常近似读作 te-ri-ma ka-si。"
+      }
+    },
+    {
+      "kind": "trivia",
+      "id": "Q268",
+      "status": "disabled",
+      "decision": "迁移",
+      "previous_version": "1.0.2",
+      "disabled_in_version": "1.1.0",
+      "rubric_version": "party-rubric-3",
+      "score": 56.25,
+      "reason": "跨语言音译依赖近似读音和参考口径，适合语言专题，主池避免密集判断译音。",
+      "suggested_revision": "语言专题改为听一段经核对的原语音频，再选择词义。中文谐音只作为记忆提示。",
+      "content": {
+        "id": "Q268",
+        "question": "斯瓦希里语“asante”（谢谢），哪组音译最接近？",
+        "scene": "百科竞猜",
+        "spice_level": 0,
+        "abstraction_level": 1,
+        "player_count": "2人以上",
+        "values_question": false,
+        "answer_type": "MULTIPLE_CHOICE_4",
+        "option_a": "爱上他 ai-shang-ta",
+        "option_b": "阿三哥 a-san-ge",
+        "option_c": "阿桑特 a-san-te",
+        "option_d": "阿凡达 a-fan-da",
+        "correct_option": "C",
+        "explanation": "asante 在斯瓦希里语中表示“谢谢”，近似读作 a-san-te。"
+      }
+    },
+    {
+      "kind": "trivia",
+      "id": "Q269",
+      "status": "disabled",
+      "decision": "迁移",
+      "previous_version": "1.0.2",
+      "disabled_in_version": "1.1.0",
+      "rubric_version": "party-rubric-3",
+      "score": 56.25,
+      "reason": "跨语言音译依赖近似读音和参考口径，适合语言专题，主池避免密集判断译音。",
+      "suggested_revision": "语言专题改为听一段经核对的原语音频，再选择词义。中文谐音只作为记忆提示。",
+      "content": {
+        "id": "Q269",
+        "question": "芬兰语“kiitos”（谢谢），哪组音译最接近？",
+        "scene": "百科竞猜",
+        "spice_level": 0,
+        "abstraction_level": 1,
+        "player_count": "2人以上",
+        "values_question": false,
+        "answer_type": "MULTIPLE_CHOICE_4",
+        "option_a": "开拓者 kai-tuo-zhe",
+        "option_b": "土豆丝 tu-dou-si",
+        "option_c": "踢拖鞋 ti-tuo-xie",
+        "option_d": "基托斯 kii-tos",
+        "correct_option": "D",
+        "explanation": "kiitos 是芬兰语“谢谢”，近似读作 kii-tos。"
+      }
+    },
+    {
+      "kind": "trivia",
+      "id": "Q270",
+      "status": "disabled",
+      "decision": "迁移",
+      "previous_version": "1.0.2",
+      "disabled_in_version": "1.1.0",
+      "rubric_version": "party-rubric-3",
+      "score": 56.25,
+      "reason": "跨语言音译依赖近似读音和参考口径，适合语言专题，主池避免密集判断译音。",
+      "suggested_revision": "语言专题改为听一段经核对的原语音频，再选择词义。中文谐音只作为记忆提示。",
+      "content": {
+        "id": "Q270",
+        "question": "匈牙利语“köszönöm”（谢谢），哪组音译最接近？",
+        "scene": "百科竞猜",
+        "spice_level": 0,
+        "abstraction_level": 1,
+        "player_count": "2人以上",
+        "values_question": false,
+        "answer_type": "MULTIPLE_CHOICE_4",
+        "option_a": "克瑟讷姆 kö-sö-nöm",
+        "option_b": "可乐那么 ke-le-na-me",
+        "option_c": "考试了吗 kao-shi-le-ma",
+        "option_d": "客随你们 ke-sui-ni-men",
+        "correct_option": "A",
+        "explanation": "köszönöm 是匈牙利语“谢谢”；中文只能近似标音。"
+      }
+    },
+    {
+      "kind": "trivia",
+      "id": "Q271",
+      "status": "disabled",
+      "decision": "迁移",
+      "previous_version": "1.0.2",
+      "disabled_in_version": "1.1.0",
+      "rubric_version": "party-rubric-3",
+      "score": 56.25,
+      "reason": "跨语言音译依赖近似读音和参考口径，适合语言专题，主池避免密集判断译音。",
+      "suggested_revision": "语言专题改为听一段经核对的原语音频，再选择词义。中文谐音只作为记忆提示。",
+      "content": {
+        "id": "Q271",
+        "question": "土耳其语“merhaba”（你好），哪组音译最接近？",
+        "scene": "百科竞猜",
+        "spice_level": 0,
+        "abstraction_level": 1,
+        "player_count": "2人以上",
+        "values_question": false,
+        "answer_type": "MULTIPLE_CHOICE_4",
+        "option_a": "没有红包 mei-you-hong-bao",
+        "option_b": "梅尔哈巴 mer-ha-ba",
+        "option_c": "明儿加班 ming-er-jia-ban",
+        "option_d": "买二哈吧 mai-er-ha-ba",
+        "correct_option": "B",
+        "explanation": "merhaba 是土耳其语常用问候语，近似读作 mer-ha-ba。"
+      }
+    },
+    {
+      "kind": "trivia",
+      "id": "Q272",
+      "status": "disabled",
+      "decision": "迁移",
+      "previous_version": "1.0.2",
+      "disabled_in_version": "1.1.0",
+      "rubric_version": "party-rubric-3",
+      "score": 56.25,
+      "reason": "跨语言音译依赖近似读音和参考口径，适合语言专题，主池避免密集判断译音。",
+      "suggested_revision": "语言专题改为听一段经核对的原语音频，再选择词义。中文谐音只作为记忆提示。",
+      "content": {
+        "id": "Q272",
+        "question": "冰岛语“takk”（谢谢），哪组音译最接近？",
+        "scene": "百科竞猜",
+        "spice_level": 0,
+        "abstraction_level": 1,
+        "player_count": "2人以上",
+        "values_question": false,
+        "answer_type": "MULTIPLE_CHOICE_4",
+        "option_a": "打卡 da-ka",
+        "option_b": "坦克 tank",
+        "option_c": "塔克 takk",
+        "option_d": "大哥 da-ge",
+        "correct_option": "C",
+        "explanation": "takk 在冰岛语中表示“谢谢”，近似一个短促的“塔克”。"
+      }
+    },
+    {
+      "kind": "trivia",
+      "id": "Q273",
+      "status": "disabled",
+      "decision": "迁移",
+      "previous_version": "1.0.2",
+      "disabled_in_version": "1.1.0",
+      "rubric_version": "party-rubric-3",
+      "score": 56.25,
+      "reason": "跨语言音译依赖近似读音和参考口径，适合语言专题，主池避免密集判断译音。",
+      "suggested_revision": "语言专题改为听一段经核对的原语音频，再选择词义。中文谐音只作为记忆提示。",
+      "content": {
+        "id": "Q273",
+        "question": "格鲁吉亚语“გამარჯობა”（你好），哪组音译最接近？",
+        "scene": "百科竞猜",
+        "spice_level": 0,
+        "abstraction_level": 1,
+        "player_count": "2人以上",
+        "values_question": false,
+        "answer_type": "MULTIPLE_CHOICE_4",
+        "option_a": "感冒就趴 gan-mao-jiu-pa",
+        "option_b": "干嘛叫爸 gan-ma-jiao-ba",
+        "option_c": "咖啡酒吧 ka-fei-jiu-ba",
+        "option_d": "嘎马尔焦巴 gamarjoba",
+        "correct_option": "D",
+        "explanation": "გამარჯობა常转写为 gamarjoba，是格鲁吉亚语“你好”。"
+      }
+    },
+    {
+      "kind": "trivia",
+      "id": "Q274",
+      "status": "disabled",
+      "decision": "迁移",
+      "previous_version": "1.0.2",
+      "disabled_in_version": "1.1.0",
+      "rubric_version": "party-rubric-3",
+      "score": 56.25,
+      "reason": "跨语言音译依赖近似读音和参考口径，适合语言专题，主池避免密集判断译音。",
+      "suggested_revision": "语言专题改为听一段经核对的原语音频，再选择词义。中文谐音只作为记忆提示。",
+      "content": {
+        "id": "Q274",
+        "question": "葡萄牙语“obrigado”（谢谢），哪组音译最接近常见巴葡读法？",
+        "scene": "百科竞猜",
+        "spice_level": 0,
+        "abstraction_level": 1,
+        "player_count": "2人以上",
+        "values_question": false,
+        "answer_type": "MULTIPLE_CHOICE_4",
+        "option_a": "欧布里嘎杜 o-bri-ga-du",
+        "option_b": "欧洲不理高铁 ou-zhou-bu-li-gao-tie",
+        "option_c": "奥利给 ao-li-gei",
+        "option_d": "欧包热狗 ou-bao-re-gou",
+        "correct_option": "A",
+        "explanation": "obrigado 表示“谢谢”；词尾读音会随地区和说话者而变化，这里采用常见巴葡近似音。"
+      }
+    },
+    {
+      "kind": "trivia",
+      "id": "Q275",
+      "status": "disabled",
+      "decision": "迁移",
+      "previous_version": "1.0.2",
+      "disabled_in_version": "1.1.0",
+      "rubric_version": "party-rubric-3",
+      "score": 56.25,
+      "reason": "跨语言音译依赖近似读音和参考口径，适合语言专题，主池避免密集判断译音。",
+      "suggested_revision": "语言专题改为听一段经核对的原语音频，再选择词义。中文谐音只作为记忆提示。",
+      "content": {
+        "id": "Q275",
+        "question": "希伯来语“שלום”（你好／和平），哪组音译最接近？",
+        "scene": "百科竞猜",
+        "spice_level": 0,
+        "abstraction_level": 1,
+        "player_count": "2人以上",
+        "values_question": false,
+        "answer_type": "MULTIPLE_CHOICE_4",
+        "option_a": "小笼包 xiao-long-bao",
+        "option_b": "沙洛姆 shalom",
+        "option_c": "少了吗 shao-le-ma",
+        "option_d": "上楼吗 shang-lou-ma",
+        "correct_option": "B",
+        "explanation": "שלום常转写为 shalom，可表示“和平”，也常用于问候或告别。"
+      }
+    },
+    {
+      "kind": "game",
+      "id": "DG003",
+      "status": "disabled",
+      "decision": "去除",
+      "previous_version": "1.0.2",
+      "disabled_in_version": "1.1.0",
+      "rubric_version": "party-rubric-3",
+      "score": 76.25,
+      "reason": "与 DG035 同样依赖最后被点者的左右邻座反应，保留触发链更短的虎克船长。",
+      "content": {
+        "游戏名": "007 Bang",
+        "游戏玩法": "玩家依次喊0、0、7并随机指人，最后被指者两侧的人要立刻做反应。",
+        "详细玩法": [
+          "第一人喊“0”并指一个人。",
+          "被指者继续喊“0”并再指一人。",
+          "第三人喊“7”并指一人。",
+          "最后被7指中的人本人不动。",
+          "他左右两边的人必须立刻举手并喊“啊”。",
+          "该动没动、不该动却动、反应太慢都算输。"
+        ],
+        "标签": [
+          "反应",
+          "搞笑",
+          "破冰",
+          "朋友",
+          "职场",
+          "无需道具",
+          "6人以上"
+        ],
+        "游戏提示建议": [
+          "第一轮慢速练习。",
+          "重点提醒最后被指者本人不动。",
+          "人数越多越好玩。",
+          "熟练后要求1秒内完成。"
+        ],
+        "id": "DG003"
+      }
+    },
+    {
+      "kind": "game",
+      "id": "DG005",
+      "status": "disabled",
+      "decision": "迁移",
+      "previous_version": "1.0.2",
+      "disabled_in_version": "1.1.0",
+      "rubric_version": "party-rubric-3",
+      "score": 72.5,
+      "reason": "独立逛三园已有分类和现成题卡。",
+      "suggested_revision": "轮盘结果提示「打开逛三园」，从该题库抽一个类别，队员每人 5 秒报一个未出现的答案。",
+      "content": {
+        "游戏名": "逛三园",
+        "游戏玩法": "选一个类别，大家轮流说属于该类别的东西，重复或卡顿的人输。",
+        "详细玩法": [
+          "第一人说“星期天，逛三园”。",
+          "大家问“什么园”。",
+          "第一人选类别，例如动物园。",
+          "后面依次说动物名称。",
+          "不能重复，也不能说错类别。",
+          "5秒内答不出的人输。"
+        ],
+        "标签": [
+          "接龙",
+          "语言",
+          "破冰",
+          "朋友",
+          "职场",
+          "无需道具",
+          "3人以上"
+        ],
+        "游戏提示建议": [
+          "热身可以选水果园（苹果、芒果）、动物园（熊猫、企鹅）、早餐园（包子、豆浆）。",
+          "生活类可以选超市货架园、厨房用具园、文具园、交通工具园。开局先说清能不能报品牌名。",
+          "聚会时可以选奶茶配料园、火锅菜园、电影片名园、旅行城市园。按大家的共同兴趣选题。",
+          "进阶时可以限定为两个字的蔬菜、带数字的成语、名字里有颜色的食物。先给一两个例子统一口径。",
+          "热身每人 5 秒，熟悉后可缩到 3 秒。争议答案交给主持人判断，也可以直接换园。"
+        ],
+        "id": "DG005"
+      }
+    },
+    {
+      "kind": "game",
+      "id": "DG010",
+      "status": "disabled",
+      "decision": "去除",
+      "previous_version": "1.0.2",
+      "disabled_in_version": "1.1.0",
+      "rubric_version": "party-rubric-3",
+      "score": 56.25,
+      "reason": "嘴、眼、腿对应倍数增加记忆成本，口令计数位保留 DG004 抓鸭子。",
+      "content": {
+        "游戏名": "数青蛙",
+        "游戏玩法": "按青蛙数量递增说嘴、眼睛和腿的数量，说错就输。",
+        "详细玩法": [
+          "完整第一轮是“一只青蛙，一张嘴，两只眼睛，四条腿”。",
+          "第二轮变成两只青蛙、两张嘴、四只眼睛、八条腿。",
+          "大家按顺序每人接一小段。",
+          "数字、顺序或节奏出错的人输。",
+          "输后重新从一只青蛙开始。"
+        ],
+        "标签": [
+          "接龙",
+          "记忆",
+          "反应",
+          "破冰",
+          "朋友",
+          "无需道具",
+          "3人以上"
+        ],
+        "游戏提示建议": [
+          "重点是保持节奏。",
+          "喝酒后到3到5只就很容易错。",
+          "有人争议直接重开。",
+          "可通过加速提高难度。"
+        ],
+        "id": "DG010"
+      }
+    },
+    {
+      "kind": "game",
+      "id": "DG012",
+      "status": "disabled",
+      "decision": "去除",
+      "previous_version": "1.0.2",
+      "disabled_in_version": "1.1.0",
+      "rubric_version": "party-rubric-3",
+      "score": 46.25,
+      "reason": "每轮都必须现场编独特经历，和已有问答入口重叠。",
+      "content": {
+        "游戏名": "我有你没有",
+        "游戏玩法": "玩家说自己做过的一件事，没有做过的人扣手指或接受惩罚。",
+        "详细玩法": [
+          "每人伸出5根手指。",
+          "轮到的人说一件自己真实做过的事。",
+          "做过的人不动。",
+          "没做过的人放下一根手指。",
+          "轮流继续。",
+          "最先放完5根手指的人输。"
+        ],
+        "标签": [
+          "经历",
+          "爆料",
+          "朋友",
+          "成年人",
+          "无需道具",
+          "3人以上"
+        ],
+        "游戏提示建议": [
+          "先从旅行和生活经历开始。",
+          "熟了再进入恋爱话题。",
+          "不要求玩家证明经历。",
+          "任何人都可以跳过不愿谈的话题。"
+        ],
+        "id": "DG012"
+      }
+    },
+    {
+      "kind": "game",
+      "id": "DG015",
+      "status": "disabled",
+      "decision": "迁移",
+      "previous_version": "1.0.2",
+      "disabled_in_version": "1.1.0",
+      "rubric_version": "party-rubric-3",
+      "score": 63.75,
+      "reason": "自然聊天才好玩，首个结果时间不可控。",
+      "suggested_revision": "做成 60 秒背景挑战：每人抽一个常用词，正常聊天，先说出自己的禁词即触发；时间到无人触发则平局。",
+      "content": {
+        "游戏名": "禁词游戏",
+        "游戏玩法": "每人得到一个不能说的高频词，聊天中谁先说出自己的禁词谁输。",
+        "详细玩法": [
+          "给每个人分配一个禁词，例如“真的”“但是”“可以”。",
+          "玩家可以正常聊天，也可以故意诱导别人。",
+          "谁说出自己的禁词，立即被抓。",
+          "被抓的人接受惩罚后换一个新禁词。"
+        ],
+        "标签": [
+          "语言",
+          "信息差",
+          "搞笑",
+          "破冰",
+          "朋友",
+          "成年人",
+          "职场",
+          "需要手机",
+          "3人以上"
+        ],
+        "游戏提示建议": [
+          "禁词最好是常用词。",
+          "不要选几乎不会说到的词。",
+          "可让别人知道你的禁词，也可隐藏。",
+          "适合贯穿整场聚会。"
+        ],
+        "id": "DG015"
+      }
+    },
+    {
+      "kind": "game",
+      "id": "DG016",
+      "status": "disabled",
+      "decision": "迁移",
+      "previous_version": "1.0.2",
+      "disabled_in_version": "1.1.0",
+      "rubric_version": "party-rubric-3",
+      "score": 58.75,
+      "reason": "接龙玩法适合独立专题。",
+      "suggested_revision": "词语专题：以上一个合规词的尾字开头，限 5 秒，同一个词全轮不得重复。",
+      "content": {
+        "游戏名": "词语接龙",
+        "游戏玩法": "下一个词必须用上一个词的最后一个字开头，接不上或重复的人输。",
+        "详细玩法": [
+          "第一人随便说一个词。",
+          "下一人必须用前一个词最后一个字开头。",
+          "例如苹果→果汁→汁水。",
+          "不能重复已经出现的词。",
+          "5秒内接不上即输。"
+        ],
+        "标签": [
+          "接龙",
+          "语言",
+          "轻松",
+          "破冰",
+          "朋友",
+          "职场",
+          "无需道具",
+          "2人可玩"
+        ],
+        "游戏提示建议": [
+          "建议允许同音字或不允许，开局先约定。",
+          "限制5秒回答。",
+          "喝酒后不要纠结生僻词。",
+          "可换成明星或城市接龙。"
+        ],
+        "id": "DG016"
+      }
+    },
+    {
+      "kind": "game",
+      "id": "DG017",
+      "status": "disabled",
+      "decision": "迁移",
+      "previous_version": "1.0.2",
+      "disabled_in_version": "1.1.0",
+      "rubric_version": "party-rubric-3",
+      "score": 47.5,
+      "reason": "检索压力和同音字规则影响轮盘速度。",
+      "suggested_revision": "成语专题：用前一个成语尾字接四字成语。开局约定是否允许同音，限 8 秒，不重复。",
+      "content": {
+        "游戏名": "成语接龙",
+        "游戏玩法": "用上一个成语的最后一个字接下一个成语，接不上就输。",
+        "详细玩法": [
+          "第一人说一个成语。",
+          "后面玩家用最后一个字开头说新成语。",
+          "不能重复。",
+          "5秒内答不上或说的不是成语算输。"
+        ],
+        "标签": [
+          "接龙",
+          "语言",
+          "烧脑",
+          "朋友",
+          "职场",
+          "无需道具",
+          "2人可玩"
+        ],
+        "游戏提示建议": [
+          "建议允许同音字降低门槛。",
+          "不适合作为完全陌生局的第一款游戏。",
+          "限制5秒防止拖延。",
+          "可设置三次求助机会。"
+        ],
+        "id": "DG017"
+      }
+    },
+    {
+      "kind": "game",
+      "id": "DG018",
+      "status": "disabled",
+      "decision": "迁移",
+      "previous_version": "1.0.2",
+      "disabled_in_version": "1.1.0",
+      "rubric_version": "party-rubric-3",
+      "score": 50,
+      "reason": "现场选尾字或关键词再回忆歌词成本偏高。",
+      "suggested_revision": "歌曲专题：每轮固定一个常见字，每人 8 秒内唱一句包含该字的歌词，歌曲不能重复。",
+      "content": {
+        "游戏名": "歌曲接龙",
+        "游戏玩法": "根据上一首歌的歌词尾字或关键词接下一首歌。",
+        "详细玩法": [
+          "第一人唱一句歌。",
+          "下一人要用上一句最后一个字或指定关键词开始另一首歌。",
+          "不能重复歌曲。",
+          "5秒内唱不出来的人输。"
+        ],
+        "标签": [
+          "音乐",
+          "接龙",
+          "朋友",
+          "破冰",
+          "无需道具",
+          "3人以上"
+        ],
+        "游戏提示建议": [
+          "开局先规定按尾字还是关键词。",
+          "只唱一句即可。",
+          "允许不同语言歌曲可降低难度。",
+          "不要争论歌词细节太久。"
+        ],
+        "id": "DG018"
+      }
+    },
+    {
+      "kind": "game",
+      "id": "DG019",
+      "status": "disabled",
+      "decision": "去除",
+      "previous_version": "1.0.2",
+      "disabled_in_version": "1.1.0",
+      "rubric_version": "party-rubric-3",
+      "score": 57.5,
+      "reason": "和 DG020 争同一个猜歌位。歌名可能直接在歌词里，保留哼旋律版。",
+      "content": {
+        "游戏名": "歌词猜歌名",
+        "游戏玩法": "一人念或唱一句歌词，其他人抢答歌名。",
+        "详细玩法": [
+          "主持人准备歌词。",
+          "每轮读或唱一句。",
+          "其他人举手或直接抢答。",
+          "答对得1分，答错可以扣分或失去本轮资格。",
+          "若没人猜到，再给第二句提示。"
+        ],
+        "标签": [
+          "音乐",
+          "猜测",
+          "轻松",
+          "破冰",
+          "朋友",
+          "职场",
+          "需要手机",
+          "3人以上"
+        ],
+        "游戏提示建议": [
+          "优先选大众歌曲。",
+          "一次只给一到两句提示。",
+          "可按年代或歌手分主题。",
+          "抢答规则开局先说明。"
+        ],
+        "id": "DG019"
+      }
+    },
+    {
+      "kind": "game",
+      "id": "DG021",
+      "status": "disabled",
+      "decision": "迁移",
+      "previous_version": "1.0.2",
+      "disabled_in_version": "1.1.0",
+      "rubric_version": "party-rubric-3",
+      "score": 58.75,
+      "reason": "需要分发身份词并经过多轮投票，适合专门一局。",
+      "suggested_revision": "长局模式：6 人开局，一人抽近义词，其他人抽同一词，每人 15 秒描述后匿名投票；最多三轮。",
+      "content": {
+        "游戏名": "谁是卧底",
+        "游戏玩法": "多数玩家拿相同词，卧底拿相近词，通过描述和投票找出卧底。",
+        "详细玩法": [
+          "系统给多数玩家同一个词，给卧底一个相近词。",
+          "每人轮流描述自己的词，但不能直接说词本身。",
+          "描述一轮后所有人投票。",
+          "得票最多者出局。",
+          "如果卧底被投出，平民赢；否则继续下一轮。"
+        ],
+        "标签": [
+          "信息差",
+          "推理",
+          "烧脑",
+          "朋友",
+          "职场",
+          "破冰",
+          "需要手机",
+          "4人以上"
+        ],
+        "游戏提示建议": [
+          "词对要相近但可区分。",
+          "描述不要太直接。",
+          "第一轮尽量不投出局可增加体验。",
+          "人数多可放两个卧底。"
+        ],
+        "id": "DG021"
+      }
+    },
+    {
+      "kind": "game",
+      "id": "DG022",
+      "status": "disabled",
+      "decision": "迁移",
+      "previous_version": "1.0.2",
+      "disabled_in_version": "1.1.0",
+      "rubric_version": "party-rubric-3",
+      "score": 60,
+      "reason": "完整题面、答案和多轮追问是独立玩法。",
+      "suggested_revision": "长局模式：提供成对汤面和汤底。主持人只回答是、否、无关，3 分钟后开放一次提示。",
+      "content": {
+        "游戏名": "海龟汤",
+        "游戏玩法": "主持人给出离奇故事结局，其他人只能问是非问题来还原真相。",
+        "详细玩法": [
+          "主持人读“汤面”，即一个看起来奇怪的故事结果。",
+          "其他玩家轮流提问。",
+          "主持人只能回答“是”“不是”“无关”。",
+          "大家不断缩小范围。",
+          "最终还原出完整故事即成功。"
+        ],
+        "标签": [
+          "推理",
+          "烧脑",
+          "朋友",
+          "需要手机",
+          "3人以上"
+        ],
+        "游戏提示建议": [
+          "题目不要太血腥。",
+          "主持人必须提前知道标准答案。",
+          "问题尽量一次只问一件事。",
+          "卡住时可给提示。"
+        ],
+        "id": "DG022"
+      }
+    },
+    {
+      "kind": "game",
+      "id": "DG024",
+      "status": "disabled",
+      "decision": "迁移",
+      "previous_version": "1.0.2",
+      "disabled_in_version": "1.1.0",
+      "rubric_version": "party-rubric-3",
+      "score": 70,
+      "reason": "需要画板或纸笔，准备成本不适合轮盘默认池。",
+      "suggested_revision": "道具局：纸笔或画板，随机抽「雨伞、章鱼、煎蛋」，30 秒内只画图，猜中得分。",
+      "content": {
+        "游戏名": "你画我猜",
+        "游戏玩法": "一人画图，队友根据画面猜词语。",
+        "详细玩法": [
+          "玩家分组。",
+          "画图者看到题目后开始画。",
+          "不能写文字、拼音、数字或直接写答案。",
+          "队友在限时内猜。",
+          "猜中得分，时间到换题。"
+        ],
+        "标签": [
+          "表演",
+          "猜测",
+          "搞笑",
+          "破冰",
+          "朋友",
+          "职场",
+          "需要手机",
+          "4人以上"
+        ],
+        "游戏提示建议": [
+          "尽量用简单名词。",
+          "建议60秒一轮。",
+          "画得差反而更好笑。",
+          "手机白板或纸都可以。"
+        ],
+        "id": "DG024"
+      }
+    },
+    {
+      "kind": "game",
+      "id": "DG025",
+      "status": "disabled",
+      "decision": "迁移",
+      "previous_version": "1.0.2",
+      "disabled_in_version": "1.1.0",
+      "rubric_version": "party-rubric-3",
+      "score": 72.5,
+      "reason": "已有快问快答，轮盘部分缺现成题，重复维护。",
+      "suggested_revision": "打开快问快答，两人看到同一道二选一后同时亮出答案，一致得一分，三轮结束。",
+      "content": {
+        "游戏名": "默契问答",
+        "游戏玩法": "两名玩家同时回答同一道题，看答案是否一致。",
+        "详细玩法": [
+          "两人一组。",
+          "主持人提一个选择题或开放题。",
+          "两人不能商量。",
+          "倒数后同时展示答案。",
+          "一致得分，不一致可接受惩罚。"
+        ],
+        "标签": [
+          "默契",
+          "问答",
+          "朋友",
+          "成年人",
+          "职场",
+          "破冰",
+          "2人可玩"
+        ],
+        "游戏提示建议": [
+          "问题要能快速回答。",
+          "情侣、朋友、同事可用不同题库。",
+          "开放题最好限制成短答案。",
+          "不要把隐私题放进职场局。"
+        ],
+        "id": "DG025"
+      }
+    },
+    {
+      "kind": "game",
+      "id": "DG027",
+      "status": "disabled",
+      "decision": "迁移",
+      "previous_version": "1.0.2",
+      "disabled_in_version": "1.1.0",
+      "rubric_version": "party-rubric-3",
+      "score": 76.25,
+      "reason": "和熟人冒犯的匿名作答机制重叠。",
+      "suggested_revision": "打开熟人冒犯，所有人独立匿名投票，主持人只公布是和否的总数。",
+      "content": {
+        "游戏名": "秘密投票",
+        "游戏玩法": "针对一个问题匿名投票，公布票数产生结果。",
+        "详细玩法": [
+          "主持人读一个问题。",
+          "所有人匿名选择一名玩家。",
+          "收集并公布票数。",
+          "得票最多的人完成指定任务或惩罚。"
+        ],
+        "标签": [
+          "投票",
+          "爆料",
+          "成年人",
+          "朋友",
+          "需要手机",
+          "4人以上"
+        ],
+        "游戏提示建议": [
+          "匿名投票更敢玩。",
+          "问题尺度要匹配场景。",
+          "平票可同时受罚或加赛。",
+          "不要设计恶意羞辱题。"
+        ],
+        "id": "DG027"
+      }
+    },
+    {
+      "kind": "game",
+      "id": "DG028",
+      "status": "disabled",
+      "decision": "去除",
+      "previous_version": "1.0.2",
+      "disabled_in_version": "1.1.0",
+      "rubric_version": "party-rubric-3",
+      "score": 60,
+      "reason": "每人先写私事、再猜是谁，准备慢且鼓励揪人。",
+      "content": {
+        "游戏名": "匿名爆料",
+        "游戏玩法": "每人匿名写一件关于自己的事实，混在一起后猜是谁写的。",
+        "详细玩法": [
+          "每人提交一条真实但不会造成伤害的事实。",
+          "主持人打乱后逐条读出。",
+          "大家投票猜作者。",
+          "猜中者得分，没人猜中时作者得分。"
+        ],
+        "标签": [
+          "信息差",
+          "爆料",
+          "朋友",
+          "成年人",
+          "需要手机",
+          "4人以上"
+        ],
+        "游戏提示建议": [
+          "事实要足够有辨识度。",
+          "不要要求违法或危险经历。",
+          "允许作者跳过敏感内容。",
+          "适合熟人局。"
+        ],
+        "id": "DG028"
+      }
+    },
+    {
+      "kind": "game",
+      "id": "DG029",
+      "status": "disabled",
+      "decision": "去除",
+      "previous_version": "1.0.2",
+      "disabled_in_version": "1.1.0",
+      "rubric_version": "party-rubric-3",
+      "score": 63.75,
+      "reason": "隐藏问题却公开指人，容易制造针对当事人的猜疑。",
+      "content": {
+        "游戏名": "偏执狂",
+        "游戏玩法": "A偷偷问B一个关于现场某人的问题，B公开说人名但不公开问题。",
+        "详细玩法": [
+          "A悄悄向B提问，例如“现场谁最适合谈恋爱”。",
+          "B只能公开说出一个人的名字。",
+          "问题本身暂时不公布。",
+          "被点名的人可选择接受惩罚来听问题，或放弃。",
+          "然后换下一组。"
+        ],
+        "标签": [
+          "问答",
+          "信息差",
+          "暧昧",
+          "爆料",
+          "成年人",
+          "朋友",
+          "3人以上"
+        ],
+        "游戏提示建议": [
+          "问题最好提前准备。",
+          "任何人可拒绝听问题。",
+          "不要设计侮辱性问题。",
+          "非常适合成年人熟人局。"
+        ],
+        "id": "DG029"
+      }
+    },
+    {
+      "kind": "game",
+      "id": "DG030",
+      "status": "disabled",
+      "decision": "迁移",
+      "previous_version": "1.0.2",
+      "disabled_in_version": "1.1.0",
+      "rubric_version": "party-rubric-3",
+      "score": 72.5,
+      "reason": "随机抽题才是内容核心，与现有问答入口重合。",
+      "suggested_revision": "归入问答专题。抽一张可跳过的真心话卡，愿答就答，换题无需惩罚。",
+      "content": {
+        "游戏名": "真心话",
+        "游戏玩法": "输家随机抽一道问题并如实回答。",
+        "详细玩法": [
+          "产生输家后抽取一道真心话题。",
+          "玩家可以直接回答。",
+          "如果不愿回答，可用一次跳过机会或换成其他惩罚。",
+          "回答结束继续下一轮。"
+        ],
+        "标签": [
+          "问答",
+          "爆料",
+          "朋友",
+          "成年人",
+          "2人可玩"
+        ],
+        "游戏提示建议": [
+          "一定设置跳过机制。",
+          "场景不同使用不同题库。",
+          "不要要求证明答案。",
+          "高尺度题要循序渐进。"
+        ],
+        "id": "DG030"
+      }
+    },
+    {
+      "kind": "game",
+      "id": "DG031",
+      "status": "disabled",
+      "decision": "迁移",
+      "previous_version": "1.0.2",
+      "disabled_in_version": "1.1.0",
+      "rubric_version": "party-rubric-3",
+      "score": 68.75,
+      "reason": "和快问快答二选一重复。",
+      "suggested_revision": "打开快问快答，给出两个互斥选项，三秒同时举手，解释自愿。",
+      "content": {
+        "游戏名": "真心话二选一",
+        "游戏玩法": "玩家只能在两个选项中做选择，并可解释原因。",
+        "详细玩法": [
+          "主持人抽出一个二选一问题。",
+          "玩家必须在两个选项中选一个。",
+          "不能回答“都不要”或“看情况”，除非使用跳过机会。",
+          "选择后可要求简短解释。"
+        ],
+        "标签": [
+          "选择",
+          "问答",
+          "朋友",
+          "成年人",
+          "破冰",
+          "职场",
+          "2人可玩"
+        ],
+        "游戏提示建议": [
+          "二选一比开放真心话更容易开口。",
+          "职场局保持轻度。",
+          "成年人题可以更暧昧。",
+          "解释控制在30秒内。"
+        ],
+        "id": "DG031"
+      }
+    },
+    {
+      "kind": "game",
+      "id": "DG034",
+      "status": "disabled",
+      "decision": "去除",
+      "previous_version": "1.0.2",
+      "disabled_in_version": "1.1.0",
+      "rubric_version": "party-rubric-3",
+      "score": 66.25,
+      "reason": "与逢 7 同属报数逢倍数，叠两个动作进一步增加解释成本。",
+      "content": {
+        "游戏名": "拍3拍5",
+        "游戏玩法": "报数时遇到3的倍数拍手、5的倍数拍桌，同时满足则两个动作都做。",
+        "详细玩法": [
+          "从1开始轮流报数。",
+          "遇到3的倍数不说数字，拍一下手。",
+          "遇到5的倍数不说数字，拍一下桌。",
+          "遇到15等同时满足时，既拍手又拍桌。",
+          "说错或动作错的人输。"
+        ],
+        "标签": [
+          "反应",
+          "接龙",
+          "朋友",
+          "破冰",
+          "无需道具",
+          "3人以上"
+        ],
+        "游戏提示建议": [
+          "先慢后快。",
+          "15最容易出错。",
+          "可改成2和7等任意组合。",
+          "建议只设两个规则。"
+        ],
+        "id": "DG034"
+      }
+    },
+    {
+      "kind": "game",
+      "id": "DG041",
+      "status": "disabled",
+      "decision": "迁移",
+      "previous_version": "1.0.2",
+      "disabled_in_version": "1.1.0",
+      "rubric_version": "party-rubric-3",
+      "score": 58.75,
+      "reason": "要骰盅和叫点经验，适合骰子专题。",
+      "suggested_revision": "骰子专题：每人同样数量的骰子，依次叫总数或质疑，统一 1 点规则；翻开后按实际点数判胜负。",
+      "content": {
+        "游戏名": "大话骰",
+        "游戏玩法": "所有人隐藏骰子后轮流叫某点数数量，其他人可加码或质疑。",
+        "详细玩法": [
+          "每人摇5颗骰子并偷偷看自己的点数。",
+          "第一人喊一个全场数量，例如“4个3”。",
+          "下一人只能提高数量或点数，或者直接喊“开”。",
+          "开后统计全场实际骰子。",
+          "如果上一人的叫法成立，质疑者输；不成立，上一人输。"
+        ],
+        "标签": [
+          "骰子",
+          "猜测",
+          "竞技",
+          "朋友",
+          "成年人",
+          "需要骰子",
+          "2人可玩"
+        ],
+        "游戏提示建议": [
+          "新手先统一1是否万能。",
+          "每人最好5颗骰子。",
+          "开局先演示一轮。",
+          "喝多后不要不断新增特殊规则。"
+        ],
+        "id": "DG041"
+      }
+    },
+    {
+      "kind": "game",
+      "id": "DG043",
+      "status": "disabled",
+      "decision": "去除",
+      "previous_version": "1.0.2",
+      "disabled_in_version": "1.1.0",
+      "rubric_version": "party-rubric-3",
+      "score": 78.75,
+      "reason": "只把猜大小换成奇偶，保留 DG042 作为猜点数代表。",
+      "content": {
+        "游戏名": "猜单双",
+        "游戏玩法": "摇骰后猜总点数是单数还是双数。",
+        "详细玩法": [
+          "主持人摇骰并盖住结果。",
+          "所有人同时选择单或双。",
+          "打开骰子计算总点数。",
+          "猜错的人接受惩罚。"
+        ],
+        "标签": [
+          "骰子",
+          "猜测",
+          "轻松",
+          "朋友",
+          "需要骰子",
+          "2人可玩"
+        ],
+        "游戏提示建议": [
+          "适合用作快速惩罚触发器。",
+          "不要引入金钱下注。",
+          "多人可同时玩。",
+          "每轮10秒内完成。"
+        ],
+        "id": "DG043"
+      }
+    },
+    {
+      "kind": "game",
+      "id": "DG045",
+      "status": "disabled",
+      "decision": "去除",
+      "previous_version": "1.0.2",
+      "disabled_in_version": "1.1.0",
+      "rubric_version": "party-rubric-3",
+      "score": 50,
+      "reason": "7、8、9 分别记规则，且要两枚骰子，和保留骰子项重复。",
+      "content": {
+        "游戏名": "789骰子",
+        "游戏玩法": "两颗骰子的特定点数对应不同规则，摇到就执行。",
+        "详细玩法": [
+          "提前约定7、8、9等点数的含义。",
+          "玩家轮流摇两颗骰子。",
+          "摇到普通点数就传给下一人。",
+          "摇到特殊点数则执行对应动作，例如指定人、自己、全体等。",
+          "执行后继续。"
+        ],
+        "标签": [
+          "骰子",
+          "轻松",
+          "朋友",
+          "成年人",
+          "需要骰子",
+          "3人以上"
+        ],
+        "游戏提示建议": [
+          "开局把7、8、9规则写出来。",
+          "不要临时频繁改规则。",
+          "可把喝酒动作换成搞笑惩罚。",
+          "适合作为长时间背景游戏。"
+        ],
+        "id": "DG045"
+      }
+    },
+    {
+      "kind": "game",
+      "id": "DG046",
+      "status": "disabled",
+      "decision": "去除",
+      "previous_version": "1.0.2",
+      "disabled_in_version": "1.1.0",
+      "rubric_version": "party-rubric-3",
+      "score": 47.5,
+      "reason": "骰子仅充当分类开关，还要另备真心话题库。",
+      "content": {
+        "游戏名": "骰子真心话",
+        "游戏玩法": "骰子的1到6分别对应不同类型真心话。",
+        "详细玩法": [
+          "提前设置1到6对应的题目类别。",
+          "玩家轮流摇骰。",
+          "根据点数抽取对应类别的问题。",
+          "玩家回答问题或使用跳过机会。"
+        ],
+        "标签": [
+          "骰子",
+          "问答",
+          "朋友",
+          "成年人",
+          "需要骰子",
+          "2人可玩"
+        ],
+        "游戏提示建议": [
+          "类别可设生活、恋爱、朋友、工作等。",
+          "一定提供跳过选项。",
+          "成年人局再加入高尺度类别。",
+          "适合与其他游戏混搭。"
+        ],
+        "id": "DG046"
+      }
+    },
+    {
+      "kind": "game",
+      "id": "DG048",
+      "status": "disabled",
+      "decision": "去除",
+      "previous_version": "1.0.2",
+      "disabled_in_version": "1.1.0",
+      "rubric_version": "party-rubric-3",
+      "score": 43.75,
+      "reason": "需要一整套点数规则，还与已有抽牌玩法竞争。",
+      "content": {
+        "游戏名": "小姐牌",
+        "游戏玩法": "扑克牌每个点数对应一种规则，玩家轮流抽牌并执行。",
+        "详细玩法": [
+          "准备一副扑克牌。",
+          "提前规定A到K分别代表什么规则。",
+          "玩家轮流抽一张牌。",
+          "抽到后立即执行对应规则。",
+          "牌用完或达到约定时间结束。"
+        ],
+        "标签": [
+          "扑克",
+          "规则组合",
+          "朋友",
+          "成年人",
+          "需要扑克",
+          "3人以上"
+        ],
+        "游戏提示建议": [
+          "把牌面规则写在手机上方便查看。",
+          "每张牌规则尽量一句话讲清。",
+          "可把饮酒改成动作或真心话。",
+          "规则不要超过13种。"
+        ],
+        "id": "DG048"
+      }
+    },
+    {
+      "kind": "game",
+      "id": "DG050",
+      "status": "disabled",
+      "decision": "去除",
+      "previous_version": "1.0.2",
+      "disabled_in_version": "1.1.0",
+      "rubric_version": "party-rubric-3",
+      "score": 52.5,
+      "reason": "与 DG47、DG49 都是随机抽任务，独立价值有限。",
+      "content": {
+        "游戏名": "抽牌任务",
+        "游戏玩法": "每种花色或点数对应一种任务类别，抽到什么做什么。",
+        "详细玩法": [
+          "准备扑克牌。",
+          "例如红桃=真心话、黑桃=动作、方片=二选一、梅花=指定人。",
+          "玩家轮流抽牌。",
+          "按花色或点数执行对应任务。"
+        ],
+        "标签": [
+          "扑克",
+          "问答",
+          "表演",
+          "朋友",
+          "成年人",
+          "需要扑克",
+          "3人以上"
+        ],
+        "游戏提示建议": [
+          "只按花色分4类最容易。",
+          "不要让规则太多。",
+          "适合作为MVP里的通用容器玩法。",
+          "任务内容可按场景切换。"
+        ],
+        "id": "DG050"
+      }
+    },
+    {
+      "kind": "game",
+      "id": "DG052",
+      "status": "disabled",
+      "decision": "去除",
+      "previous_version": "1.0.2",
+      "disabled_in_version": "1.1.0",
+      "rubric_version": "party-rubric-3",
+      "score": 73.75,
+      "reason": "和 DG51 都是限时禁用常用词，保留更容易起局和裁定的一张。",
+      "content": {
+        "游戏名": "不能说数字",
+        "游戏玩法": "聊天或回答中禁止出现任何数字。",
+        "详细玩法": [
+          "主持人宣布本轮禁止说数字。",
+          "大家继续聊天或互相提问。",
+          "任何人说出数字、数字读法或明显数字表达即输。",
+          "输后接受惩罚。"
+        ],
+        "标签": [
+          "语言",
+          "反应",
+          "搞笑",
+          "朋友",
+          "破冰",
+          "职场",
+          "无需道具",
+          "3人以上"
+        ],
+        "游戏提示建议": [
+          "最适合配合年龄、时间、价格类问题坑人。",
+          "先说明“一会儿”等不算数字。",
+          "建议每轮3到5分钟。",
+          "作为背景规则比单独玩更有趣。"
+        ],
+        "id": "DG052"
+      }
+    },
+    {
+      "kind": "game",
+      "id": "DG055",
+      "status": "disabled",
+      "decision": "去除",
+      "previous_version": "1.0.2",
+      "disabled_in_version": "1.1.0",
+      "rubric_version": "party-rubric-3",
+      "score": 62.5,
+      "reason": "和快问快答及 DG014 重叠，现有规则也需要连续现编。",
+      "content": {
+        "游戏名": "快速问答",
+        "游戏玩法": "主持人连续提问，玩家必须在3秒内回答。",
+        "详细玩法": [
+          "选一名玩家作为回答者。",
+          "主持人连续提简单问题。",
+          "每题必须在3秒内作答。",
+          "答不出、停顿或违反额外规则就输。",
+          "每人回答5题后换人。"
+        ],
+        "标签": [
+          "问答",
+          "反应",
+          "破冰",
+          "朋友",
+          "职场",
+          "无需道具",
+          "2人可玩"
+        ],
+        "游戏提示建议": [
+          "问题越短越好。",
+          "可叠加“不能说是/不是”。",
+          "每人最多5题。",
+          "不要用需要长思考的问题。"
+        ],
+        "id": "DG055"
+      }
+    },
+    {
+      "kind": "game",
+      "id": "DG057",
+      "status": "disabled",
+      "decision": "去除",
+      "previous_version": "1.0.2",
+      "disabled_in_version": "1.1.0",
+      "rubric_version": "party-rubric-3",
+      "score": 78.75,
+      "reason": "同机制合并到 DG056，禁答词可切换。",
+      "content": {
+        "游戏名": "不能说不是",
+        "游戏玩法": "玩家回答问题时不能说“不是”，说出即输。",
+        "详细玩法": [
+          "选一名回答者。",
+          "其他人用各种问题诱导。",
+          "回答者必须避免说“不是”。",
+          "一旦说出立即输。"
+        ],
+        "标签": [
+          "语言",
+          "反应",
+          "搞笑",
+          "破冰",
+          "朋友",
+          "职场",
+          "无需道具",
+          "2人可玩"
+        ],
+        "游戏提示建议": [
+          "和“不能说是”轮换即可。",
+          "一局控制1分钟。",
+          "适合喝酒后低门槛玩。",
+          "可加入计时器。"
+        ],
+        "id": "DG057"
+      }
+    },
+    {
+      "kind": "game",
+      "id": "DG058",
+      "status": "disabled",
+      "decision": "去除",
+      "previous_version": "1.0.2",
+      "disabled_in_version": "1.1.0",
+      "rubric_version": "party-rubric-3",
+      "score": 62.5,
+      "reason": "和反向口令、故意答错重复，且不少问题没有唯一反义回答。",
+      "content": {
+        "游戏名": "反义回答",
+        "游戏玩法": "主持人问简单问题，玩家必须故意用相反含义回答。",
+        "详细玩法": [
+          "主持人提简单判断或偏好问题。",
+          "玩家必须给出与真实逻辑相反的回答。",
+          "如果正常回答、犹豫太久或自己笑场说不出，判输。"
+        ],
+        "标签": [
+          "语言",
+          "反应",
+          "搞笑",
+          "朋友",
+          "破冰",
+          "无需道具",
+          "2人可玩"
+        ],
+        "游戏提示建议": [
+          "问题一定要容易判断。",
+          "不要问敏感事实。",
+          "可以和“只能答错”视为同类变体。",
+          "适合连续快问。"
+        ],
+        "id": "DG058"
+      }
+    },
+    {
+      "kind": "game",
+      "id": "DG060",
+      "status": "disabled",
+      "decision": "去除",
+      "previous_version": "1.0.2",
+      "disabled_in_version": "1.1.0",
+      "rubric_version": "party-rubric-3",
+      "score": 73.75,
+      "reason": "是 DG011 的反向措辞，保留正向问法。",
+      "content": {
+        "游戏名": "谁最不可能",
+        "游戏玩法": "提出一个问题，所有人同时指出最不符合描述的人。",
+        "详细玩法": [
+          "主持人读题，例如“谁最不可能迟到”。",
+          "倒数3、2、1。",
+          "所有人同时指向一人。",
+          "得票最多的人接受结果或解释。"
+        ],
+        "标签": [
+          "投票",
+          "朋友",
+          "破冰",
+          "职场",
+          "无需道具",
+          "3人以上"
+        ],
+        "游戏提示建议": [
+          "本质和“谁最有可能”相同，只是问题方向相反。",
+          "建议作为题库变体而不是独立机制。",
+          "同时指人防止跟票。",
+          "问题保持善意。"
+        ],
+        "id": "DG060"
+      }
+    },
+    {
+      "kind": "game",
+      "id": "DG062",
+      "status": "disabled",
+      "decision": "迁移",
+      "previous_version": "1.0.2",
+      "disabled_in_version": "1.1.0",
+      "rubric_version": "party-rubric-3",
+      "score": 55,
+      "reason": "深聊需要时间与更私密的场景。",
+      "suggested_revision": "归到情侣聊天或深聊题库。从「最近哪件小事最需要被理解」开始，愿意再展开，随时可换题。",
+      "content": {
+        "游戏名": "灵魂拷问",
+        "游戏玩法": "玩家随机抽取一个较深入的问题并回答。",
+        "详细玩法": [
+          "系统随机给出一个关于人生、恋爱、友情或选择的问题。",
+          "当前玩家回答。",
+          "可以跳过一次。",
+          "回答后其他人可追问一个问题，但不得逼问。"
+        ],
+        "标签": [
+          "问答",
+          "爆料",
+          "朋友",
+          "成年人",
+          "需要手机",
+          "2人可玩"
+        ],
+        "游戏提示建议": [
+          "必须有跳过按钮。",
+          "按场景控制尺度。",
+          "每题不要追问太久。",
+          "更适合熟人后半场。"
+        ],
+        "id": "DG062"
+      }
+    },
+    {
+      "kind": "game",
+      "id": "DG063",
+      "status": "disabled",
+      "decision": "去除",
+      "previous_version": "1.0.2",
+      "disabled_in_version": "1.1.0",
+      "rubric_version": "party-rubric-3",
+      "score": 56.25,
+      "reason": "与熟人冒犯多个前任题重复，且不愿答被换成惩罚。",
+      "content": {
+        "游戏名": "前任问题局",
+        "游戏玩法": "围绕前任相关问题轮流回答，不愿答则换惩罚。",
+        "详细玩法": [
+          "系统抽取前任主题问题。",
+          "当前玩家选择回答或跳过。",
+          "回答后下一人继续。",
+          "不回答的人可抽轻量惩罚。"
+        ],
+        "标签": [
+          "问答",
+          "爆料",
+          "成年人",
+          "朋友",
+          "需要手机",
+          "2人可玩"
+        ],
+        "游戏提示建议": [
+          "仅适合熟人局。",
+          "明确允许跳过。",
+          "不要要求联系前任。",
+          "避免攻击现实伴侣。"
+        ],
+        "id": "DG063"
+      }
+    },
+    {
+      "kind": "game",
+      "id": "DG064",
+      "status": "disabled",
+      "decision": "去除",
+      "previous_version": "1.0.2",
+      "disabled_in_version": "1.1.0",
+      "rubric_version": "party-rubric-3",
+      "score": 68.75,
+      "reason": "与 DG026 属于单人被集体评价；保留更明确、可跳过的友善版本。",
+      "content": {
+        "游戏名": "现在印象",
+        "游戏玩法": "每个人说现在对某位玩家最强烈的印象或关键词。",
+        "详细玩法": [
+          "选一名主角。",
+          "其他玩家轮流说一个当前印象关键词或一句话。",
+          "主角最后选出最意外或最准确的一条。",
+          "可用投票决定下一位主角。"
+        ],
+        "标签": [
+          "问答",
+          "社交",
+          "朋友",
+          "破冰",
+          "无需道具",
+          "3人以上"
+        ],
+        "游戏提示建议": [
+          "保持善意。",
+          "每人一句话即可。",
+          "可与第一印象成套玩。",
+          "不要点评外貌缺陷。"
+        ],
+        "id": "DG064"
+      }
+    },
+    {
+      "kind": "game",
+      "id": "DG065",
+      "status": "disabled",
+      "decision": "迁移",
+      "previous_version": "1.0.2",
+      "disabled_in_version": "1.1.0",
+      "rubric_version": "party-rubric-3",
+      "score": 60,
+      "reason": "匿名写入和审核需要单独的流程。",
+      "suggested_revision": "聚会慢局：每人写一条适合全桌的自愿提问，主持人筛掉指名和私密题，再匿名抽读。",
+      "content": {
+        "游戏名": "匿名问题箱",
+        "游戏玩法": "所有人匿名提交问题，再随机抽取回答。",
+        "详细玩法": [
+          "每人匿名写一个问题。",
+          "主持人打乱问题。",
+          "玩家轮流抽题并回答。",
+          "可以设置一次跳过。"
+        ],
+        "标签": [
+          "问答",
+          "信息差",
+          "朋友",
+          "成年人",
+          "需要手机",
+          "3人以上"
+        ],
+        "游戏提示建议": [
+          "提前说明禁止恶意问题。",
+          "匿名能提高参与感。",
+          "敏感题允许跳过。",
+          "适合熟人局后半场。"
+        ],
+        "id": "DG065"
+      }
+    },
+    {
+      "kind": "game",
+      "id": "DG066",
+      "status": "disabled",
+      "decision": "去除",
+      "previous_version": "1.0.2",
+      "disabled_in_version": "1.1.0",
+      "rubric_version": "party-rubric-3",
+      "score": 78.75,
+      "reason": "同样是读描述并同时指人，保留覆盖明确的 DG011。",
+      "content": {
+        "游戏名": "指人游戏",
+        "游戏玩法": "主持人读描述，大家同时指向最符合的人。",
+        "详细玩法": [
+          "主持人快速读一句描述。",
+          "所有人倒数后同时指人。",
+          "被指最多的人接受轻量惩罚或解释。",
+          "连续进行多题。"
+        ],
+        "标签": [
+          "投票",
+          "反应",
+          "朋友",
+          "破冰",
+          "职场",
+          "无需道具",
+          "3人以上"
+        ],
+        "游戏提示建议": [
+          "本质就是投票型模板。",
+          "题目比“谁最有可能”更短更快。",
+          "一题控制10秒。",
+          "适合连续刷题。"
+        ],
+        "id": "DG066"
+      }
+    },
+    {
+      "kind": "game",
+      "id": "DG067",
+      "status": "disabled",
+      "decision": "迁移",
+      "previous_version": "1.0.2",
+      "disabled_in_version": "1.1.0",
+      "rubric_version": "party-rubric-3",
+      "score": 71.25,
+      "reason": "没有现成动作卡时开局慢，适合作为可选任务池。",
+      "suggested_revision": "独立动作题卡：摆三秒雕像、用三个词介绍一件物品、模仿天气播报。随机抽一项，可换题。",
+      "content": {
+        "游戏名": "大冒险",
+        "游戏玩法": "输家随机抽取一个安全任务并完成。",
+        "详细玩法": [
+          "产生输家后抽取一个任务。",
+          "玩家阅读任务。",
+          "可以执行或使用一次跳过机会。",
+          "完成后进入下一轮。"
+        ],
+        "标签": [
+          "表演",
+          "搞笑",
+          "朋友",
+          "成年人",
+          "2人可玩"
+        ],
+        "游戏提示建议": [
+          "任务应以表演和轻社交为主。",
+          "不强迫身体接触。",
+          "不要求骚扰第三方。",
+          "不要设置危险动作。"
+        ],
+        "id": "DG067"
+      }
+    },
+    {
+      "kind": "game",
+      "id": "DG069",
+      "status": "disabled",
+      "decision": "去除",
+      "previous_version": "1.0.2",
+      "disabled_in_version": "1.1.0",
+      "rubric_version": "party-rubric-3",
+      "score": 78.75,
+      "reason": "与 DG023 的动作猜词相同，保留带现成词卡的 DG023。",
+      "content": {
+        "游戏名": "看动作猜词",
+        "游戏玩法": "一人只能做动作，其他人抢答对应词语。",
+        "详细玩法": [
+          "系统显示词语给表演者。",
+          "表演者不能说话。",
+          "其他人自由抢答。",
+          "限时猜中则成功。",
+          "未猜中则换词或表演者受罚。"
+        ],
+        "标签": [
+          "表演",
+          "猜测",
+          "破冰",
+          "朋友",
+          "职场",
+          "需要手机",
+          "3人以上"
+        ],
+        "游戏提示建议": [
+          "动作词最适合。",
+          "不要用抽象词。",
+          "限时30秒。",
+          "和你比我猜属于同一机制。"
+        ],
+        "id": "DG069"
+      }
+    },
+    {
+      "kind": "game",
+      "id": "DG071",
+      "status": "disabled",
+      "decision": "去除",
+      "previous_version": "1.0.2",
+      "disabled_in_version": "1.1.0",
+      "rubric_version": "party-rubric-3",
+      "score": 92.5,
+      "reason": "有人抢着俯身，狭小场地易碰撞，也与反应动作类过量。",
+      "content": {
+        "游戏名": "摸地板",
+        "游戏玩法": "听到指定口令后所有人必须快速摸到地板，最慢的人输。",
+        "详细玩法": [
+          "主持人提前约定触发口令。",
+          "口令出现时所有人马上用手碰地面。",
+          "最后一个完成的人输。"
+        ],
+        "标签": [
+          "反应",
+          "搞笑",
+          "朋友",
+          "破冰",
+          "无需道具",
+          "3人以上"
+        ],
+        "游戏提示建议": [
+          "注意场地安全。",
+          "不要要求跳跃或扑倒。",
+          "可用桌面替代地板。",
+          "适合小姐牌中的单张规则。"
+        ],
+        "id": "DG071"
+      }
+    },
+    {
+      "kind": "game",
+      "id": "DG073",
+      "status": "disabled",
+      "decision": "迁移",
+      "previous_version": "1.0.2",
+      "disabled_in_version": "1.1.0",
+      "rubric_version": "party-rubric-3",
+      "score": 46.25,
+      "reason": "选字并回忆句子属于飞花令独立题库。",
+      "suggested_revision": "打开飞花令并抽入门令字，选课内常见古诗词，十秒接不上可跳过。",
+      "content": {
+        "游戏名": "飞花令",
+        "游戏玩法": "选一个令字，玩家轮流说含该字的诗词句，不能重复。",
+        "详细玩法": [
+          "从「月」「风」「花」「山」里选一个令字，提前约定古诗词、歌词或成语等作答范围。",
+          "按顺序每人说一句包含令字的原句。例如令字是「月」，可以接「举头望明月」。",
+          "每人限时 10 秒。重复、漏字或到时答不出的人可过牌一次，随后继续。",
+          "接不下去时换字。也可以两队轮流答，每个有效答案得一分。"
+        ],
+        "标签": [
+          "接龙",
+          "语言",
+          "竞技",
+          "朋友",
+          "无需道具",
+          "2人可玩"
+        ],
+        "游戏提示建议": [
+          "入门可以从月、花、风、山、水中任选一字，令字可在句中任意位置。",
+          "想按主题玩，可以选颜色（红、白、青）、季节（春、秋）或自然（雨、云、雪）。每轮指定一个具体字。",
+          "进阶时可要求令字出现在句首，或每位玩家轮流限制令字所在的位置。",
+          "混合局可用含令字的歌词、成语或台词。开局约定范围，争议答案由主持人裁定。"
+        ],
+        "id": "DG073"
+      }
+    },
+    {
+      "kind": "garden",
+      "id": "G060",
+      "status": "disabled",
+      "decision": "迁移",
+      "previous_version": "1.0.2",
+      "disabled_in_version": "1.1.0",
+      "rubric_version": "party-rubric-3",
+      "score": 70,
+      "reason": "适合传统文化爱好者，普通桌很快接不动。",
+      "suggested_revision": "作为戏曲专场题：说一个中国传统戏曲剧种，京剧、越剧、豫剧均可；同剧种别名不重复计。",
+      "content": {
+        "id": "G060",
+        "title": "传统戏曲剧种",
+        "example": "京剧、越剧",
+        "difficulty": "进阶",
+        "themes": [
+          "文化常识"
+        ]
+      }
+    },
+    {
+      "kind": "garden",
+      "id": "G069",
+      "status": "disabled",
+      "decision": "去除",
+      "previous_version": "1.0.2",
+      "disabled_in_version": "1.1.0",
+      "rubric_version": "party-rubric-3",
+      "score": 52.5,
+      "reason": "恰好三个字的常见菜名很快耗尽，与蔬菜正题重叠。",
+      "content": {
+        "id": "G069",
+        "title": "三个字的蔬菜名称",
+        "example": "西红柿、胡萝卜",
+        "difficulty": "挑战",
+        "themes": [
+          "吃喝"
+        ]
+      }
+    },
+    {
+      "kind": "garden",
+      "id": "G073",
+      "status": "disabled",
+      "decision": "去除",
+      "previous_version": "1.0.2",
+      "disabled_in_version": "1.1.0",
+      "rubric_version": "party-rubric-3",
+      "score": 45,
+      "reason": "棋种数量有限且和桌上游戏重叠，优先保留 G031。",
+      "content": {
+        "id": "G073",
+        "title": "以棋子移动为主的棋类",
+        "example": "象棋、国际象棋",
+        "difficulty": "挑战",
+        "themes": [
+          "文化常识"
+        ]
+      }
+    },
+    {
+      "kind": "garden",
+      "id": "G075",
+      "status": "disabled",
+      "decision": "去除",
+      "previous_version": "1.0.2",
+      "disabled_in_version": "1.1.0",
+      "rubric_version": "party-rubric-3",
+      "score": 47.5,
+      "reason": "同时判断食材颜色和是否适合煮汤，答案不易统一。",
+      "content": {
+        "id": "G075",
+        "title": "可以做成汤的两种同色食材",
+        "example": "白菜和白萝卜、紫菜和紫甘蓝",
+        "difficulty": "挑战",
+        "themes": [
+          "文字挑战"
+        ]
+      }
+    },
+    {
+      "kind": "garden",
+      "id": "G076",
+      "status": "disabled",
+      "decision": "去除",
+      "previous_version": "1.0.2",
+      "disabled_in_version": "1.1.0",
+      "rubric_version": "party-rubric-3",
+      "score": 45,
+      "reason": "既要想两件乐器又要配同字开头，普通局答案不足。",
+      "content": {
+        "id": "G076",
+        "title": "同一个汉字写法开头的两种乐器",
+        "example": "电吉他和电子琴、小提琴和小号",
+        "difficulty": "挑战",
+        "themes": [
+          "文字挑战"
+        ]
+      }
+    },
+    {
+      "kind": "garden",
+      "id": "G081",
+      "status": "disabled",
+      "decision": "去除",
+      "previous_version": "1.0.2",
+      "disabled_in_version": "1.1.0",
+      "rubric_version": "party-rubric-3",
+      "score": 45,
+      "reason": "「合作游戏里的常见任务」过于抽象，猜的是通用任务动作，难引起对具体游戏的共鸣。",
+      "suggested_revision": "替换稿：《我的世界》生存模式中，玩家可以直接吃的食物。开局例：面包、苹果、烤马铃薯。未烹饪的食材按游戏内能否直接食用判定。",
+      "content": {
+        "id": "G081",
+        "title": "合作游戏里的常见任务",
+        "example": "修理设备、运送物资",
+        "difficulty": "入门",
+        "themes": [
+          "热门游戏"
+        ]
+      }
+    },
+    {
+      "kind": "poetry",
+      "id": "F074",
+      "status": "disabled",
+      "decision": "迁移",
+      "previous_version": "1.0.2",
+      "disabled_in_version": "1.1.0",
+      "rubric_version": "party-rubric-3",
+      "score": 58.75,
+      "reason": "「泪」适合诗词熟客，普通课内局备选少。",
+      "suggested_revision": "挑战局轮到「泪」时可用「感时花溅泪，恨别鸟惊心」（杜甫《春望》）起句，接不上换「花」。",
+      "content": {
+        "id": "F074",
+        "title": "泪",
+        "example": "",
+        "difficulty": "挑战"
+      }
+    },
+    {
+      "kind": "poetry",
+      "id": "F075",
+      "status": "disabled",
+      "decision": "迁移",
+      "previous_version": "1.0.2",
+      "disabled_in_version": "1.1.0",
+      "rubric_version": "party-rubric-3",
+      "score": 58.75,
+      "reason": "「眉」常需要回忆词句，容易在大众局断轮。",
+      "suggested_revision": "放进「宋词挑战」，开局明确接受词。若换成大众课堂局，改抽「月」。",
+      "content": {
+        "id": "F075",
+        "title": "眉",
+        "example": "",
+        "difficulty": "挑战"
+      }
+    },
+    {
+      "kind": "poetry",
+      "id": "F077",
+      "status": "disabled",
+      "decision": "迁移",
+      "previous_version": "1.0.2",
+      "disabled_in_version": "1.1.0",
+      "rubric_version": "party-rubric-3",
+      "score": 58.75,
+      "reason": "「袖」在常见课堂诗句中的备选较少。",
+      "suggested_revision": "作为进阶词局，可用「莫道不销魂，帘卷西风，人比黄花瘦」所在作品中的「有暗香盈袖」作提示，按原句是否含「袖」判定。",
+      "content": {
+        "id": "F077",
+        "title": "袖",
+        "example": "",
+        "difficulty": "挑战"
+      }
+    },
+    {
+      "kind": "game",
+      "id": "DG081",
+      "status": "disabled",
+      "decision": "去除",
+      "evaluated_in_version": "1.1.0",
+      "disabled_in_version": "1.1.0",
+      "rubric_version": "party-rubric-3",
+      "score": 83.75,
+      "reason": "与本轮已有的观察、节奏、表情或记忆玩法过近，可作备选替换。",
+      "content": {
+        "id": "DG081",
+        "游戏名": "手指指定格",
+        "游戏玩法": "用手势预判主持人落点。",
+        "详细玩法": [
+          "主持人在左、中、右三处任选一处轻拍桌。",
+          "同一拍时挑战者指出预判的落点。",
+          "三次命中两次胜。"
+        ],
+        "标签": [
+          "猜测",
+          "破冰",
+          "朋友",
+          "无需道具"
+        ],
+        "游戏提示建议": [
+          "第一轮用示例演示，超时可直接换人。"
+        ]
+      }
+    },
+    {
+      "kind": "game",
+      "id": "DG092",
+      "status": "disabled",
+      "decision": "去除",
+      "evaluated_in_version": "1.1.0",
+      "disabled_in_version": "1.1.0",
+      "rubric_version": "party-rubric-3",
+      "score": 83.75,
+      "reason": "与本轮已有的观察、节奏、表情或记忆玩法过近，可作备选替换。",
+      "content": {
+        "id": "DG092",
+        "游戏名": "少了哪一只手",
+        "游戏玩法": "在短暂观察后找出放下手的人。",
+        "详细玩法": [
+          "三至六人各举一只手，挑战者看两秒。",
+          "挑战者转头一秒，主持人无声点一人放手，其余不动。",
+          "挑战者转回来立即点名，答对得分。"
+        ],
+        "标签": [
+          "破冰",
+          "朋友",
+          "无需道具"
+        ],
+        "游戏提示建议": [
+          "第一轮用示例演示，超时可直接换人。"
+        ]
+      }
+    },
+    {
+      "kind": "game",
+      "id": "DG102",
+      "status": "disabled",
+      "decision": "去除",
+      "evaluated_in_version": "1.1.0",
+      "disabled_in_version": "1.1.0",
+      "rubric_version": "party-rubric-3",
+      "score": 83.75,
+      "reason": "与本轮已有的观察、节奏、表情或记忆玩法过近，可作备选替换。",
+      "content": {
+        "id": "DG102",
+        "游戏名": "表情截屏",
+        "游戏玩法": "看到口令要立刻停在当下表情。",
+        "详细玩法": [
+          "全员先按主持人节奏更换表情。",
+          "主持人随机喊「截图」，当下的脸保持两秒。",
+          "停不住或继续更换的人输。"
+        ],
+        "标签": [
+          "表演",
+          "破冰",
+          "朋友",
+          "无需道具"
+        ],
+        "游戏提示建议": [
+          "第一轮用示例演示，超时可直接换人。"
+        ]
+      }
+    },
+    {
+      "kind": "game",
+      "id": "DG112",
+      "status": "disabled",
+      "decision": "去除",
+      "evaluated_in_version": "1.1.0",
+      "disabled_in_version": "1.1.0",
+      "rubric_version": "party-rubric-3",
+      "score": 83.75,
+      "reason": "与本轮已有的观察、节奏、表情或记忆玩法过近，可作备选替换。",
+      "content": {
+        "id": "DG112",
+        "游戏名": "蒙一个节奏",
+        "游戏玩法": "预判两秒内主持人会拍几下。",
+        "详细玩法": [
+          "全员先比 1、2 或 3 表示预测。",
+          "主持人在两秒内拍同范围内任意次数。",
+          "预测命中者得分，猜到的人轮流做主持。"
+        ],
+        "标签": [
+          "猜测",
+          "破冰",
+          "朋友",
+          "无需道具"
+        ],
+        "游戏提示建议": [
+          "第一轮用示例演示，超时可直接换人。"
+        ]
+      }
+    },
+    {
+      "kind": "game",
+      "id": "DG122",
+      "status": "disabled",
+      "decision": "去除",
+      "evaluated_in_version": "1.1.0",
+      "disabled_in_version": "1.1.0",
+      "rubric_version": "party-rubric-3",
+      "score": 83.75,
+      "reason": "与本轮已有的观察、节奏、表情或记忆玩法过近，可作备选替换。",
+      "content": {
+        "id": "DG122",
+        "游戏名": "看手猜上一次",
+        "游戏玩法": "根据动作复盘上一拍。",
+        "详细玩法": [
+          "主持人依次出握拳、张手、竖拇指中的五个动作。",
+          "到最后一个动作后停住，挑战者说倒数第二个动作。",
+          "五秒内答对得分。"
+        ],
+        "标签": [
+          "记忆",
+          "破冰",
+          "朋友",
+          "无需道具"
+        ],
+        "游戏提示建议": [
+          "第一轮用示例演示，超时可直接换人。"
+        ]
+      }
+    },
+    {
+      "kind": "game",
+      "id": "DG127",
+      "status": "disabled",
+      "decision": "去除",
+      "evaluated_in_version": "1.1.0",
+      "disabled_in_version": "1.1.0",
+      "rubric_version": "party-rubric-3",
+      "score": 83.75,
+      "reason": "与本轮已有的观察、节奏、表情或记忆玩法过近，可作备选替换。",
+      "content": {
+        "id": "DG127",
+        "游戏名": "纸巾落点预测",
+        "游戏玩法": "预测纸巾落在桌面哪一半。",
+        "详细玩法": [
+          "桌面用想象中线分左右，主持人站在桌边用同一高度松开纸巾。",
+          "全员先选左或右，再看落点。",
+          "压线算平局，连续三轮。"
+        ],
+        "标签": [
+          "猜测",
+          "破冰",
+          "朋友"
+        ],
+        "游戏提示建议": [
+          "第一轮用示例演示，超时可直接换人。"
+        ]
+      }
+    },
+    {
+      "kind": "game",
+      "id": "DG135",
+      "status": "disabled",
+      "decision": "去除",
+      "evaluated_in_version": "1.1.0",
+      "disabled_in_version": "1.1.0",
+      "rubric_version": "party-rubric-3",
+      "score": 83.75,
+      "reason": "与本轮已有的观察、节奏、表情或记忆玩法过近，可作备选替换。",
+      "content": {
+        "id": "DG135",
+        "游戏名": "同步报天气",
+        "游戏玩法": "三名玩家默契选择互补词。",
+        "详细玩法": [
+          "约定三种选项「晴、阴、雨」，对应 1、2、3 根手指。",
+          "倒数后同时出手，三人若恰好全部不同则过关。",
+          "只玩一轮，再轮换三人。"
+        ],
+        "标签": [
+          "默契",
+          "破冰",
+          "朋友",
+          "无需道具"
+        ],
+        "游戏提示建议": [
+          "第一轮用示例演示，超时可直接换人。"
+        ]
+      }
+    },
+    {
+      "kind": "game",
+      "id": "DG137",
+      "status": "disabled",
+      "decision": "去除",
+      "evaluated_in_version": "1.1.0",
+      "disabled_in_version": "1.1.0",
+      "rubric_version": "party-rubric-3",
+      "score": 83.75,
+      "reason": "与本轮已有的观察、节奏、表情或记忆玩法过近，可作备选替换。",
+      "content": {
+        "id": "DG137",
+        "游戏名": "记位置不记值",
+        "游戏玩法": "根据先后位置抓取一个记忆点。",
+        "详细玩法": [
+          "主持人读「红、蓝、黄、绿」后问第二个词。",
+          "挑战者三秒内只答颜色，不能要求再读。",
+          "换成四个城市或水果可再玩一轮。"
+        ],
+        "标签": [
+          "记忆",
+          "破冰",
+          "朋友",
+          "无需道具"
+        ],
+        "游戏提示建议": [
+          "第一轮用示例演示，超时可直接换人。"
+        ]
+      }
+    },
+    {
+      "kind": "game",
+      "id": "DG148",
+      "status": "disabled",
+      "decision": "去除",
+      "evaluated_in_version": "1.1.0",
+      "disabled_in_version": "1.1.0",
+      "rubric_version": "party-rubric-3",
+      "score": 83.75,
+      "reason": "作为近似机制的备用库，优先优先保留区分度更明确的同类玩法。",
+      "content": {
+        "id": "DG148",
+        "游戏名": "同一物两种用法",
+        "游戏玩法": "用不同实用动作快速发散。",
+        "详细玩法": [
+          "桌上指定日常物品「纸杯」。",
+          "两名玩家轮流说一种实际可行用法，每人 3 秒。",
+          "重复先前用法或说不出即结束，每次只报一个动作。"
+        ],
+        "标签": [
+          "破冰",
+          "朋友"
+        ],
+        "游戏提示建议": [
+          "第一轮用示例演示，超时可直接换人。"
+        ]
+      }
+    },
+    {
+      "kind": "game",
+      "id": "DG149",
+      "status": "disabled",
+      "decision": "去除",
+      "evaluated_in_version": "1.1.0",
+      "disabled_in_version": "1.1.0",
+      "rubric_version": "party-rubric-3",
+      "score": 83.75,
+      "reason": "作为近似机制的备用库，优先优先保留区分度更明确的同类玩法。",
+      "content": {
+        "id": "DG149",
+        "游戏名": "桌面手势暗号",
+        "游戏玩法": "通过一个手势传达私下选定的类别。",
+        "详细玩法": [
+          "候选类别固定「冷、重、圆」，主持人示例分别是冰块、书、橙子。",
+          "发送者选一个类别，只用单手做一个静态姿势，接收者在三项中猜。",
+          "三秒内猜中得分，下一轮两人交换。"
+        ],
+        "标签": [
+          "默契",
+          "破冰",
+          "朋友",
+          "无需道具"
+        ],
+        "游戏提示建议": [
+          "第一轮用示例演示，超时可直接换人。"
+        ]
+      }
+    },
+    {
+      "kind": "game",
+      "id": "DG150",
+      "status": "disabled",
+      "decision": "去除",
+      "evaluated_in_version": "1.1.0",
+      "disabled_in_version": "1.1.0",
+      "rubric_version": "party-rubric-3",
+      "score": 83.75,
+      "reason": "作为近似机制的备用库，优先优先保留区分度更明确的同类玩法。",
+      "content": {
+        "id": "DG150",
+        "游戏名": "字数猜句子",
+        "游戏玩法": "看关键词还原最短自然句。",
+        "详细玩法": [
+          "主持人给「雨、伞」两个词。",
+          "两名玩家各有五秒，说一句同时含这两个词的完整句子。",
+          "现场按字数判短句获胜；相同字数则并列。"
+        ],
+        "标签": [
+          "破冰",
+          "朋友",
+          "无需道具"
+        ],
+        "游戏提示建议": [
+          "第一轮用示例演示，超时可直接换人。"
+        ]
+      }
+    },
+    {
+      "kind": "game",
+      "id": "DG006",
+      "status": "disabled",
+      "decision": "去除",
+      "evaluated_in_version": "1.2.1",
+      "disabled_in_version": "1.2.1",
+      "rubric_version": "party-rubric-4",
+      "previous_ordinal": 4,
+      "scores": {
+        "rules": 4,
+        "start": 1,
+        "feedback": 4,
+        "pace": 3,
+        "distinction": 2
+      },
+      "flags": [
+        "game_live_prompts"
+      ],
+      "reason": "玩家每答完一轮还得临场想下一个问题，出题处容易卡顿。",
+      "score": 72.5,
+      "content": {
+        "游戏名": "答非所问",
+        "游戏玩法": "别人问什么都必须快速回答完全不相关的内容。",
+        "详细玩法": [
+          "玩家轮流进行。",
+          "上一人提出一个简单问题。",
+          "回答者必须马上说与问题无关的答案。",
+          "正常回答、答案相关或明显卡顿都算输。",
+          "回答成功后由该玩家向下一人提问。"
+        ],
+        "标签": [
+          "语言",
+          "反应",
+          "搞笑",
+          "破冰",
+          "朋友",
+          "职场",
+          "无需道具",
+          "3人以上"
+        ],
+        "游戏提示建议": [
+          "问题越简单越坑人。",
+          "建议3秒内回答。",
+          "不要纠结是否绝对无关。",
+          "禁止重复旧答案可增加难度。"
+        ],
+        "id": "DG006"
+      }
+    },
+    {
+      "kind": "game",
+      "id": "DG014",
+      "status": "disabled",
+      "decision": "去除",
+      "evaluated_in_version": "1.2.1",
+      "disabled_in_version": "1.2.1",
+      "rubric_version": "party-rubric-4",
+      "previous_ordinal": 10,
+      "scores": {
+        "rules": 4,
+        "start": 1,
+        "feedback": 4,
+        "pace": 2,
+        "distinction": 1
+      },
+      "flags": [
+        "game_live_prompts"
+      ],
+      "reason": "主持人要连续想常识题，每位玩家再答三到五题，与答非所问共享临场出题的阻碍。",
+      "score": 63.75,
+      "content": {
+        "游戏名": "只能回答错误答案",
+        "游戏玩法": "主持人快速提常识题，玩家必须故意答错，答对反而输。",
+        "详细玩法": [
+          "主持人连续提简单常识题，例如“1加1等于几”。",
+          "玩家必须马上给错误答案。",
+          "如果回答正确、停顿太久或重复前面的答案，就算输。",
+          "每人连续答3到5题后换人。"
+        ],
+        "标签": [
+          "语言",
+          "反应",
+          "搞笑",
+          "破冰",
+          "朋友",
+          "职场",
+          "无需道具",
+          "2人可玩"
+        ],
+        "游戏提示建议": [
+          "问题越简单越好。",
+          "连续快问效果最好。",
+          "提前规定不能沉默。",
+          "每轮控制在5题以内。"
+        ],
+        "id": "DG014"
+      }
+    },
+    {
+      "kind": "game",
+      "id": "DG023",
+      "status": "disabled",
+      "decision": "去除",
+      "evaluated_in_version": "1.2.1",
+      "disabled_in_version": "1.2.1",
+      "rubric_version": "party-rubric-4",
+      "previous_ordinal": 12,
+      "scores": {
+        "rules": 3,
+        "start": 1,
+        "feedback": 2,
+        "pace": 1,
+        "distinction": 3
+      },
+      "flags": [
+        "game_live_prompts",
+        "game_slow_round"
+      ],
+      "reason": "要分组、准备题词、计时表演再按猜中数量结算，用户指出单轮过长。",
+      "score": 50,
+      "content": {
+        "游戏名": "你比我猜",
+        "游戏玩法": "一人用动作比划词语，队友限时猜答案。",
+        "详细玩法": [
+          "两人一组。",
+          "一人看题，一人背对题目。",
+          "看题者只能用动作和表情提示，不能说出关键词。",
+          "队友在限时内猜。",
+          "规定时间内猜中越多的一队获胜。"
+        ],
+        "标签": [
+          "表演",
+          "猜测",
+          "搞笑",
+          "破冰",
+          "朋友",
+          "职场",
+          "需要手机",
+          "4人以上"
+        ],
+        "游戏提示建议": [
+          "词语尽量具体。",
+          "禁止谐音和直接说答案。",
+          "每题可跳过一次。",
+          "建议60秒一轮。"
+        ],
+        "id": "DG023"
+      }
+    },
+    {
+      "kind": "game",
+      "id": "DG026",
+      "status": "disabled",
+      "decision": "去除",
+      "evaluated_in_version": "1.2.1",
+      "disabled_in_version": "1.2.1",
+      "rubric_version": "party-rubric-4",
+      "previous_ordinal": 13,
+      "scores": {
+        "rules": 4,
+        "start": 4,
+        "feedback": 0,
+        "pace": 2,
+        "distinction": 3
+      },
+      "flags": [
+        "game_no_loser"
+      ],
+      "reason": "核心玩法是轮流分享印象，挑人受罚只是可选规则，没有客观输家。",
+      "score": 66.25,
+      "content": {
+        "游戏名": "第一印象",
+        "游戏玩法": "随机指定一人，其他玩家说第一次见到TA时的印象。",
+        "详细玩法": [
+          "选出本轮主角。",
+          "其他人轮流说第一次见主角时的真实印象。",
+          "主角最后可以回应哪条最意外。",
+          "不设标准输赢，可让主角选最离谱答案的人受罚。"
+        ],
+        "标签": [
+          "问答",
+          "爆料",
+          "轻松",
+          "朋友",
+          "破冰",
+          "无需道具",
+          "3人以上"
+        ],
+        "游戏提示建议": [
+          "尽量保持善意。",
+          "破冰局只说外在和气质。",
+          "熟人局可更真实。",
+          "避免攻击性评价。"
+        ],
+        "id": "DG026"
+      }
+    },
+    {
+      "kind": "game",
+      "id": "DG049",
+      "status": "disabled",
+      "decision": "去除",
+      "evaluated_in_version": "1.2.1",
+      "disabled_in_version": "1.2.1",
+      "rubric_version": "party-rubric-4",
+      "previous_ordinal": 25,
+      "scores": {
+        "rules": 3,
+        "start": 2,
+        "feedback": 0,
+        "pace": 2,
+        "distinction": 3
+      },
+      "flags": [
+        "game_no_loser"
+      ],
+      "reason": "要准备并随机抽编号牌，受罚编号由国王指定，牌局内没有按表现决出的受罚者。",
+      "score": 50,
+      "content": {
+        "游戏名": "国王游戏",
+        "游戏玩法": "抽到国王的人可指定编号玩家完成任务。",
+        "详细玩法": [
+          "准备与人数相同的编号牌，再加一张国王牌。",
+          "每人随机抽牌并保密。",
+          "国王公开身份。",
+          "国王抽取或选择一个安全任务，并指定某编号执行。",
+          "被指定玩家亮牌执行任务。"
+        ],
+        "标签": [
+          "扑克",
+          "信息差",
+          "表演",
+          "朋友",
+          "成年人",
+          "需要扑克",
+          "4人以上"
+        ],
+        "游戏提示建议": [
+          "任务最好来自预设安全题库。",
+          "不强迫亲密接触。",
+          "国王也不知道编号对应谁更有趣。",
+          "任何玩家可使用跳过权。"
+        ],
+        "id": "DG049"
+      }
+    },
+    {
+      "kind": "game",
+      "id": "DG051",
+      "status": "disabled",
+      "decision": "去除",
+      "evaluated_in_version": "1.2.1",
+      "disabled_in_version": "1.2.1",
+      "rubric_version": "party-rubric-4",
+      "previous_ordinal": 26,
+      "scores": {
+        "rules": 4,
+        "start": 4,
+        "feedback": 4,
+        "pace": 1,
+        "distinction": 2
+      },
+      "flags": [
+        "game_slow_round"
+      ],
+      "reason": "开局后要正常聊天等有人触发禁词，没有固定的单轮截止或无人犯规时的结算。",
+      "score": 77.5,
+      "content": {
+        "游戏名": "不能说你我他",
+        "游戏玩法": "聊天过程中禁止说“你、我、他”，谁先说出口谁输。",
+        "详细玩法": [
+          "开局宣布禁词是“你、我、他”。",
+          "从现在开始所有人正常聊天。",
+          "任何人一旦说出其中一个字就立即被抓。",
+          "被抓后接受惩罚，游戏可继续。"
+        ],
+        "标签": [
+          "语言",
+          "搞笑",
+          "朋友",
+          "破冰",
+          "职场",
+          "无需道具",
+          "3人以上"
+        ],
+        "游戏提示建议": [
+          "适合贯穿整场聚会。",
+          "可只禁其中一个词降低难度。",
+          "大家可以故意诱导别人。",
+          "不要频繁修改禁词。"
+        ],
+        "id": "DG051"
+      }
+    },
+    {
+      "kind": "game",
+      "id": "DG059",
+      "status": "disabled",
+      "decision": "去除",
+      "evaluated_in_version": "1.2.1",
+      "disabled_in_version": "1.2.1",
+      "rubric_version": "party-rubric-4",
+      "previous_ordinal": 30,
+      "scores": {
+        "rules": 3,
+        "start": 1,
+        "feedback": 3,
+        "pace": 1,
+        "distinction": 2
+      },
+      "flags": [
+        "game_live_prompts",
+        "game_slow_round"
+      ],
+      "reason": "主持人还要准备任务，计时上限本身已有 60 秒。",
+      "score": 51.25,
+      "content": {
+        "游戏名": "60秒不NG",
+        "游戏玩法": "玩家在60秒内连续完成多个简单任务，任何一步失误都算失败。",
+        "详细玩法": [
+          "主持人准备一组连续任务。",
+          "例如说三个城市、拍手三次、回答一个问题、做一个动作。",
+          "计时60秒。",
+          "玩家按顺序完成。",
+          "中途任一任务失败则整轮失败。"
+        ],
+        "标签": [
+          "反应",
+          "挑战",
+          "搞笑",
+          "朋友",
+          "破冰",
+          "职场",
+          "需要手机",
+          "2人可玩"
+        ],
+        "游戏提示建议": [
+          "任务每项5到10秒。",
+          "不要包含危险动作。",
+          "一轮最多5项。",
+          "很适合做综合挑战模板。"
+        ],
+        "id": "DG059"
+      }
+    },
+    {
+      "kind": "game",
+      "id": "DG129",
+      "status": "disabled",
+      "decision": "归档待迁移",
+      "evaluated_in_version": "1.2.2",
+      "disabled_in_version": "1.2.2",
+      "rubric_version": "party-rubric-4",
+      "previous_ordinal": 77,
+      "scores": {
+        "rules": 4,
+        "start": 4,
+        "feedback": 3,
+        "pace": 2,
+        "distinction": 1
+      },
+      "flags": [
+        "wrong_pool"
+      ],
+      "suggestedBank": "garden",
+      "reason": "核心是听类别后现场想一个合法词，增加倒数和抢答没有改变逛三园式类别列举。玩家仍需理解规则和想词，作答上限不等于现场节奏。原规则没有写超时如何判负。",
+      "score": 73.75,
+      "content": {
+        "id": "DG129",
+        "游戏名": "倒计时抢词",
+        "游戏玩法": "听到结束信号才允许说词。",
+        "详细玩法": [
+          "主持人给「水果」或「厨房用品」作为类别，然后只倒数 3、2、1。",
+          "数到 1 之前禁答，数完后两秒内说一个类别词。",
+          "提前说或说错类的人输。"
+        ],
+        "标签": [
+          "反应",
+          "破冰",
+          "朋友",
+          "无需道具"
+        ],
+        "游戏提示建议": [
+          "第一轮用示例演示，超时可直接换人。"
+        ]
+      }
+    },
+    {
+      "kind": "game",
+      "id": "DG032",
+      "status": "disabled",
+      "decision": "去除",
+      "evaluated_in_version": "1.2.3",
+      "disabled_in_version": "1.2.3",
+      "rubric_version": "party-rubric-4",
+      "previous_ordinal": 10,
+      "scores": {
+        "rules": 3,
+        "start": 1,
+        "feedback": 1,
+        "pace": 2,
+        "distinction": 1
+      },
+      "flags": [
+        "game_live_prompts",
+        "game_no_loser"
+      ],
+      "reason": "须离开座位并给一条二选一题，玩法与是非问答和快问快答重叠，平局也没有明确输家。",
+      "score": 42.5,
+      "content": {
+        "游戏名": "站队游戏",
+        "游戏玩法": "主持人给出两个选项，所有人通过站到不同方向表达选择。",
+        "详细玩法": [
+          "场地左右分别代表两个选项。",
+          "主持人读题。",
+          "所有人必须马上站队。",
+          "少数派可解释原因或接受小惩罚。",
+          "继续下一题。"
+        ],
+        "标签": [
+          "选择",
+          "投票",
+          "破冰",
+          "朋友",
+          "职场",
+          "成年人",
+          "3人以上"
+        ],
+        "游戏提示建议": [
+          "题目要短。",
+          "场地小可改为举左手/右手。",
+          "不要连续惩罚少数派。",
+          "适合快速热场。"
+        ],
+        "id": "DG032"
+      }
+    },
+    {
+      "kind": "question",
+      "id": "Q062",
+      "status": "disabled",
+      "decision": "去除",
+      "evaluated_in_version": "1.2.3",
+      "disabled_in_version": "1.2.6",
+      "rubric_version": "party-rubric-5",
+      "previous_ordinal": 59,
+      "scores": {
+        "oral": 3,
+        "tension": 3,
+        "comfort": 2,
+        "binary": 2
+      },
+      "flags": [],
+      "reason": "人工复核确认不采用。模型意见：知道多少感情史不可见，答是也很容易引出桌上指认与追问。",
+      "score": 63.75,
+      "content": {
+        "id": "Q062",
+        "question": "你觉得现场有人比你更了解你的感情史吗？",
+        "scene": "酒局",
+        "spice_level": 2,
+        "abstraction_level": 0,
+        "player_count": "3人以上",
+        "values_question": false,
+        "answer_type": "YES_NO",
+        "option_a": "是",
+        "option_b": "否",
+        "option_c": "",
+        "option_d": "",
+        "correct_option": "",
+        "explanation": ""
+      }
+    },
+    {
+      "kind": "question",
+      "id": "Q067",
+      "status": "disabled",
+      "decision": "去除",
+      "evaluated_in_version": "1.2.3",
+      "disabled_in_version": "1.2.6",
+      "rubric_version": "party-rubric-5",
+      "previous_ordinal": 64,
+      "scores": {
+        "oral": 3,
+        "tension": 2,
+        "comfort": 4,
+        "binary": 2
+      },
+      "flags": [],
+      "reason": "人工复核确认不采用。模型意见：吃醋可轻松自认，但自己的外表给人什么感觉很难衡量。",
+      "score": 68.75,
+      "content": {
+        "id": "Q067",
+        "question": "你觉得自己比外表看起来更容易吃醋吗？",
+        "scene": "酒局",
+        "spice_level": 1,
+        "abstraction_level": 0,
+        "player_count": "3人以上",
+        "values_question": false,
+        "answer_type": "YES_NO",
+        "option_a": "是",
+        "option_b": "否",
+        "option_c": "",
+        "option_d": "",
+        "correct_option": "",
+        "explanation": ""
+      }
+    },
+    {
+      "kind": "question",
+      "id": "Q369",
+      "status": "disabled",
+      "decision": "去除",
+      "evaluated_in_version": "1.2.3",
+      "disabled_in_version": "1.2.6",
+      "rubric_version": "party-rubric-5",
+      "previous_ordinal": 96,
+      "scores": {
+        "oral": 3,
+        "tension": 2,
+        "comfort": 4,
+        "binary": 2
+      },
+      "flags": [],
+      "reason": "人工复核确认不采用。模型意见：一根根挑香菜清楚，但怕麻烦反而多一道工，动机让人困惑。",
+      "score": 68.75,
+      "content": {
+        "question": "你有没有因为怕麻烦把菜里的香菜一根根挑走？",
+        "scene": "酒局",
+        "spice_level": 1,
+        "abstraction_level": 0,
+        "player_count": "3人以上",
+        "values_question": false,
+        "answer_type": "YES_NO",
+        "option_a": "是",
+        "option_b": "否",
+        "option_c": "",
+        "option_d": "",
+        "correct_option": "",
+        "explanation": "",
+        "id": "Q369"
+      }
+    },
+    {
+      "kind": "question",
+      "id": "Q392",
+      "status": "disabled",
+      "decision": "去除",
+      "evaluated_in_version": "1.2.3",
+      "disabled_in_version": "1.2.6",
+      "rubric_version": "party-rubric-5",
+      "previous_ordinal": 119,
+      "scores": {
+        "oral": 3,
+        "tension": 2,
+        "comfort": 4,
+        "binary": 2
+      },
+      "flags": [],
+      "reason": "人工复核确认不采用。模型意见：读懂朋友有温度，心情很差怎样核实以及缺一处停顿影响直答。",
+      "score": 68.75,
+      "content": {
+        "question": "你有没有朋友不说你也知道他今天心情很差？",
+        "scene": "酒局",
+        "spice_level": 1,
+        "abstraction_level": 0,
+        "player_count": "3人以上",
+        "values_question": false,
+        "answer_type": "YES_NO",
+        "option_a": "是",
+        "option_b": "否",
+        "option_c": "",
+        "option_d": "",
+        "correct_option": "",
+        "explanation": "",
+        "id": "Q392"
+      }
+    },
+    {
+      "kind": "question",
+      "id": "Q407",
+      "status": "disabled",
+      "decision": "去除",
+      "evaluated_in_version": "1.2.3",
+      "disabled_in_version": "1.2.6",
+      "rubric_version": "party-rubric-5",
+      "previous_ordinal": 134,
+      "scores": {
+        "oral": 3,
+        "tension": 2,
+        "comfort": 4,
+        "binary": 2
+      },
+      "flags": [],
+      "reason": "人工复核确认不采用。模型意见：想下班和有人多占一分钟容易共感，但说话者和场景太省略，问法像听没听过。",
+      "score": 68.75,
+      "content": {
+        "question": "你有没有想下班时正好听到有人说“再占一分钟”？",
+        "scene": "酒局",
+        "spice_level": 1,
+        "abstraction_level": 0,
+        "player_count": "3人以上",
+        "values_question": false,
+        "answer_type": "YES_NO",
+        "option_a": "是",
+        "option_b": "否",
+        "option_c": "",
+        "option_d": "",
+        "correct_option": "",
+        "explanation": "",
+        "id": "Q407"
+      }
+    },
+    {
+      "kind": "question",
+      "id": "Q444",
+      "status": "disabled",
+      "decision": "去除",
+      "evaluated_in_version": "1.2.3",
+      "disabled_in_version": "1.2.6",
+      "rubric_version": "party-rubric-5",
+      "previous_ordinal": 171,
+      "scores": {
+        "oral": 3,
+        "tension": 2,
+        "comfort": 4,
+        "binary": 2
+      },
+      "flags": [],
+      "reason": "人工复核确认不采用。模型意见：行为传承温和，但“像家人教你那样”要先确定同在哪些细节。",
+      "score": 68.75,
+      "content": {
+        "question": "你有没有像家人教你那样教别人收拾过东西？",
+        "scene": "酒局",
+        "spice_level": 1,
+        "abstraction_level": 0,
+        "player_count": "3人以上",
+        "values_question": false,
+        "answer_type": "YES_NO",
+        "option_a": "是",
+        "option_b": "否",
+        "option_c": "",
+        "option_d": "",
+        "correct_option": "",
+        "explanation": "",
+        "id": "Q444"
+      }
+    },
+    {
+      "kind": "question",
+      "id": "Q467",
+      "status": "disabled",
+      "decision": "去除",
+      "evaluated_in_version": "1.2.3",
+      "disabled_in_version": "1.2.6",
+      "rubric_version": "party-rubric-5",
+      "previous_ordinal": 194,
+      "scores": {
+        "oral": 3,
+        "tension": 2,
+        "comfort": 4,
+        "binary": 2
+      },
+      "flags": [],
+      "reason": "人工复核确认不采用。模型意见：怀旧式自评好分享，东西和有趣都太泛，较难干脆表态。",
+      "score": 68.75,
+      "content": {
+        "question": "你有没有看自己以前做的东西反而觉得比现在有趣？",
+        "scene": "酒局",
+        "spice_level": 1,
+        "abstraction_level": 0,
+        "player_count": "3人以上",
+        "values_question": false,
+        "answer_type": "YES_NO",
+        "option_a": "是",
+        "option_b": "否",
+        "option_c": "",
+        "option_d": "",
+        "correct_option": "",
+        "explanation": "",
+        "id": "Q467"
+      }
+    },
+    {
+      "kind": "question",
+      "id": "Q469",
+      "status": "disabled",
+      "decision": "去除",
+      "evaluated_in_version": "1.2.3",
+      "disabled_in_version": "1.2.6",
+      "rubric_version": "party-rubric-5",
+      "previous_ordinal": 196,
+      "scores": {
+        "oral": 3,
+        "tension": 2,
+        "comfort": 4,
+        "binary": 2
+      },
+      "flags": [],
+      "reason": "人工复核确认不采用。模型意见：无意练会有反转，但练习是否有意、掌握到哪一级都需定义。",
+      "score": 68.75,
+      "content": {
+        "question": "你有没有无意中练会了一个当初觉得很难的动作？",
+        "scene": "酒局",
+        "spice_level": 1,
+        "abstraction_level": 0,
+        "player_count": "3人以上",
+        "values_question": false,
+        "answer_type": "YES_NO",
+        "option_a": "是",
+        "option_b": "否",
+        "option_c": "",
+        "option_d": "",
+        "correct_option": "",
+        "explanation": "",
+        "id": "Q469"
+      }
+    },
+    {
+      "kind": "question",
+      "id": "Q522",
+      "status": "disabled",
+      "decision": "去除",
+      "evaluated_in_version": "1.2.3",
+      "disabled_in_version": "1.2.6",
+      "rubric_version": "party-rubric-5",
+      "previous_ordinal": 249,
+      "scores": {
+        "oral": 3,
+        "tension": 2,
+        "comfort": 4,
+        "binary": 2
+      },
+      "flags": [],
+      "reason": "人工复核确认不采用。模型意见：拿到自己的袋子不算拿错，“让路”如何导致误拿也难读。",
+      "score": 68.75,
+      "content": {
+        "question": "你有没有为让路给人拿错过自己的外卖袋？",
+        "scene": "酒局",
+        "spice_level": 1,
+        "abstraction_level": 0,
+        "player_count": "3人以上",
+        "values_question": false,
+        "answer_type": "YES_NO",
+        "option_a": "是",
+        "option_b": "否",
+        "option_c": "",
+        "option_d": "",
+        "correct_option": "",
+        "explanation": "",
+        "id": "Q522"
+      }
+    },
+    {
+      "kind": "question",
+      "id": "Q532",
+      "status": "disabled",
+      "decision": "去除",
+      "evaluated_in_version": "1.2.3",
+      "disabled_in_version": "1.2.6",
+      "rubric_version": "party-rubric-5",
+      "previous_ordinal": 259,
+      "scores": {
+        "oral": 3,
+        "tension": 2,
+        "comfort": 4,
+        "binary": 2
+      },
+      "flags": [],
+      "reason": "人工复核确认不采用。模型意见：情绪与效率好聊，但快了须比较日常速度，难直接判定。",
+      "score": 68.75,
+      "content": {
+        "question": "你有没有发现心情好时连做家务都快了？",
+        "scene": "酒局",
+        "spice_level": 1,
+        "abstraction_level": 0,
+        "player_count": "3人以上",
+        "values_question": false,
+        "answer_type": "YES_NO",
+        "option_a": "是",
+        "option_b": "否",
+        "option_c": "",
+        "option_d": "",
+        "correct_option": "",
+        "explanation": "",
+        "id": "Q532"
+      }
+    },
+    {
+      "kind": "question",
+      "id": "Q555",
+      "status": "disabled",
+      "decision": "去除",
+      "evaluated_in_version": "1.2.3",
+      "disabled_in_version": "1.2.6",
+      "rubric_version": "party-rubric-5",
+      "previous_ordinal": 282,
+      "scores": {
+        "oral": 2,
+        "tension": 2,
+        "comfort": 4,
+        "binary": 2
+      },
+      "flags": [],
+      "reason": "人工复核确认不采用。模型意见：开头重复，闻到味道如何把无关回忆连起来还得解释。",
+      "score": 62.5,
+      "content": {
+        "question": "你有没有有过两个本来没关联的回忆因为味道突然连起来？",
+        "scene": "酒局",
+        "spice_level": 1,
+        "abstraction_level": 0,
+        "player_count": "3人以上",
+        "values_question": false,
+        "answer_type": "YES_NO",
+        "option_a": "是",
+        "option_b": "否",
+        "option_c": "",
+        "option_d": "",
+        "correct_option": "",
+        "explanation": "",
+        "id": "Q555"
+      }
+    },
+    {
+      "kind": "question",
+      "id": "Q574",
+      "status": "disabled",
+      "decision": "去除",
+      "evaluated_in_version": "1.2.3",
+      "disabled_in_version": "1.2.6",
+      "rubric_version": "party-rubric-5",
+      "previous_ordinal": 301,
+      "scores": {
+        "oral": 3,
+        "tension": 2,
+        "comfort": 4,
+        "binary": 2
+      },
+      "flags": [],
+      "reason": "人工复核确认不采用。模型意见：偏爱小场景可聊，但感动更久无法直接衡量，句子也稍拗口。",
+      "score": 68.75,
+      "content": {
+        "question": "你有没有被电影里很小的一幕感动到比结局还久？",
+        "scene": "酒局",
+        "spice_level": 1,
+        "abstraction_level": 0,
+        "player_count": "3人以上",
+        "values_question": false,
+        "answer_type": "YES_NO",
+        "option_a": "是",
+        "option_b": "否",
+        "option_c": "",
+        "option_d": "",
+        "correct_option": "",
+        "explanation": "",
+        "id": "Q574"
+      }
+    },
+    {
+      "kind": "question",
+      "id": "Q587",
+      "status": "disabled",
+      "decision": "去除",
+      "evaluated_in_version": "1.2.3",
+      "disabled_in_version": "1.2.6",
+      "rubric_version": "party-rubric-5",
+      "previous_ordinal": 314,
+      "scores": {
+        "oral": 3,
+        "tension": 2,
+        "comfort": 4,
+        "binary": 2
+      },
+      "flags": [],
+      "reason": "人工复核确认不采用。模型意见：“喜欢的小动物”是什么指代不清，误认成宠物或认成特定邻居宠物读法不同。",
+      "score": 68.75,
+      "content": {
+        "question": "你有没有把喜欢的小动物误认成了别人的宠物？",
+        "scene": "酒局",
+        "spice_level": 1,
+        "abstraction_level": 0,
+        "player_count": "3人以上",
+        "values_question": false,
+        "answer_type": "YES_NO",
+        "option_a": "是",
+        "option_b": "否",
+        "option_c": "",
+        "option_d": "",
+        "correct_option": "",
+        "explanation": "",
+        "id": "Q587"
+      }
+    },
+    {
+      "kind": "question",
+      "id": "Q609",
+      "status": "disabled",
+      "decision": "去除",
+      "evaluated_in_version": "1.2.3",
+      "disabled_in_version": "1.2.6",
+      "rubric_version": "party-rubric-5",
+      "previous_ordinal": 336,
+      "scores": {
+        "oral": 3,
+        "tension": 2,
+        "comfort": 4,
+        "binary": 2
+      },
+      "flags": [],
+      "reason": "人工复核确认不采用。模型意见：换位思考大多获得认可，“先替对方想过”难核对具体一步。",
+      "score": 68.75,
+      "content": {
+        "question": "你有没有在意见不同时先替对方想过为什么会那样选？",
+        "scene": "酒局",
+        "spice_level": 2,
+        "abstraction_level": 0,
+        "player_count": "3人以上",
+        "values_question": false,
+        "answer_type": "YES_NO",
+        "option_a": "是",
+        "option_b": "否",
+        "option_c": "",
+        "option_d": "",
+        "correct_option": "",
+        "explanation": "",
+        "id": "Q609"
+      }
+    },
+    {
+      "kind": "question",
+      "id": "Q632",
+      "status": "disabled",
+      "decision": "去除",
+      "evaluated_in_version": "1.2.3",
+      "disabled_in_version": "1.2.6",
+      "rubric_version": "party-rubric-5",
+      "previous_ordinal": 359,
+      "scores": {
+        "oral": 3,
+        "tension": 2,
+        "comfort": 4,
+        "binary": 2
+      },
+      "flags": [],
+      "reason": "人工复核确认不采用。模型意见：离开才意识到对桌子有感情带反转，出门或离家多久及感情程度都模糊。",
+      "score": 68.75,
+      "content": {
+        "question": "你有没有出门以后才发现自己对家里那张桌子有感情？",
+        "scene": "酒局",
+        "spice_level": 1,
+        "abstraction_level": 0,
+        "player_count": "3人以上",
+        "values_question": false,
+        "answer_type": "YES_NO",
+        "option_a": "是",
+        "option_b": "否",
+        "option_c": "",
+        "option_d": "",
+        "correct_option": "",
+        "explanation": "",
+        "id": "Q632"
+      }
+    },
+    {
+      "kind": "question",
+      "id": "Q644",
+      "status": "disabled",
+      "decision": "去除",
+      "evaluated_in_version": "1.2.3",
+      "disabled_in_version": "1.2.6",
+      "rubric_version": "party-rubric-5",
+      "previous_ordinal": 371,
+      "scores": {
+        "oral": 3,
+        "tension": 2,
+        "comfort": 4,
+        "binary": 2
+      },
+      "flags": [],
+      "reason": "人工复核确认不采用。模型意见：惊喜细节太开放，别人预期和实际有无惊喜读法不同。",
+      "score": 68.75,
+      "content": {
+        "question": "你有没有故意安排了一个别人会惊喜的小细节？",
+        "scene": "酒局",
+        "spice_level": 1,
+        "abstraction_level": 0,
+        "player_count": "3人以上",
+        "values_question": false,
+        "answer_type": "YES_NO",
+        "option_a": "是",
+        "option_b": "否",
+        "option_c": "",
+        "option_d": "",
+        "correct_option": "",
+        "explanation": "",
+        "id": "Q644"
+      }
+    },
+    {
+      "kind": "question",
+      "id": "Q664",
+      "status": "disabled",
+      "decision": "去除",
+      "evaluated_in_version": "1.2.3",
+      "disabled_in_version": "1.2.6",
+      "rubric_version": "party-rubric-5",
+      "previous_ordinal": 391,
+      "scores": {
+        "oral": 3,
+        "tension": 2,
+        "comfort": 4,
+        "binary": 2
+      },
+      "flags": [],
+      "reason": "人工复核确认不采用。模型意见：取件又忘待寄包裹的路径有反差，钥匙和两类快递让条件互相抢焦点。",
+      "score": 68.75,
+      "content": {
+        "question": "你有没有下楼取件带上钥匙却把要寄的包裹忘在门口？",
+        "scene": "酒局",
+        "spice_level": 1,
+        "abstraction_level": 0,
+        "player_count": "3人以上",
+        "values_question": false,
+        "answer_type": "YES_NO",
+        "option_a": "是",
+        "option_b": "否",
+        "option_c": "",
+        "option_d": "",
+        "correct_option": "",
+        "explanation": "",
+        "id": "Q664"
+      }
+    },
+    {
+      "kind": "question",
+      "id": "Q667",
+      "status": "disabled",
+      "decision": "去除",
+      "evaluated_in_version": "1.2.3",
+      "disabled_in_version": "1.2.6",
+      "rubric_version": "party-rubric-5",
+      "previous_ordinal": 394,
+      "scores": {
+        "oral": 3,
+        "tension": 2,
+        "comfort": 4,
+        "binary": 2
+      },
+      "flags": [],
+      "reason": "人工复核确认不采用。模型意见：两次停车或驻足的具体行为未定，为同一束光还是同类景色也不明。",
+      "score": 68.75,
+      "content": {
+        "question": "你有没有为了一束光在同一个地方停过两次？",
+        "scene": "酒局",
+        "spice_level": 1,
+        "abstraction_level": 0,
+        "player_count": "3人以上",
+        "values_question": false,
+        "answer_type": "YES_NO",
+        "option_a": "是",
+        "option_b": "否",
+        "option_c": "",
+        "option_d": "",
+        "correct_option": "",
+        "explanation": "",
+        "id": "Q667"
+      }
+    },
+    {
+      "kind": "question",
+      "id": "Q671",
+      "status": "disabled",
+      "decision": "去除",
+      "evaluated_in_version": "1.2.3",
+      "disabled_in_version": "1.2.6",
+      "rubric_version": "party-rubric-5",
+      "previous_ordinal": 398,
+      "scores": {
+        "oral": 3,
+        "tension": 2,
+        "comfort": 4,
+        "binary": 2
+      },
+      "flags": [],
+      "reason": "人工复核确认不采用。模型意见：已经开成门才发现钥匙拿错在常见情况下说不通，通常会先插错发现。",
+      "score": 68.75,
+      "content": {
+        "question": "你有没有开门后才发现手里拿的是公司的钥匙？",
+        "scene": "酒局",
+        "spice_level": 1,
+        "abstraction_level": 0,
+        "player_count": "3人以上",
+        "values_question": false,
+        "answer_type": "YES_NO",
+        "option_a": "是",
+        "option_b": "否",
+        "option_c": "",
+        "option_d": "",
+        "correct_option": "",
+        "explanation": "",
+        "id": "Q671"
+      }
+    },
+    {
+      "kind": "game",
+      "id": "DG009",
+      "status": "disabled",
+      "decision": "去除",
+      "evaluated_in_version": "1.2.3",
+      "disabled_in_version": "1.2.6",
+      "rubric_version": "party-rubric-5",
+      "previous_ordinal": 6,
+      "scores": {
+        "rules": 3,
+        "start": 2,
+        "feedback": 3,
+        "pace": 1,
+        "distinction": 3
+      },
+      "flags": [
+        "game_slow_round"
+      ],
+      "reason": "人工复核确认不采用。模型意见：原位，自选互不重复的城市，卡有一组北京传上海的示范。各自记城名后依口令指定，喊不存在的城市或接慢者输；背名字和首错时间无上限，常超过45秒。",
+      "score": 60,
+      "content": {
+        "游戏名": "开火车",
+        "游戏玩法": "每个人代表一个城市，用固定口令不断点名下一座城市。",
+        "详细玩法": [
+          "每人先选一个不同城市。",
+          "大家记住每个人代表的城市。",
+          "起始玩家说“北京的火车就要开”。",
+          "大家问“往哪开”。",
+          "起始玩家点另一城市，例如上海。",
+          "上海玩家必须立刻继续同样口令。",
+          "接慢、叫错或叫到不存在城市的人输。"
+        ],
+        "标签": [
+          "反应",
+          "记忆",
+          "破冰",
+          "朋友",
+          "职场",
+          "无需道具",
+          "6人以上"
+        ],
+        "游戏提示建议": [
+          "每人先重复一次自己的城市。",
+          "城市不要重复。",
+          "建议2秒内接上。",
+          "也可把城市换成水果或明星。"
+        ],
+        "id": "DG009"
+      }
+    },
+    {
+      "kind": "game",
+      "id": "DG011",
+      "status": "disabled",
+      "decision": "去除",
+      "evaluated_in_version": "1.2.3",
+      "disabled_in_version": "1.2.6",
+      "rubric_version": "party-rubric-5",
+      "previous_ordinal": 7,
+      "scores": {
+        "rules": 3,
+        "start": 1,
+        "feedback": 3,
+        "pace": 3,
+        "distinction": 3
+      },
+      "flags": [
+        "game_live_prompts"
+      ],
+      "reason": "人工复核确认不采用。模型意见：原位，卡有1道完整投票题。3秒后同时指人，票最多输，平票猜拳约15–25秒；第二轮要继续找题，题干示例也有私人关系议题。",
+      "score": 65,
+      "content": {
+        "游戏名": "谁最有可能",
+        "游戏玩法": "读出一个问题，所有人同时指出最符合描述的玩家。",
+        "详细玩法": [
+          "主持人读题，例如“谁最可能喝醉后给前任打电话”。",
+          "所有人先不要指。",
+          "倒数3、2、1。",
+          "所有人同时指向一名玩家。",
+          "统计票数。",
+          "得票最多的人输或接受惩罚。",
+          "平票可猜拳决定。"
+        ],
+        "标签": [
+          "投票",
+          "爆料",
+          "破冰",
+          "朋友",
+          "成年人",
+          "职场",
+          "无需道具",
+          "3人以上"
+        ],
+        "游戏提示建议": [
+          "一定同时指，防止跟票。",
+          "不同场景使用不同题库。",
+          "破冰局避开隐私。",
+          "成年人局可逐渐提升尺度。"
+        ],
+        "id": "DG011"
+      }
+    },
+    {
+      "kind": "game",
+      "id": "DG020",
+      "status": "disabled",
+      "decision": "去除",
+      "evaluated_in_version": "1.2.3",
+      "disabled_in_version": "1.2.6",
+      "rubric_version": "party-rubric-5",
+      "previous_ordinal": 9,
+      "scores": {
+        "rules": 2,
+        "start": 1,
+        "feedback": 1,
+        "pace": 2,
+        "distinction": 4
+      },
+      "flags": [
+        "game_live_prompts",
+        "game_no_loser",
+        "host_judgment"
+      ],
+      "reason": "人工复核确认不采用。模型意见：原位可哼，0道完整歌曲题，需先找歌；哼到猜出则抢答者加分、无受罚者，没猜中时在罚表演者与换歌中任选，同声抢中未处理；准备加30秒作答常约35–45秒。",
+      "score": 47.5,
+      "content": {
+        "游戏名": "哼歌猜歌",
+        "游戏玩法": "玩家只能哼旋律，其他人抢答歌名。",
+        "详细玩法": [
+          "一名玩家抽到歌曲。",
+          "只能哼旋律，不能唱歌词或说歌手名。",
+          "其他人抢答歌名。",
+          "限时内猜中则猜中者得分，未猜中表演者受罚或换歌。"
+        ],
+        "标签": [
+          "音乐",
+          "表演",
+          "猜测",
+          "搞笑",
+          "破冰",
+          "朋友",
+          "职场",
+          "3人以上"
+        ],
+        "游戏提示建议": [
+          "尽量选大家都听过的歌。",
+          "禁止用歌词提示。",
+          "每首限时30秒。",
+          "可两队对抗。"
+        ],
+        "id": "DG020"
+      }
+    },
+    {
+      "kind": "game",
+      "id": "DG037",
+      "status": "disabled",
+      "decision": "去除",
+      "evaluated_in_version": "1.2.3",
+      "disabled_in_version": "1.2.6",
+      "rubric_version": "party-rubric-5",
+      "previous_ordinal": 14,
+      "scores": {
+        "rules": 3,
+        "start": 0,
+        "feedback": 3,
+        "pace": 1,
+        "distinction": 4
+      },
+      "flags": [
+        "game_requires_moving",
+        "game_slow_round"
+      ],
+      "reason": "人工复核确认不采用。模型意见：须离座、在赢家身后站队及寻找对手，0道题。每场猜拳败者入队，常见同手重猜，但奇数入轮未写；6人起的大组第一场约10秒，合并至全场一队常逾45秒。",
+      "score": 53.75,
+      "content": {
+        "游戏名": "石头剪刀布接龙",
+        "游戏玩法": "两两猜拳，输的人加入赢家队伍，直到全场只剩一个阵营。",
+        "详细玩法": [
+          "所有人随机两两猜拳。",
+          "输家站到赢家身后成为支持者。",
+          "赢家继续寻找另一名赢家猜拳。",
+          "身后的队友负责加油。",
+          "最终最后一个赢家带领全场获胜。"
+        ],
+        "标签": [
+          "竞技",
+          "破冰",
+          "搞笑",
+          "朋友",
+          "职场",
+          "无需道具",
+          "6人以上"
+        ],
+        "游戏提示建议": [
+          "场地要有活动空间。",
+          "不要推搡。",
+          "很适合大团建。",
+          "人数越多越有气氛。"
+        ],
+        "id": "DG037"
+      }
+    },
+    {
+      "kind": "game",
+      "id": "DG047",
+      "status": "disabled",
+      "decision": "去除",
+      "evaluated_in_version": "1.2.3",
+      "disabled_in_version": "1.2.6",
+      "rubric_version": "party-rubric-5",
+      "previous_ordinal": 20,
+      "scores": {
+        "rules": 1,
+        "start": 0,
+        "feedback": 1,
+        "pace": 1,
+        "distinction": 1
+      },
+      "flags": [
+        "host_judgment",
+        "game_live_prompts",
+        "game_no_loser"
+      ],
+      "reason": "人工复核确认不采用。模型意见：原位摇骰可做，任务是否离座取决临场设定。卡无任何1–6点可演任务；出点只触发表演，完成后传人，无失败、平局判法。准备全套任务加执行约30–45秒或更久。",
+      "score": 20,
+      "content": {
+        "游戏名": "骰子动作挑战",
+        "游戏玩法": "骰子每个点数对应一个动作或表演任务。",
+        "详细玩法": [
+          "提前设置1到6对应任务。",
+          "轮到玩家时摇骰。",
+          "按点数执行对应动作。",
+          "完成后传给下一人。"
+        ],
+        "标签": [
+          "骰子",
+          "表演",
+          "搞笑",
+          "破冰",
+          "朋友",
+          "职场",
+          "需要骰子",
+          "2人可玩"
+        ],
+        "游戏提示建议": [
+          "动作控制在30秒以内。",
+          "不要设置危险动作。",
+          "职场局以搞笑表演为主。",
+          "任务可每局重新配置。"
+        ],
+        "id": "DG047"
+      }
+    },
+    {
+      "kind": "game",
+      "id": "DG054",
+      "status": "disabled",
+      "decision": "去除",
+      "evaluated_in_version": "1.2.3",
+      "disabled_in_version": "1.2.6",
+      "rubric_version": "party-rubric-5",
+      "previous_ordinal": 22,
+      "scores": {
+        "rules": 2,
+        "start": 1,
+        "feedback": 2,
+        "pace": 3,
+        "distinction": 2
+      },
+      "flags": [
+        "game_live_prompts",
+        "host_judgment"
+      ],
+      "reason": "人工复核确认不采用。模型意见：原位，0条完整绕口令。抽到临场补的句子后看5秒、快念2–3遍，念错或中断者输；速度和允许错几处不清，首轮约20–30秒且只在犯错时有罚。",
+      "score": 50,
+      "content": {
+        "游戏名": "绕口令挑战",
+        "游戏玩法": "随机抽绕口令，规定时间内连续说完整且少出错。",
+        "详细玩法": [
+          "主持人准备多条绕口令。",
+          "玩家随机抽一条。",
+          "先看5秒。",
+          "然后连续快速说2到3遍。",
+          "明显说错或中断的人输。"
+        ],
+        "标签": [
+          "语言",
+          "反应",
+          "搞笑",
+          "破冰",
+          "朋友",
+          "职场",
+          "需要手机",
+          "2人可玩"
+        ],
+        "游戏提示建议": [
+          "绕口令长度不要太长。",
+          "控制在20秒内。",
+          "普通话不标准不应作为惩罚依据，主要看是否完成。",
+          "可以分简单和困难等级。"
+        ],
+        "id": "DG054"
+      }
+    },
+    {
+      "kind": "game",
+      "id": "DG056",
+      "status": "disabled",
+      "decision": "去除",
+      "evaluated_in_version": "1.2.3",
+      "disabled_in_version": "1.2.6",
+      "rubric_version": "party-rubric-5",
+      "previous_ordinal": 23,
+      "scores": {
+        "rules": 2,
+        "start": 4,
+        "feedback": 1,
+        "pace": 2,
+        "distinction": 3
+      },
+      "flags": [
+        "host_judgment",
+        "game_no_loser",
+        "game_slow_round"
+      ],
+      "reason": "人工复核确认不采用。模型意见：原位，0题。其他人出问句，刻意诱导是核心对抗；回答者改说“对”可无限避开，全程不用“是”如何结算未写。犯禁即输，唯一建议计时为60秒，总计常逾45秒。",
+      "score": 58.75,
+      "content": {
+        "游戏名": "不能说是",
+        "游戏玩法": "玩家回答问题时不能说“是”，被诱导说出就输。",
+        "详细玩法": [
+          "选一名回答者。",
+          "其他人轮流提问，尽量诱导他说“是”。",
+          "回答者可以用“对”“没错”等替代。",
+          "一旦说出“是”立即输。"
+        ],
+        "标签": [
+          "语言",
+          "反应",
+          "搞笑",
+          "破冰",
+          "朋友",
+          "职场",
+          "无需道具",
+          "2人可玩"
+        ],
+        "游戏提示建议": [
+          "问题要连续快速。",
+          "可限制1分钟。",
+          "不要同时禁太多词。",
+          "非常适合新手。"
+        ],
+        "id": "DG056"
+      }
+    },
+    {
+      "kind": "game",
+      "id": "DG061",
+      "status": "disabled",
+      "decision": "去除",
+      "evaluated_in_version": "1.2.3",
+      "disabled_in_version": "1.2.6",
+      "rubric_version": "party-rubric-5",
+      "previous_ordinal": 24,
+      "scores": {
+        "rules": 2,
+        "start": 1,
+        "feedback": 1,
+        "pace": 3,
+        "distinction": 3
+      },
+      "flags": [
+        "game_live_prompts",
+        "game_no_loser",
+        "host_judgment"
+      ],
+      "reason": "人工复核确认不采用。模型意见：原位，0道完整问题，需纸笔或手机。主角先写下临场给的偏好答案，其余人猜，揭晓猜中者仅加分，无输家和平局处理；单问约20–30秒。核心是猜别人偏好，不是自己偏好投票。",
+      "score": 48.75,
+      "content": {
+        "游戏名": "谁更了解谁",
+        "游戏玩法": "一人先写下自己的答案，其他人猜他会怎么选。",
+        "详细玩法": [
+          "选一名主角。",
+          "主持人提出一个偏好问题。",
+          "主角先偷偷写答案。",
+          "其他人分别猜主角会选什么。",
+          "主角公布答案，猜中的人得分。"
+        ],
+        "标签": [
+          "默契",
+          "问答",
+          "朋友",
+          "成年人",
+          "职场",
+          "需要手机",
+          "3人以上"
+        ],
+        "游戏提示建议": [
+          "题目围绕偏好最合适。",
+          "不要问隐私事实。",
+          "可轮流当主角。",
+          "适合朋友和同事熟人局。"
+        ],
+        "id": "DG061"
+      }
+    },
+    {
+      "kind": "game",
+      "id": "DG068",
+      "status": "disabled",
+      "decision": "去除",
+      "evaluated_in_version": "1.2.3",
+      "disabled_in_version": "1.2.6",
+      "rubric_version": "party-rubric-5",
+      "previous_ordinal": 25,
+      "scores": {
+        "rules": 2,
+        "start": 1,
+        "feedback": 1,
+        "pace": 2,
+        "distinction": 4
+      },
+      "flags": [
+        "game_live_prompts",
+        "game_no_loser",
+        "host_judgment"
+      ],
+      "reason": "人工复核确认不采用。模型意见：可坐姿模仿，0个可抽对象；选来词条后准备用去10秒，再限时演猜，约35–45秒。猜中只过关，没猜中也仅称“可”罚，未锁定输家及多人同答。",
+      "score": 47.5,
+      "content": {
+        "游戏名": "模仿挑战",
+        "游戏玩法": "玩家抽取人物或行为，用动作和语气模仿，其他人猜。",
+        "详细玩法": [
+          "玩家随机抽取模仿对象。",
+          "有10秒准备。",
+          "用动作、表情、语气进行模仿。",
+          "其他人限时猜。",
+          "猜中则过关，没猜中可接受轻惩罚。"
+        ],
+        "标签": [
+          "表演",
+          "搞笑",
+          "朋友",
+          "破冰",
+          "职场",
+          "需要手机",
+          "3人以上"
+        ],
+        "游戏提示建议": [
+          "优先模仿公众人物、职业或典型动作。",
+          "不要恶意模仿现场玩家缺陷。",
+          "每轮30秒。",
+          "可两队对抗。"
+        ],
+        "id": "DG068"
+      }
+    },
+    {
+      "kind": "game",
+      "id": "DG074",
+      "status": "disabled",
+      "decision": "去除",
+      "evaluated_in_version": "1.2.3",
+      "disabled_in_version": "1.2.6",
+      "rubric_version": "party-rubric-5",
+      "previous_ordinal": 28,
+      "scores": {
+        "rules": 2,
+        "start": 4,
+        "feedback": 1,
+        "pace": 3,
+        "distinction": 3
+      },
+      "flags": [
+        "host_judgment",
+        "game_no_loser"
+      ],
+      "reason": "人工复核确认不采用。模型意见：原位，0题。搭档在第三或第四拍择一试三次，至少两次同步才过；谁给拍、何为同拍的边界和失败时谁受罚未写，约15–25秒。",
+      "score": 63.75,
+      "content": {
+        "id": "DG074",
+        "游戏名": "同拍接住",
+        "游戏玩法": "两人隔空拍手，抢同一拍。",
+        "详细玩法": [
+          "面对面，各自把手放桌边。",
+          "数两拍之后可以在第三拍或第四拍拍一下，两人同时拍才得一分。",
+          "三轮中至少同步两次就过关。"
+        ],
+        "标签": [
+          "默契",
+          "破冰",
+          "朋友",
+          "无需道具"
+        ],
+        "游戏提示建议": [
+          "第一轮用示例演示，超时可直接换人。"
+        ]
+      }
+    },
+    {
+      "kind": "game",
+      "id": "DG075",
+      "status": "disabled",
+      "decision": "去除",
+      "evaluated_in_version": "1.2.3",
+      "disabled_in_version": "1.2.6",
+      "rubric_version": "party-rubric-5",
+      "previous_ordinal": 29,
+      "scores": {
+        "rules": 4,
+        "start": 4,
+        "feedback": 4,
+        "pace": 1,
+        "distinction": 3
+      },
+      "flags": [
+        "game_slow_round"
+      ],
+      "reason": "人工复核确认不采用。模型意见：原位无题，每人2秒内举下一手指数，5转回1。先比错或超时者明确出局；人人举对可多圈，超过45秒未必有输家。",
+      "score": 81.25,
+      "content": {
+        "id": "DG075",
+        "游戏名": "指尖加一",
+        "游戏玩法": "手指数每次必须比上一位多一根，逢五归一。",
+        "详细玩法": [
+          "首位举一根手指，后面按座位依次加一，五之后回到一。",
+          "每人两秒内只比手势，不能开口提示。",
+          "最先比错或超时者出局。"
+        ],
+        "标签": [
+          "反应",
+          "破冰",
+          "朋友",
+          "无需道具"
+        ],
+        "游戏提示建议": [
+          "第一轮用示例演示，超时可直接换人。"
+        ]
+      }
+    },
+    {
+      "kind": "game",
+      "id": "DG076",
+      "status": "disabled",
+      "decision": "去除",
+      "evaluated_in_version": "1.2.3",
+      "disabled_in_version": "1.2.6",
+      "rubric_version": "party-rubric-5",
+      "previous_ordinal": 30,
+      "scores": {
+        "rules": 3,
+        "start": 4,
+        "feedback": 1,
+        "pace": 3,
+        "distinction": 3
+      },
+      "flags": [
+        "game_no_loser"
+      ],
+      "reason": "人工复核确认不采用。模型意见：原位，0道题，主持人示范四拍，后面三人传拍，最终与起始节奏一致全队过。可发现跑拍但只核最后一个，无法指定谁受罚或平局，约20–30秒。",
+      "score": 70,
+      "content": {
+        "id": "DG076",
+        "游戏名": "传节拍",
+        "游戏玩法": "听一次节拍，下一位照原样拍。",
+        "详细玩法": [
+          "主持人用两种节奏拍出四下。",
+          "下一位复刻，依次传三个人。",
+          "最后一位与原版对比，节奏完全一致则团队过关。"
+        ],
+        "标签": [
+          "记忆",
+          "破冰",
+          "朋友",
+          "无需道具"
+        ],
+        "游戏提示建议": [
+          "第一轮用示例演示，超时可直接换人。"
+        ]
+      }
+    },
+    {
+      "kind": "game",
+      "id": "DG080",
+      "status": "disabled",
+      "decision": "去除",
+      "evaluated_in_version": "1.2.3",
+      "disabled_in_version": "1.2.6",
+      "rubric_version": "party-rubric-5",
+      "previous_ordinal": 34,
+      "scores": {
+        "rules": 2,
+        "start": 4,
+        "feedback": 1,
+        "pace": 3,
+        "distinction": 3
+      },
+      "flags": [
+        "host_judgment",
+        "game_no_loser"
+      ],
+      "reason": "人工复核确认不采用。模型意见：原位，无现成五式序列但简单手势本身是主持人的动作。第1拍不动、后跟上一拍；五次命令实际有四次跟随，“三次正确”何时结算和失误归谁均不明确，约15–22秒。",
+      "score": 63.75,
+      "content": {
+        "id": "DG080",
+        "游戏名": "影子慢半拍",
+        "游戏玩法": "玩家有意晚一拍复制动作。",
+        "详细玩法": [
+          "主持人每秒做一个简单手势，共五个。",
+          "第一个手势时玩家不动，从第二拍起复刻上一拍的动作。",
+          "三次有效响应都正确过关，动作错或抢拍判失误。"
+        ],
+        "标签": [
+          "记忆",
+          "破冰",
+          "朋友",
+          "无需道具"
+        ],
+        "游戏提示建议": [
+          "第一轮用示例演示，超时可直接换人。"
+        ]
+      }
+    },
+    {
+      "kind": "game",
+      "id": "DG082",
+      "status": "disabled",
+      "decision": "去除",
+      "evaluated_in_version": "1.2.3",
+      "disabled_in_version": "1.2.6",
+      "rubric_version": "party-rubric-5",
+      "previous_ordinal": 35,
+      "scores": {
+        "rules": 2,
+        "start": 4,
+        "feedback": 1,
+        "pace": 3,
+        "distinction": 3
+      },
+      "flags": [
+        "host_judgment",
+        "game_no_loser"
+      ],
+      "reason": "人工复核确认不采用。模型意见：原位，有三个可读表情词，不用另编题。主持人喊定格和两个表情，玩家只动脸；超过2秒、动身体算失误，“做出表情”有主观边界，失误未指定受罚；约12–20秒。",
+      "score": 63.75,
+      "content": {
+        "id": "DG082",
+        "游戏名": "定格换表情",
+        "游戏玩法": "身体定格，只有脸可以跟着换。",
+        "详细玩法": [
+          "主持人喊定格，玩家保持当前姿势。",
+          "主持人再依次喊惊讶、嫌弃、得意中的两个，玩家只用脸表现。",
+          "身体明显移动或两秒没做出表情算失误。"
+        ],
+        "标签": [
+          "破冰",
+          "朋友",
+          "无需道具"
+        ],
+        "游戏提示建议": [
+          "第一轮用示例演示，超时可直接换人。"
+        ]
+      }
+    },
+    {
+      "kind": "game",
+      "id": "DG083",
+      "status": "disabled",
+      "decision": "去除",
+      "evaluated_in_version": "1.2.3",
+      "disabled_in_version": "1.2.6",
+      "rubric_version": "party-rubric-5",
+      "previous_ordinal": 36,
+      "scores": {
+        "rules": 2,
+        "start": 4,
+        "feedback": 1,
+        "pace": 3,
+        "distinction": 4
+      },
+      "flags": [
+        "host_judgment",
+        "game_no_loser"
+      ],
+      "reason": "人工复核确认不采用。模型意见：原位，卡给三个表情备选但无独立题。首位悄传表情、沿座位复刻，末位报初选；全桌有无过关可定，中途偷看和谁输无处理。小桌约20–30秒，大桌偏慢。",
+      "score": 67.5,
+      "content": {
+        "id": "DG083",
+        "游戏名": "接力递表情",
+        "游戏玩法": "一桌人依次传递同一个表情。",
+        "详细玩法": [
+          "首位从得意、生气、惊讶中选一个，只做给下一位看。",
+          "之后每人只看前一位并复刻，禁用话语。",
+          "最后一位报出猜的表情，和首位一致就过关。"
+        ],
+        "标签": [
+          "表演",
+          "破冰",
+          "朋友",
+          "无需道具"
+        ],
+        "游戏提示建议": [
+          "第一轮用示例演示，超时可直接换人。"
+        ]
+      }
+    },
+    {
+      "kind": "game",
+      "id": "DG086",
+      "status": "disabled",
+      "decision": "去除",
+      "evaluated_in_version": "1.2.3",
+      "disabled_in_version": "1.2.6",
+      "rubric_version": "party-rubric-5",
+      "previous_ordinal": 39,
+      "scores": {
+        "rules": 3,
+        "start": 4,
+        "feedback": 3,
+        "pace": 1,
+        "distinction": 3
+      },
+      "flags": [
+        "game_slow_round"
+      ],
+      "reason": "人工复核确认不采用。模型意见：原位无题，按座位接1、2、3，听到反向则改轮转、数字不断；接错人或数出局，多人同接未写。无轮数及总时限，练熟则可反复超45秒。",
+      "score": 70,
+      "content": {
+        "id": "DG086",
+        "游戏名": "中途换方向",
+        "游戏玩法": "主持人随时改变传接方向。",
+        "详细玩法": [
+          "从主持人右手边开始依次报 1、2、3，报到 3 后回 1。",
+          "听到「反向」时，只反过来换接力顺序，数字接续。",
+          "接错人或数字的人出局。"
+        ],
+        "标签": [
+          "反应",
+          "破冰",
+          "朋友",
+          "无需道具"
+        ],
+        "游戏提示建议": [
+          "第一轮用示例演示，超时可直接换人。"
+        ]
+      }
+    },
+    {
+      "kind": "game",
+      "id": "DG087",
+      "status": "disabled",
+      "decision": "去除",
+      "evaluated_in_version": "1.2.3",
+      "disabled_in_version": "1.2.6",
+      "rubric_version": "party-rubric-5",
+      "previous_ordinal": 40,
+      "scores": {
+        "rules": 3,
+        "start": 4,
+        "feedback": 1,
+        "pace": 3,
+        "distinction": 3
+      },
+      "flags": [
+        "game_no_loser"
+      ],
+      "reason": "人工复核确认不采用。模型意见：原位按单双座位分两组，无题，已给咚、嗒与两种手势。主持人举指，对应组出声；有错就停，但未写错组或错人受罚，五次约15–25秒。",
+      "score": 70,
+      "content": {
+        "id": "DG087",
+        "游戏名": "二声部",
+        "游戏玩法": "一桌人不抢同一种声。",
+        "详细玩法": [
+          "按座位单双号分两组，分别负责「咚」和「嗒」。",
+          "主持人随机举一或两根手指，对应组必须发声，有错就停止。",
+          "五次无错，两组共同过关。"
+        ],
+        "标签": [
+          "反应",
+          "破冰",
+          "朋友",
+          "无需道具"
+        ],
+        "游戏提示建议": [
+          "第一轮用示例演示，超时可直接换人。"
+        ]
+      }
+    },
+    {
+      "kind": "game",
+      "id": "DG089",
+      "status": "disabled",
+      "decision": "去除",
+      "evaluated_in_version": "1.2.3",
+      "disabled_in_version": "1.2.6",
+      "rubric_version": "party-rubric-5",
+      "previous_ordinal": 42,
+      "scores": {
+        "rules": 3,
+        "start": 4,
+        "feedback": 1,
+        "pace": 4,
+        "distinction": 2
+      },
+      "flags": [
+        "game_no_loser"
+      ],
+      "reason": "人工复核确认不采用。模型意见：可原位，0组写好的完整题，但删1–5任一数字就是主持人的固定操作，无需想词。先听四数，令下后抢答漏数；对则加分、抢早整轮无效，错答同答未定输家。约10–15秒。",
+      "score": 71.25,
+      "content": {
+        "id": "DG089",
+        "游戏名": "快找空位",
+        "游戏玩法": "在脑内找出缺少的序号。",
+        "详细玩法": [
+          "主持人读出 1–5 中的四个数字，顺序可打散。",
+          "所有人先想，主持人说「答」后抢答缺的数字。",
+          "答对得分，抢在「答」前说出则本轮无效。"
+        ],
+        "标签": [
+          "记忆",
+          "破冰",
+          "朋友",
+          "无需道具"
+        ],
+        "游戏提示建议": [
+          "第一轮用示例演示，超时可直接换人。"
+        ]
+      }
+    },
+    {
+      "kind": "game",
+      "id": "DG090",
+      "status": "disabled",
+      "decision": "去除",
+      "evaluated_in_version": "1.2.3",
+      "disabled_in_version": "1.2.6",
+      "rubric_version": "party-rubric-5",
+      "previous_ordinal": 43,
+      "scores": {
+        "rules": 2,
+        "start": 1,
+        "feedback": 2,
+        "pace": 4,
+        "distinction": 3
+      },
+      "flags": [
+        "game_live_prompts",
+        "host_judgment"
+      ],
+      "reason": "人工复核确认不采用。模型意见：原位，卡给2组完整三词。第一组应答火车、雨伞、苹果，5秒且只能听一次；可判倒序对错，但“超时换人”未交代答错和平局惩罚，约12–15秒；再轮转需另备词组。",
+      "score": 58.75,
+      "content": {
+        "id": "DG090",
+        "游戏名": "反序三词",
+        "游戏玩法": "倒序复述三个普通词。",
+        "详细玩法": [
+          "主持人用苹果、雨伞、火车起一轮，读完后静等一拍。",
+          "挑战者五秒内倒序复述，不能重复听第二遍。",
+          "下一轮换成月亮、铅笔、豆浆。"
+        ],
+        "标签": [
+          "记忆",
+          "破冰",
+          "朋友",
+          "无需道具"
+        ],
+        "游戏提示建议": [
+          "第一轮用示例演示，超时可直接换人。"
+        ]
+      }
+    },
+    {
+      "kind": "game",
+      "id": "DG093",
+      "status": "disabled",
+      "decision": "去除",
+      "evaluated_in_version": "1.2.3",
+      "disabled_in_version": "1.2.6",
+      "rubric_version": "party-rubric-5",
+      "previous_ordinal": 45,
+      "scores": {
+        "rules": 2,
+        "start": 4,
+        "feedback": 1,
+        "pace": 3,
+        "distinction": 3
+      },
+      "flags": [
+        "host_judgment",
+        "game_no_loser"
+      ],
+      "reason": "人工复核确认不采用。模型意见：原位，0题，表演者只改手指、头或朝向一项；观察5秒闭眼，睁眼后三秒报改动；猜中只加分，改幅与多改一项如何算无规定。约16–22秒。",
+      "score": 63.75,
+      "content": {
+        "id": "DG093",
+        "游戏名": "变换一个细节",
+        "游戏玩法": "找出同伴前后唯一的区别。",
+        "详细玩法": [
+          "一人定格，观察者看五秒后闭眼。",
+          "表演者只改手指、头部或朝向中的一项。",
+          "观察者在三秒内说出改动，猜中得分。"
+        ],
+        "标签": [
+          "破冰",
+          "朋友",
+          "无需道具"
+        ],
+        "游戏提示建议": [
+          "第一轮用示例演示，超时可直接换人。"
+        ]
+      }
+    },
+    {
+      "kind": "game",
+      "id": "DG094",
+      "status": "disabled",
+      "decision": "去除",
+      "evaluated_in_version": "1.2.3",
+      "disabled_in_version": "1.2.6",
+      "rubric_version": "party-rubric-5",
+      "previous_ordinal": 46,
+      "scores": {
+        "rules": 2,
+        "start": 1,
+        "feedback": 3,
+        "pace": 4,
+        "distinction": 3
+      },
+      "flags": [
+        "host_judgment",
+        "game_live_prompts"
+      ],
+      "reason": "人工复核确认不采用。模型意见：原位，1组完整词序，目标瓜计3次，末词后同时亮手指；先报错或亮错者扣分可见，但同时亮错多人的单人结算不清；约10–15秒，再来需编新词序。",
+      "score": 63.75,
+      "content": {
+        "id": "DG094",
+        "游戏名": "边听边数",
+        "游戏玩法": "从口令序列里数目标词。",
+        "详细玩法": [
+          "主持人读「瓜、桃、瓜、杏、瓜、桃」，目标是瓜。",
+          "玩家只在心里计数，读完后同时用手指亮结果。",
+          "先报错或亮错的人扣一分。"
+        ],
+        "标签": [
+          "记忆",
+          "破冰",
+          "朋友",
+          "无需道具"
+        ],
+        "游戏提示建议": [
+          "第一轮用示例演示，超时可直接换人。"
+        ]
+      }
+    },
+    {
+      "kind": "game",
+      "id": "DG095",
+      "status": "disabled",
+      "decision": "去除",
+      "evaluated_in_version": "1.2.3",
+      "disabled_in_version": "1.2.6",
+      "rubric_version": "party-rubric-5",
+      "previous_ordinal": 47,
+      "scores": {
+        "rules": 2,
+        "start": 1,
+        "feedback": 1,
+        "pace": 4,
+        "distinction": 2
+      },
+      "flags": [
+        "game_live_prompts",
+        "host_judgment",
+        "game_no_loser"
+      ],
+      "reason": "人工复核确认不采用。模型意见：原位，1道买菜、做饭、吃饭的完整题，两个组3秒内报顺序；最快答对获分，抢答同声、两组都错或都没答没有输家判法。约10–15秒。",
+      "score": 50,
+      "content": {
+        "id": "DG095",
+        "游戏名": "一问抢次序",
+        "游戏玩法": "按常识顺序摆三项。",
+        "详细玩法": [
+          "主持人读「吃饭、做饭、买菜」。",
+          "两组各用一句话在三秒内按正常顺序说出。",
+          "答对且先说完的一组得分。"
+        ],
+        "标签": [
+          "破冰",
+          "朋友",
+          "无需道具"
+        ],
+        "游戏提示建议": [
+          "第一轮用示例演示，超时可直接换人。"
+        ]
+      }
+    },
+    {
+      "kind": "game",
+      "id": "DG096",
+      "status": "disabled",
+      "decision": "去除",
+      "evaluated_in_version": "1.2.3",
+      "disabled_in_version": "1.2.6",
+      "rubric_version": "party-rubric-5",
+      "previous_ordinal": 48,
+      "scores": {
+        "rules": 2,
+        "start": 1,
+        "feedback": 1,
+        "pace": 3,
+        "distinction": 2
+      },
+      "flags": [
+        "game_live_prompts",
+        "host_judgment",
+        "game_no_loser"
+      ],
+      "reason": "人工复核确认不采用。模型意见：原位，2道完整词组和可直接推得的异类。三秒内报西瓜属水果；分类依据可能重叠且超时、答错、同声均未判谁输。首轮约14–20秒，后续需出题。",
+      "score": 45,
+      "content": {
+        "id": "DG096",
+        "游戏名": "三个词找外人",
+        "游戏玩法": "快速找出一组里不同类的词。",
+        "详细玩法": [
+          "主持人读「斧头、锤子、西瓜」或「公交、火车、眼镜」。",
+          "玩家三秒内指出异类并说一个分类依据。",
+          "同一题只计一次正确抢答。"
+        ],
+        "标签": [
+          "破冰",
+          "朋友",
+          "无需道具"
+        ],
+        "游戏提示建议": [
+          "第一轮用示例演示，超时可直接换人。"
+        ]
+      }
+    },
+    {
+      "kind": "game",
+      "id": "DG097",
+      "status": "disabled",
+      "decision": "去除",
+      "evaluated_in_version": "1.2.3",
+      "disabled_in_version": "1.2.6",
+      "rubric_version": "party-rubric-5",
+      "previous_ordinal": 49,
+      "scores": {
+        "rules": 2,
+        "start": 1,
+        "feedback": 1,
+        "pace": 3,
+        "distinction": 2
+      },
+      "flags": [
+        "game_live_prompts",
+        "host_judgment",
+        "game_no_loser"
+      ],
+      "reason": "人工复核确认不采用。模型意见：原位，1道拿杯子、倒水、喝水的题；三秒补缺步，导入加判断是否同类动作约12–20秒。最快正确只加分，答错、平局未确定输；后续需现编流程。",
+      "score": 45,
+      "content": {
+        "id": "DG097",
+        "游戏名": "两件事缺一步",
+        "游戏玩法": "补齐一个清楚的日常流程。",
+        "详细玩法": [
+          "主持人读「拿杯子、___、喝水」。",
+          "三秒内答出合理缺步，如「倒水」。",
+          "其他表达只要能补同一动作也算，最快正确得分。"
+        ],
+        "标签": [
+          "破冰",
+          "朋友",
+          "无需道具"
+        ],
+        "游戏提示建议": [
+          "第一轮用示例演示，超时可直接换人。"
+        ]
+      }
+    },
+    {
+      "kind": "game",
+      "id": "DG098",
+      "status": "disabled",
+      "decision": "去除",
+      "evaluated_in_version": "1.2.3",
+      "disabled_in_version": "1.2.6",
+      "rubric_version": "party-rubric-5",
+      "previous_ordinal": 50,
+      "scores": {
+        "rules": 2,
+        "start": 1,
+        "feedback": 1,
+        "pace": 3,
+        "distinction": 3
+      },
+      "flags": [
+        "game_live_prompts",
+        "host_judgment",
+        "game_no_loser"
+      ],
+      "reason": "人工复核确认不采用。模型意见：原位，4组词对可读，牙刷牙膏拍手，雨伞围巾不动。四组约15–20秒；争议直接跳过，明确误拍或漏拍如何换成败者仍缺，现有素材只够一套。",
+      "score": 48.75,
+      "content": {
+        "id": "DG098",
+        "游戏名": "这一组能配吗",
+        "游戏玩法": "识别固定搭档，错误不出声。",
+        "详细玩法": [
+          "主持人混读「牙刷牙膏」「雨伞围巾」「筷子筷架」「钥匙门锁」。",
+          "常见固定搭档时拍手一次，非搭档静止。",
+          "有争议词直接跳过，不判输。"
+        ],
+        "标签": [
+          "反应",
+          "破冰",
+          "朋友",
+          "无需道具"
+        ],
+        "游戏提示建议": [
+          "第一轮用示例演示，超时可直接换人。"
+        ]
+      }
+    },
+    {
+      "kind": "game",
+      "id": "DG103",
+      "status": "disabled",
+      "decision": "去除",
+      "evaluated_in_version": "1.2.3",
+      "disabled_in_version": "1.2.6",
+      "rubric_version": "party-rubric-5",
+      "previous_ordinal": 54,
+      "scores": {
+        "rules": 3,
+        "start": 4,
+        "feedback": 1,
+        "pace": 3,
+        "distinction": 3
+      },
+      "flags": [
+        "game_no_loser"
+      ],
+      "reason": "人工复核确认不采用。模型意见：原位，一套三个选项，三秒内同时用手指选，三轮同值记次数。能得出同频次数，但未设输家、未设成功阈值也无并列结算。约16–25秒。",
+      "score": 70,
+      "content": {
+        "id": "DG103",
+        "游戏名": "盲选同频",
+        "游戏玩法": "两个人同时挑一个共同答案。",
+        "详细玩法": [
+          "主持人给三个固定选项「海边、天台、公园」。",
+          "搭档三秒内举 1、2 或 3 根手指。",
+          "连续三轮记相同次数，不解释也能玩。"
+        ],
+        "标签": [
+          "默契",
+          "破冰",
+          "朋友",
+          "无需道具"
+        ],
+        "游戏提示建议": [
+          "第一轮用示例演示，超时可直接换人。"
+        ]
+      }
+    },
+    {
+      "kind": "game",
+      "id": "DG104",
+      "status": "disabled",
+      "decision": "去除",
+      "evaluated_in_version": "1.2.3",
+      "disabled_in_version": "1.2.6",
+      "rubric_version": "party-rubric-5",
+      "previous_ordinal": 55,
+      "scores": {
+        "rules": 2,
+        "start": 4,
+        "feedback": 1,
+        "pace": 2,
+        "distinction": 2
+      },
+      "flags": [
+        "host_judgment",
+        "game_no_loser"
+      ],
+      "reason": "人工复核确认不采用。模型意见：可原位，1组带答案的三数示例；三位互异一位数可按约定直接生成。每题三秒一次，最快答中间数加分；五轮约25–35秒，错答与同分没有输家。",
+      "score": 55,
+      "content": {
+        "id": "DG104",
+        "游戏名": "选中间",
+        "游戏玩法": "捉到不大不小的数字。",
+        "详细玩法": [
+          "主持人念三个不同的一位数，例如 8、2、5。",
+          "玩家要报中间大的数 5，三秒内只许说一次。",
+          "答对最快的人得一分，五轮结束。"
+        ],
+        "标签": [
+          "破冰",
+          "朋友",
+          "无需道具"
+        ],
+        "游戏提示建议": [
+          "第一轮用示例演示，超时可直接换人。"
+        ]
+      }
+    },
+    {
+      "kind": "game",
+      "id": "DG105",
+      "status": "disabled",
+      "decision": "去除",
+      "evaluated_in_version": "1.2.3",
+      "disabled_in_version": "1.2.6",
+      "rubric_version": "party-rubric-5",
+      "previous_ordinal": 56,
+      "scores": {
+        "rules": 2,
+        "start": 4,
+        "feedback": 1,
+        "pace": 4,
+        "distinction": 3
+      },
+      "flags": [
+        "host_judgment",
+        "game_no_loser"
+      ],
+      "reason": "人工复核确认不采用。模型意见：原位，0套手指数，三次比1–3是做题动作不需另出题。第三次后抢报和，提前无效，答对加分；迟迟无人回答、错答、同声无受罚判法，猜得出时约10–15秒。",
+      "score": 68.75,
+      "content": {
+        "id": "DG105",
+        "游戏名": "三个点相加",
+        "游戏玩法": "只需要看手势的心算抢答。",
+        "详细玩法": [
+          "主持人连续比出三次 1–3 根手指，中间不出声。",
+          "所有人看完第三个手势后报合计。",
+          "最后一个手势前抢答无效，答对最快得分。"
+        ],
+        "标签": [
+          "破冰",
+          "朋友",
+          "无需道具"
+        ],
+        "游戏提示建议": [
+          "第一轮用示例演示，超时可直接换人。"
+        ]
+      }
+    },
+    {
+      "kind": "game",
+      "id": "DG106",
+      "status": "disabled",
+      "decision": "去除",
+      "evaluated_in_version": "1.2.3",
+      "disabled_in_version": "1.2.6",
+      "rubric_version": "party-rubric-5",
+      "previous_ordinal": 57,
+      "scores": {
+        "rules": 2,
+        "start": 3,
+        "feedback": 1,
+        "pace": 3,
+        "distinction": 4
+      },
+      "flags": [
+        "host_judgment",
+        "game_no_loser"
+      ],
+      "reason": "人工复核确认不采用。模型意见：原位，0题，需四张纸。三人齐指，撞选纸收走，独占者加分；全撞和全独占均可发生，纸一旦交叠指向不清，卡未分配输家。约15–25秒。",
+      "score": 62.5,
+      "content": {
+        "id": "DG106",
+        "游戏名": "最后一个留给谁",
+        "游戏玩法": "三人预判一个有限资源会落谁手里。",
+        "详细玩法": [
+          "用四张纸代表四件道具，三人同时指一张。",
+          "被多人指的纸回收，没人选的纸留在桌上。",
+          "只选到独占纸的人得分，一次即结束。"
+        ],
+        "标签": [
+          "猜测",
+          "破冰",
+          "朋友"
+        ],
+        "游戏提示建议": [
+          "第一轮用示例演示，超时可直接换人。"
+        ]
+      }
+    },
+    {
+      "kind": "game",
+      "id": "DG107",
+      "status": "disabled",
+      "decision": "去除",
+      "evaluated_in_version": "1.2.3",
+      "disabled_in_version": "1.2.6",
+      "rubric_version": "party-rubric-5",
+      "previous_ordinal": 58,
+      "scores": {
+        "rules": 2,
+        "start": 4,
+        "feedback": 1,
+        "pace": 4,
+        "distinction": 3
+      },
+      "flags": [
+        "host_judgment",
+        "game_no_loser"
+      ],
+      "reason": "人工复核确认不采用。模型意见：原位，无题，主持人秘密指一人，其在五秒内张手；同桌先指认者得分。错猜、无人猜、多人同时指均未处理，选人不泄底的方式也缺，约10–15秒。",
+      "score": 68.75,
+      "content": {
+        "id": "DG107",
+        "游戏名": "看谁先变",
+        "游戏玩法": "在保持同一姿势里找出变动作的玩家。",
+        "详细玩法": [
+          "全员做握拳动作，主持人悄悄选一人。",
+          "被选者在五秒内任选时机改成张手，其他人维持。",
+          "观察者首次正确指出变动作的人得分。"
+        ],
+        "标签": [
+          "破冰",
+          "朋友",
+          "无需道具"
+        ],
+        "游戏提示建议": [
+          "第一轮用示例演示，超时可直接换人。"
+        ]
+      }
+    },
+    {
+      "kind": "game",
+      "id": "DG108",
+      "status": "disabled",
+      "decision": "去除",
+      "evaluated_in_version": "1.2.3",
+      "disabled_in_version": "1.2.6",
+      "rubric_version": "party-rubric-5",
+      "previous_ordinal": 59,
+      "scores": {
+        "rules": 2,
+        "start": 1,
+        "feedback": 1,
+        "pace": 3,
+        "distinction": 3
+      },
+      "flags": [
+        "game_live_prompts",
+        "game_no_loser",
+        "host_judgment"
+      ],
+      "reason": "人工复核确认不采用。模型意见：原位，只有一组有请与无请的示例，读满五句要另选口令。听“请举手”只做，听“举手”只复述，混淆仅失分，谁输和同错均未定。约14–22秒。",
+      "score": 48.75,
+      "content": {
+        "id": "DG108",
+        "游戏名": "照做还是照说",
+        "游戏玩法": "口令有标记时做，无标记时复述。",
+        "详细玩法": [
+          "主持人先约定「请」是动作标记。",
+          "听到「请举手」只做，听到「举手」只复述。",
+          "连续五句，每句两秒，混淆就失分。"
+        ],
+        "标签": [
+          "反应",
+          "破冰",
+          "朋友",
+          "无需道具"
+        ],
+        "游戏提示建议": [
+          "第一轮用示例演示，超时可直接换人。"
+        ]
+      }
+    },
+    {
+      "kind": "game",
+      "id": "DG109",
+      "status": "disabled",
+      "decision": "去除",
+      "evaluated_in_version": "1.2.3",
+      "disabled_in_version": "1.2.6",
+      "rubric_version": "party-rubric-5",
+      "previous_ordinal": 60,
+      "scores": {
+        "rules": 2,
+        "start": 4,
+        "feedback": 1,
+        "pace": 4,
+        "distinction": 3
+      },
+      "flags": [
+        "host_judgment",
+        "game_no_loser"
+      ],
+      "reason": "人工复核确认不采用。模型意见：原位，句子与四拍已给，无独立题。边慢说“今天很好”边敲四拍；漏抢拍或说快记失误但无受罚结算，慢说边界需人裁。约10–15秒。",
+      "score": 68.75,
+      "content": {
+        "id": "DG109",
+        "游戏名": "慢声快动作",
+        "游戏玩法": "压低说话速度，同时保持快节拍。",
+        "详细玩法": [
+          "参与者慢慢说「今天很好」，同时跟着主持人四拍节奏敲桌。",
+          "敲击抢拍、漏拍或突然加快说话都算一次失误。",
+          "四拍结束立即换人。"
+        ],
+        "标签": [
+          "反应",
+          "破冰",
+          "朋友",
+          "无需道具"
+        ],
+        "游戏提示建议": [
+          "第一轮用示例演示，超时可直接换人。"
+        ]
+      }
+    },
+    {
+      "kind": "game",
+      "id": "DG110",
+      "status": "disabled",
+      "decision": "去除",
+      "evaluated_in_version": "1.2.3",
+      "disabled_in_version": "1.2.6",
+      "rubric_version": "party-rubric-5",
+      "previous_ordinal": 61,
+      "scores": {
+        "rules": 3,
+        "start": 4,
+        "feedback": 1,
+        "pace": 3,
+        "distinction": 3
+      },
+      "flags": [
+        "game_no_loser"
+      ],
+      "reason": "人工复核确认不采用。模型意见：原位，有3个成套候选词，表演者暗抽其一作口型；五秒选词，猜中换人，猜错、发声违规或同时答均未写输家。纸抽需一点准备，首次约15–22秒。",
+      "score": 70,
+      "content": {
+        "id": "DG110",
+        "游戏名": "口型接话",
+        "游戏玩法": "只看口型猜一个熟悉词。",
+        "详细玩法": [
+          "词卡固定「苹果、电影、地铁」。",
+          "表演者抽一个，只做口型不出声。",
+          "猜题者五秒内从三个词里选，猜中后换人。"
+        ],
+        "标签": [
+          "猜测",
+          "破冰",
+          "朋友",
+          "无需道具"
+        ],
+        "游戏提示建议": [
+          "第一轮用示例演示，超时可直接换人。"
+        ]
+      }
+    },
+    {
+      "kind": "game",
+      "id": "DG111",
+      "status": "disabled",
+      "decision": "去除",
+      "evaluated_in_version": "1.2.3",
+      "disabled_in_version": "1.2.6",
+      "rubric_version": "party-rubric-5",
+      "previous_ordinal": 62,
+      "scores": {
+        "rules": 2,
+        "start": 4,
+        "feedback": 1,
+        "pace": 3,
+        "distinction": 3
+      },
+      "flags": [
+        "host_judgment",
+        "game_no_loser"
+      ],
+      "reason": "人工复核确认不采用。模型意见：原位，0道题。倒数3秒后恰一人举手才过，双举或都不举为失败，每对两次。所谓“手势暗号”未给边界，失败对象只到搭档组合，未指定受罚者，约15–20秒。",
+      "score": 63.75,
+      "content": {
+        "id": "DG111",
+        "游戏名": "无声开场",
+        "游戏玩法": "两人不说话商量谁先举手。",
+        "详细玩法": [
+          "主持人倒数三秒，搭档两人不能商量。",
+          "倒数结束必须只有一人举手，双举或都不举失败。",
+          "每对只试两次，第二次不得用刚才的手势暗号。"
+        ],
+        "标签": [
+          "默契",
+          "破冰",
+          "朋友",
+          "无需道具"
+        ],
+        "游戏提示建议": [
+          "第一轮用示例演示，超时可直接换人。"
+        ]
+      }
+    },
+    {
+      "kind": "game",
+      "id": "DG113",
+      "status": "disabled",
+      "decision": "去除",
+      "evaluated_in_version": "1.2.3",
+      "disabled_in_version": "1.2.6",
+      "rubric_version": "party-rubric-5",
+      "previous_ordinal": 63,
+      "scores": {
+        "rules": 2,
+        "start": 1,
+        "feedback": 1,
+        "pace": 3,
+        "distinction": 3
+      },
+      "flags": [
+        "game_live_prompts",
+        "game_no_loser",
+        "host_judgment"
+      ],
+      "reason": "人工复核确认不采用。模型意见：原位，仅1组三词“香蕉、猫、桃”，其中末词桃需拍手；三轮另两组要编。误听或手势错可看出，但没规定罚谁、应答时限和同错处理；凑齐三轮约16–25秒。",
+      "score": 48.75,
+      "content": {
+        "id": "DG113",
+        "游戏名": "尾音落点",
+        "游戏玩法": "只对最后一个音作出约定动作。",
+        "详细玩法": [
+          "主持人说三个可分开的词，最后一个词才算。",
+          "末词属于水果就拍手，属于动物就举手。",
+          "三轮分别放「香蕉、猫、桃」等词，按末词判结果。"
+        ],
+        "标签": [
+          "反应",
+          "破冰",
+          "朋友",
+          "无需道具"
+        ],
+        "游戏提示建议": [
+          "第一轮用示例演示，超时可直接换人。"
+        ]
+      }
+    },
+    {
+      "kind": "game",
+      "id": "DG115",
+      "status": "disabled",
+      "decision": "去除",
+      "evaluated_in_version": "1.2.3",
+      "disabled_in_version": "1.2.6",
+      "rubric_version": "party-rubric-5",
+      "previous_ordinal": 65,
+      "scores": {
+        "rules": 3,
+        "start": 4,
+        "feedback": 1,
+        "pace": 3,
+        "distinction": 3
+      },
+      "flags": [
+        "game_no_loser"
+      ],
+      "reason": "人工复核确认不采用。模型意见：原位，1组固定四选项，三人同步用1–4指表选择；全异才过，有撞项再试，但再试仍撞没写谁输，两轮约15–23秒。",
+      "score": 70,
+      "content": {
+        "id": "DG115",
+        "游戏名": "同时选字",
+        "游戏玩法": "三个人避免选到同一个字。",
+        "详细玩法": [
+          "固定候选「山、水、火、木」。",
+          "三人倒数后同时用 1–4 根手指提交，不能提前交流。",
+          "全员选项互不相同就过关，否则再试一次。"
+        ],
+        "标签": [
+          "默契",
+          "破冰",
+          "朋友",
+          "无需道具"
+        ],
+        "游戏提示建议": [
+          "第一轮用示例演示，超时可直接换人。"
+        ]
+      }
+    },
+    {
+      "kind": "game",
+      "id": "DG116",
+      "status": "disabled",
+      "decision": "去除",
+      "evaluated_in_version": "1.2.3",
+      "disabled_in_version": "1.2.6",
+      "rubric_version": "party-rubric-5",
+      "previous_ordinal": 66,
+      "scores": {
+        "rules": 2,
+        "start": 4,
+        "feedback": 1,
+        "pace": 3,
+        "distinction": 3
+      },
+      "flags": [
+        "host_judgment",
+        "game_no_loser"
+      ],
+      "reason": "人工复核确认不采用。模型意见：原位，有3个可抽目标，红绿灯、斑马、企鹅。只能报颜色，同伴五秒猜，后两项都常用黑白且可用颜色顺序套暗号；猜错或同答无判罚。约15–22秒。",
+      "score": 63.75,
+      "content": {
+        "id": "DG116",
+        "游戏名": "描述只说颜色",
+        "游戏玩法": "限定一种描述方式猜物品。",
+        "详细玩法": [
+          "固定词卡「红绿灯、斑马、企鹅」。",
+          "表演者只能说颜色词，不能说花纹和物品名称。",
+          "同伴五秒内从三项里猜中得分。"
+        ],
+        "标签": [
+          "猜测",
+          "破冰",
+          "朋友",
+          "无需道具"
+        ],
+        "游戏提示建议": [
+          "第一轮用示例演示，超时可直接换人。"
+        ]
+      }
+    },
+    {
+      "kind": "game",
+      "id": "DG117",
+      "status": "disabled",
+      "decision": "去除",
+      "evaluated_in_version": "1.2.3",
+      "disabled_in_version": "1.2.6",
+      "rubric_version": "party-rubric-5",
+      "previous_ordinal": 67,
+      "scores": {
+        "rules": 2,
+        "start": 4,
+        "feedback": 1,
+        "pace": 3,
+        "distinction": 3
+      },
+      "flags": [
+        "host_judgment",
+        "game_no_loser"
+      ],
+      "reason": "人工复核确认不采用。模型意见：原位可以手部演，3个可用天气词。两人同时演3秒，全桌判动作同异，相同重来；相似程度主观，没法判具体输家，也没重试上限，通常一两次约18–25秒。",
+      "score": 63.75,
+      "content": {
+        "id": "DG117",
+        "游戏名": "今天的天气演法",
+        "游戏玩法": "同一个词各人用不同动作表达。",
+        "详细玩法": [
+          "主持人选刮风、下雨或下雪。",
+          "两人同时做三秒动作，不准说话。",
+          "全桌当场判断动作是否明显相同，相同重来，不同两人过关。"
+        ],
+        "标签": [
+          "表演",
+          "破冰",
+          "朋友",
+          "无需道具"
+        ],
+        "游戏提示建议": [
+          "第一轮用示例演示，超时可直接换人。"
+        ]
+      }
+    },
+    {
+      "kind": "game",
+      "id": "DG119",
+      "status": "disabled",
+      "decision": "去除",
+      "evaluated_in_version": "1.2.3",
+      "disabled_in_version": "1.2.6",
+      "rubric_version": "party-rubric-5",
+      "previous_ordinal": 69,
+      "scores": {
+        "rules": 2,
+        "start": 3,
+        "feedback": 3,
+        "pace": 3,
+        "distinction": 3
+      },
+      "flags": [
+        "host_judgment"
+      ],
+      "reason": "人工复核确认不采用。模型意见：可原位闭眼，只有左右两种声音落点，无需准备题。主持人三次轻敲左右桌面，挑战者各两秒只指一次，低于二中可推为失败；位置与音量是否对称需先定，约18–28秒。",
+      "score": 68.75,
+      "content": {
+        "id": "DG119",
+        "游戏名": "敲击分左右",
+        "游戏玩法": "听声辨左右方向。",
+        "详细玩法": [
+          "挑战者闭眼，主持人在挑战者左右一侧轻拍桌。",
+          "听见后两秒内指方向，只答一次。",
+          "三轮两中就过，出题者每轮先给手的位置留空。"
+        ],
+        "标签": [
+          "破冰",
+          "朋友",
+          "无需道具"
+        ],
+        "游戏提示建议": [
+          "第一轮用示例演示，超时可直接换人。"
+        ]
+      }
+    },
+    {
+      "kind": "game",
+      "id": "DG121",
+      "status": "disabled",
+      "decision": "去除",
+      "evaluated_in_version": "1.2.3",
+      "disabled_in_version": "1.2.6",
+      "rubric_version": "party-rubric-5",
+      "previous_ordinal": 71,
+      "scores": {
+        "rules": 3,
+        "start": 3,
+        "feedback": 1,
+        "pace": 3,
+        "distinction": 3
+      },
+      "flags": [
+        "game_no_loser"
+      ],
+      "reason": "人工复核确认不采用。模型意见：原位，0题，主持人先私下指定漏拍座位。五人每隔一秒轮拍，闭眼者报缺的座位号；能核答案，但错猜、未答无罚。准备含私下指定和座号说明约18–25秒。",
+      "score": 65,
+      "content": {
+        "id": "DG121",
+        "游戏名": "谁漏了一次",
+        "游戏玩法": "用耳朵在五人接力里找漏拍。",
+        "详细玩法": [
+          "五人依次拍一下手，主持人给各人间隔一秒。",
+          "主持人事先请其中一人静默不拍。",
+          "闭眼的挑战者听完整轮后报出漏拍的座位序号。"
+        ],
+        "标签": [
+          "破冰",
+          "朋友",
+          "无需道具"
+        ],
+        "游戏提示建议": [
+          "第一轮用示例演示，超时可直接换人。"
+        ]
+      }
+    },
+    {
+      "kind": "game",
+      "id": "DG124",
+      "status": "disabled",
+      "decision": "去除",
+      "evaluated_in_version": "1.2.3",
+      "disabled_in_version": "1.2.6",
+      "rubric_version": "party-rubric-5",
+      "previous_ordinal": 73,
+      "scores": {
+        "rules": 2,
+        "start": 4,
+        "feedback": 1,
+        "pace": 3,
+        "distinction": 2
+      },
+      "flags": [
+        "host_judgment",
+        "game_no_loser"
+      ],
+      "reason": "人工复核确认不采用。模型意见：原位，3个现成地点。两人需同时各说一物，核心比是否撞词加合规；同词或不合规换地点，没写谁受罚，“常见”要主持人裁。约15–25秒。",
+      "score": 60,
+      "content": {
+        "id": "DG124",
+        "游戏名": "开口不能同词",
+        "游戏玩法": "快速给同一场景两种物品。",
+        "详细玩法": [
+          "主持人报地点「厨房、教室、车站」之一。",
+          "两名玩家倒数后同时说一种那里常见的物品。",
+          "都合理且不同就得分，相同或不合理就换地点。"
+        ],
+        "标签": [
+          "默契",
+          "破冰",
+          "朋友",
+          "无需道具"
+        ],
+        "游戏提示建议": [
+          "第一轮用示例演示，超时可直接换人。"
+        ]
+      }
+    },
+    {
+      "kind": "game",
+      "id": "DG125",
+      "status": "disabled",
+      "decision": "去除",
+      "evaluated_in_version": "1.2.3",
+      "disabled_in_version": "1.2.6",
+      "rubric_version": "party-rubric-5",
+      "previous_ordinal": 74,
+      "scores": {
+        "rules": 2,
+        "start": 3,
+        "feedback": 1,
+        "pace": 3,
+        "distinction": 3
+      },
+      "flags": [
+        "host_judgment",
+        "game_no_loser"
+      ],
+      "reason": "人工复核确认不采用。模型意见：原位桌对面可玩，0题，需一张纸巾；一人放一人单手接，五秒内不落桌加分。落纸归谁、纸应从多高与哪边放说不清，约15–24秒。",
+      "score": 58.75,
+      "content": {
+        "id": "DG125",
+        "游戏名": "五秒静默搬纸",
+        "游戏玩法": "两个人无声完成一次合拍交接。",
+        "详细玩法": [
+          "用一小张干净纸巾。两人配合，一人把纸巾放下另一人接住，只能用一只手。",
+          "五秒内完成且纸不落桌得分。",
+          "可隔桌近距离完成，避免抢抓。"
+        ],
+        "标签": [
+          "破冰",
+          "朋友"
+        ],
+        "游戏提示建议": [
+          "第一轮用示例演示，超时可直接换人。"
+        ]
+      }
+    },
+    {
+      "kind": "game",
+      "id": "DG126",
+      "status": "disabled",
+      "decision": "去除",
+      "evaluated_in_version": "1.2.3",
+      "disabled_in_version": "1.2.6",
+      "rubric_version": "party-rubric-5",
+      "previous_ordinal": 75,
+      "scores": {
+        "rules": 2,
+        "start": 4,
+        "feedback": 1,
+        "pace": 2,
+        "distinction": 3
+      },
+      "flags": [
+        "host_judgment",
+        "game_no_loser"
+      ],
+      "reason": "人工复核确认不采用。模型意见：卡明确留在原位，无题，主持人喊2或3，邻座三秒内用手指组队。互指怎样生效、重叠小组如何拆无规则，余者当主持不等于明确输；解释到核对约25–35秒。",
+      "score": 58.75,
+      "content": {
+        "id": "DG126",
+        "游戏名": "三拍编队",
+        "游戏玩法": "听见数字后只找对应大小的组。",
+        "详细玩法": [
+          "四到八人围坐。主持人随机喊 2 或 3。",
+          "大家三秒内只用举手指示邻座自组对应人数，禁止起身。",
+          "组队成功的玩家得分，多出来的人主持下一轮。"
+        ],
+        "标签": [
+          "破冰",
+          "朋友",
+          "无需道具"
+        ],
+        "游戏提示建议": [
+          "第一轮用示例演示，超时可直接换人。"
+        ]
+      }
+    },
+    {
+      "kind": "game",
+      "id": "DG130",
+      "status": "disabled",
+      "decision": "去除",
+      "evaluated_in_version": "1.2.3",
+      "disabled_in_version": "1.2.6",
+      "rubric_version": "party-rubric-5",
+      "previous_ordinal": 78,
+      "scores": {
+        "rules": 2,
+        "start": 4,
+        "feedback": 1,
+        "pace": 3,
+        "distinction": 3
+      },
+      "flags": [
+        "host_judgment",
+        "game_no_loser"
+      ],
+      "reason": "人工复核确认不采用。模型意见：原位，3个固定情境；全桌三秒演一个表情，由主持人主观挑最容易懂者，一轮约15–22秒。同样易懂怎么判、谁受罚均未写。",
+      "score": 63.75,
+      "content": {
+        "id": "DG130",
+        "游戏名": "三秒给反应",
+        "游戏玩法": "所有人同时用表情回应一句话。",
+        "详细玩法": [
+          "用「周末突然取消」「今晚有人请客」「出门忘了带伞」三个固定情境。",
+          "玩家不说话，三秒内用一个表情回应。",
+          "由主持人选最容易让大家猜出情境的表情，一轮结束。"
+        ],
+        "标签": [
+          "表演",
+          "破冰",
+          "朋友",
+          "无需道具"
+        ],
+        "游戏提示建议": [
+          "第一轮用示例演示，超时可直接换人。"
+        ]
+      }
+    },
+    {
+      "kind": "game",
+      "id": "DG133",
+      "status": "disabled",
+      "decision": "去除",
+      "evaluated_in_version": "1.2.3",
+      "disabled_in_version": "1.2.6",
+      "rubric_version": "party-rubric-5",
+      "previous_ordinal": 81,
+      "scores": {
+        "rules": 2,
+        "start": 3,
+        "feedback": 3,
+        "pace": 1,
+        "distinction": 3
+      },
+      "flags": [
+        "host_judgment",
+        "game_slow_round"
+      ],
+      "reason": "人工复核确认不采用。模型意见：可原位传一个轻物，0题。第二拍交右邻；“两次交给同一方向之外的人”不清是一次错传还是两次才换，靠主持人裁；持续正确可超45秒无终点。",
+      "score": 58.75,
+      "content": {
+        "id": "DG133",
+        "游戏名": "两拍传物",
+        "游戏玩法": "按定长节拍交接一件轻物。",
+        "详细玩法": [
+          "用纸巾包或空纸杯，大家围坐。",
+          "主持人拍第一下准备，第二下交给右手边的人，再从第一拍开始。",
+          "错拍或两次交给同一方向之外的人即换人。"
+        ],
+        "标签": [
+          "破冰",
+          "朋友"
+        ],
+        "游戏提示建议": [
+          "第一轮用示例演示，超时可直接换人。"
+        ]
+      }
+    },
+    {
+      "kind": "game",
+      "id": "DG134",
+      "status": "disabled",
+      "decision": "去除",
+      "evaluated_in_version": "1.2.3",
+      "disabled_in_version": "1.2.6",
+      "rubric_version": "party-rubric-5",
+      "previous_ordinal": 82,
+      "scores": {
+        "rules": 1,
+        "start": 1,
+        "feedback": 2,
+        "pace": 4,
+        "distinction": 3
+      },
+      "flags": [
+        "game_live_prompts",
+        "host_judgment"
+      ],
+      "reason": "人工复核确认不采用。模型意见：原位，1组三词并有完整答案“果、站、亮”。读完才三秒齐报，答错或超时可归挑战者但文案未明确受罚；第二次要另编三词，第一轮约10–15秒。",
+      "score": 52.5,
+      "content": {
+        "id": "DG134",
+        "游戏名": "单词缩短一半",
+        "游戏玩法": "一口气把三个双字词都说成一个字。",
+        "详细玩法": [
+          "主持人依次念「苹果、车站、月亮」。",
+          "挑战者只说每个词的最后一个字，读完才一起报。",
+          "答案按顺序为果、站、亮，三秒内正确过关。"
+        ],
+        "标签": [
+          "记忆",
+          "破冰",
+          "朋友",
+          "无需道具"
+        ],
+        "游戏提示建议": [
+          "第一轮用示例演示，超时可直接换人。"
+        ]
+      }
+    },
+    {
+      "kind": "game",
+      "id": "DG138",
+      "status": "disabled",
+      "decision": "去除",
+      "evaluated_in_version": "1.2.3",
+      "disabled_in_version": "1.2.6",
+      "rubric_version": "party-rubric-5",
+      "previous_ordinal": 84,
+      "scores": {
+        "rules": 2,
+        "start": 1,
+        "feedback": 2,
+        "pace": 3,
+        "distinction": 4
+      },
+      "flags": [
+        "game_live_prompts",
+        "host_judgment"
+      ],
+      "reason": "人工复核确认不采用。模型意见：原位，1组完整三指令及终点。桌上想象格子、从左上按右下右，报中行最右过关。桌上未标格、指到区界要裁，错可归挑战者但未列罚则；约18–25秒，之后另编走法。",
+      "score": 57.5,
+      "content": {
+        "id": "DG138",
+        "游戏名": "九宫格指令",
+        "游戏玩法": "三次手势模拟桌面九宫格。",
+        "详细玩法": [
+          "把桌面想象成 3×3 格，主持人指左上角作为起点。",
+          "读「右、下、右」，玩家只在最后指自己的终点。",
+          "落在中间一行最右一格才算过关；换起点和指令再玩。"
+        ],
+        "标签": [
+          "破冰",
+          "朋友",
+          "无需道具"
+        ],
+        "游戏提示建议": [
+          "第一轮用示例演示，超时可直接换人。"
+        ]
+      }
+    },
+    {
+      "kind": "game",
+      "id": "DG139",
+      "status": "disabled",
+      "decision": "去除",
+      "evaluated_in_version": "1.2.3",
+      "disabled_in_version": "1.2.6",
+      "rubric_version": "party-rubric-5",
+      "previous_ordinal": 85,
+      "scores": {
+        "rules": 3,
+        "start": 4,
+        "feedback": 1,
+        "pace": 3,
+        "distinction": 4
+      },
+      "flags": [
+        "game_no_loser"
+      ],
+      "reason": "人工复核确认不采用。模型意见：原位，一套四拍固定示范。主持人手势示四拍并漏敲第三拍，搭档恰在第三拍同时补拍才得分；漏补多补不指定谁受罚，约15–20秒。",
+      "score": 73.75,
+      "content": {
+        "id": "DG139",
+        "游戏名": "双拍留空",
+        "游戏玩法": "合作补上主持人故意漏的一拍。",
+        "详细玩法": [
+          "主持人用手势数四拍，只在第一、第二、第四拍敲桌。",
+          "两位玩家只在主持人停下的那一拍同时拍手。",
+          "补在第三拍且没有多拍，搭档得分。"
+        ],
+        "标签": [
+          "破冰",
+          "朋友",
+          "无需道具"
+        ],
+        "游戏提示建议": [
+          "第一轮用示例演示，超时可直接换人。"
+        ]
+      }
+    },
+    {
+      "kind": "game",
+      "id": "DG140",
+      "status": "disabled",
+      "decision": "去除",
+      "evaluated_in_version": "1.2.3",
+      "disabled_in_version": "1.2.6",
+      "rubric_version": "party-rubric-5",
+      "previous_ordinal": 86,
+      "scores": {
+        "rules": 3,
+        "start": 4,
+        "feedback": 1,
+        "pace": 3,
+        "distinction": 3
+      },
+      "flags": [
+        "game_no_loser"
+      ],
+      "reason": "人工复核确认不采用。模型意见：原位，有3个情绪选项和1句固定台词，演员暗选表演，大家倒数齐猜；猜对得分、演员收反馈，猜错或全没猜中时无输家，同为正确都仅得分。约16–24秒。",
+      "score": 70,
+      "content": {
+        "id": "DG140",
+        "游戏名": "表情三选一",
+        "游戏玩法": "把一句话演成指定情绪。",
+        "详细玩法": [
+          "演员从开心、惊讶、疑惑中悄悄选一个，用同一句「终于到了」表演。",
+          "全桌倒数后举 1、2、3 猜。",
+          "猜对者得分，演员得每位猜中的一次反馈。"
+        ],
+        "标签": [
+          "表演",
+          "破冰",
+          "朋友",
+          "无需道具"
+        ],
+        "游戏提示建议": [
+          "第一轮用示例演示，超时可直接换人。"
+        ]
+      }
+    },
+    {
+      "kind": "game",
+      "id": "DG141",
+      "status": "disabled",
+      "decision": "去除",
+      "evaluated_in_version": "1.2.3",
+      "disabled_in_version": "1.2.6",
+      "rubric_version": "party-rubric-5",
+      "previous_ordinal": 87,
+      "scores": {
+        "rules": 3,
+        "start": 4,
+        "feedback": 1,
+        "pace": 4,
+        "distinction": 3
+      },
+      "flags": [
+        "game_no_loser"
+      ],
+      "reason": "人工复核确认不采用。模型意见：原位，3个可直接用的目标和而非猜题。两人同出1–5指，一次相加等于6得分，偏离则无规定谁罚，未设平局；约10–15秒。",
+      "score": 75,
+      "content": {
+        "id": "DG141",
+        "游戏名": "单手找搭档",
+        "游戏玩法": "两人共同拼出指定手指数。",
+        "详细玩法": [
+          "主持人指定合计 6。",
+          "搭档不出声，两人同时各伸 1–5 根手指，只试一次。",
+          "两人手指相加恰好为 6 才得分，下轮可换成 5 或 7。"
+        ],
+        "标签": [
+          "默契",
+          "破冰",
+          "朋友",
+          "无需道具"
+        ],
+        "游戏提示建议": [
+          "第一轮用示例演示，超时可直接换人。"
+        ]
+      }
+    },
+    {
+      "kind": "game",
+      "id": "DG142",
+      "status": "disabled",
+      "decision": "去除",
+      "evaluated_in_version": "1.2.3",
+      "disabled_in_version": "1.2.6",
+      "rubric_version": "party-rubric-5",
+      "previous_ordinal": 88,
+      "scores": {
+        "rules": 2,
+        "start": 4,
+        "feedback": 1,
+        "pace": 3,
+        "distinction": 3
+      },
+      "flags": [
+        "host_judgment",
+        "game_no_loser"
+      ],
+      "reason": "人工复核确认不采用。模型意见：原位，1组冰块、热汤、空盘及相应三区。三人同拍指，错指可见，但“有争议换词”后未定谁输，第二组没有现成词；约16–25秒。",
+      "score": 63.75,
+      "content": {
+        "id": "DG142",
+        "游戏名": "桌上分区",
+        "游戏玩法": "凭方位合作把三个词放进对的位置。",
+        "详细玩法": [
+          "约定左边冷、右边热、中间室温。",
+          "主持人依次读冰块、热汤、空盘。",
+          "三人各负责一个词，在同一拍指区域。都对过关，有争议换词。"
+        ],
+        "标签": [
+          "破冰",
+          "朋友",
+          "无需道具"
+        ],
+        "游戏提示建议": [
+          "第一轮用示例演示，超时可直接换人。"
+        ]
+      }
+    },
+    {
+      "kind": "game",
+      "id": "DG143",
+      "status": "disabled",
+      "decision": "去除",
+      "evaluated_in_version": "1.2.3",
+      "disabled_in_version": "1.2.6",
+      "rubric_version": "party-rubric-5",
+      "previous_ordinal": 89,
+      "scores": {
+        "rules": 3,
+        "start": 4,
+        "feedback": 1,
+        "pace": 3,
+        "distinction": 3
+      },
+      "flags": [
+        "game_no_loser"
+      ],
+      "reason": "人工复核确认不采用。模型意见：原位，无题，主持人先猜一数，三到五人亮手指数，排序后取靠前中位，猜中加分。猜错仅换人、同分未规定；约13–20秒。",
+      "score": 70,
+      "content": {
+        "id": "DG143",
+        "游戏名": "投票猜中位",
+        "游戏玩法": "猜全桌最接近中间的一个数。",
+        "详细玩法": [
+          "三到五人同时比 1–5 根手指。",
+          "主持人开局先喊一个预测值，全桌亮牌后把手指数从小到大排。",
+          "取序号靠前的中间位，猜中则主持人得分，随即换人。"
+        ],
+        "标签": [
+          "猜测",
+          "破冰",
+          "朋友",
+          "无需道具"
+        ],
+        "游戏提示建议": [
+          "第一轮用示例演示，超时可直接换人。"
+        ]
+      }
+    },
+    {
+      "kind": "game",
+      "id": "DG145",
+      "status": "disabled",
+      "decision": "去除",
+      "evaluated_in_version": "1.2.3",
+      "disabled_in_version": "1.2.6",
+      "rubric_version": "party-rubric-5",
+      "previous_ordinal": 91,
+      "scores": {
+        "rules": 2,
+        "start": 1,
+        "feedback": 2,
+        "pace": 4,
+        "distinction": 2
+      },
+      "flags": [
+        "game_live_prompts",
+        "host_judgment"
+      ],
+      "reason": "人工复核确认不采用。模型意见：原位，卡有两道完整错词句。三秒内改一个词，答案钥匙或笔；标题说错动作而实际换工具，没写能否接受铅笔等或错答处置，约10–15秒；后续要现编。",
+      "score": 55,
+      "content": {
+        "id": "DG145",
+        "游戏名": "词义自动纠错",
+        "游戏玩法": "在一句话里找到故意放错的动作。",
+        "详细玩法": [
+          "主持人读「我用牙刷把门锁打开了」。",
+          "玩家三秒内说出应替换为「钥匙」，一次最多改一个词。",
+          "下一题用「我拿雨伞写了名字」，答出笔得分。"
+        ],
+        "标签": [
+          "破冰",
+          "朋友",
+          "无需道具"
+        ],
+        "游戏提示建议": [
+          "第一轮用示例演示，超时可直接换人。"
+        ]
+      }
+    },
+    {
+      "kind": "game",
+      "id": "DG147",
+      "status": "disabled",
+      "decision": "去除",
+      "evaluated_in_version": "1.2.3",
+      "disabled_in_version": "1.2.6",
+      "rubric_version": "party-rubric-5",
+      "previous_ordinal": 93,
+      "scores": {
+        "rules": 2,
+        "start": 4,
+        "feedback": 1,
+        "pace": 3,
+        "distinction": 3
+      },
+      "flags": [
+        "host_judgment",
+        "game_no_loser"
+      ],
+      "reason": "人工复核确认不采用。模型意见：可原位，3个完整表演候选；抽到打喷嚏只动眉嘴，余人三选一，猜对才换演员。没人猜中、谁抢先及终止限时未写，猜得顺约18–25秒。",
+      "score": 63.75,
+      "content": {
+        "id": "DG147",
+        "游戏名": "只能演局部",
+        "游戏玩法": "只用约定身体部位演一个主题。",
+        "详细玩法": [
+          "主持人念「猫洗脸、下雨、打喷嚏」，演员抽其一。",
+          "只用眉毛和嘴演，不能出声或动手。",
+          "其他人在给定三项里选，猜对后换演员。"
+        ],
+        "标签": [
+          "表演",
+          "破冰",
+          "朋友",
+          "无需道具"
+        ],
+        "游戏提示建议": [
+          "第一轮用示例演示，超时可直接换人。"
+        ]
+      }
+    },
+    {
+      "kind": "garden",
+      "id": "G089",
+      "status": "disabled",
+      "decision": "去除",
+      "evaluated_in_version": "1.2.3",
+      "disabled_in_version": "1.2.6",
+      "rubric_version": "party-rubric-5",
+      "previous_ordinal": 83,
+      "scores": {
+        "boundary": 2,
+        "answers": 3,
+        "judging": 3,
+        "variety": 2,
+        "topicFit": 4
+      },
+      "flags": [
+        "host_judgment"
+      ],
+      "reason": "人工复核确认不采用。模型意见：尺寸是可核属性，但是否适合当礼物取决于对象，任意小物都可争入。",
+      "score": 67.5,
+      "content": {
+        "id": "G089",
+        "title": "适合放进圣诞袜的小礼物",
+        "example": "糖果、钥匙扣",
+        "difficulty": "入门",
+        "themes": [
+          "圣诞节"
+        ]
+      }
+    },
+    {
+      "kind": "garden",
+      "id": "G105",
+      "status": "disabled",
+      "decision": "去除",
+      "evaluated_in_version": "1.2.3",
+      "disabled_in_version": "1.2.6",
+      "rubric_version": "party-rubric-5",
+      "previous_ordinal": 99,
+      "scores": {
+        "boundary": 2,
+        "answers": 3,
+        "judging": 2,
+        "variety": 2,
+        "topicFit": 3
+      },
+      "flags": [
+        "host_judgment"
+      ],
+      "reason": "人工复核确认不采用。模型意见：各家庭窗台布置差异大，温度计是否常摆也取决于用途，难统一判。",
+      "score": 60,
+      "content": {
+        "id": "G105",
+        "title": "常被摆在窗台上的小物件",
+        "example": "多肉盆栽、温度计",
+        "difficulty": "入门",
+        "themes": [
+          "大众热身"
+        ]
+      }
+    },
+    {
+      "kind": "garden",
+      "id": "G106",
+      "status": "disabled",
+      "decision": "去除",
+      "evaluated_in_version": "1.2.3",
+      "disabled_in_version": "1.2.6",
+      "rubric_version": "party-rubric-5",
+      "previous_ordinal": 100,
+      "scores": {
+        "boundary": 2,
+        "answers": 3,
+        "judging": 3,
+        "variety": 3,
+        "topicFit": 3
+      },
+      "flags": [
+        "host_judgment"
+      ],
+      "reason": "人工复核确认不采用。模型意见：课本、水壶说明按可认领物件，但上学会不会贴标签差异很大。",
+      "score": 67.5,
+      "content": {
+        "id": "G106",
+        "title": "上学时会贴标签写名字的物品",
+        "example": "课本、水壶",
+        "difficulty": "入门",
+        "themes": [
+          "大众热身"
+        ]
+      }
+    },
+    {
+      "kind": "garden",
+      "id": "G122",
+      "status": "disabled",
+      "decision": "去除",
+      "evaluated_in_version": "1.2.3",
+      "disabled_in_version": "1.2.6",
+      "rubric_version": "party-rubric-5",
+      "previous_ordinal": 116,
+      "scores": {
+        "boundary": 2,
+        "answers": 3,
+        "judging": 3,
+        "variety": 2,
+        "topicFit": 4
+      },
+      "flags": [
+        "host_judgment"
+      ],
+      "reason": "人工复核确认不采用。模型意见：裤兜尺寸和工具大小均不固定，容易变成能否想象塞进去。",
+      "score": 67.5,
+      "content": {
+        "id": "G122",
+        "title": "能装在裤兜里的工具",
+        "example": "小卷尺、指甲刀",
+        "difficulty": "入门",
+        "themes": [
+          "大众热身"
+        ]
+      }
+    },
+    {
+      "kind": "garden",
+      "id": "G150",
+      "status": "disabled",
+      "decision": "去除",
+      "evaluated_in_version": "1.2.3",
+      "disabled_in_version": "1.2.6",
+      "rubric_version": "party-rubric-5",
+      "previous_ordinal": 144,
+      "scores": {
+        "boundary": 2,
+        "answers": 3,
+        "judging": 2,
+        "variety": 3,
+        "topicFit": 4
+      },
+      "flags": [
+        "host_judgment"
+      ],
+      "reason": "人工复核确认不采用。模型意见：两例需冷藏后切块合理，但切片或单份摆盘取决做法，入门易卡。",
+      "score": 65,
+      "content": {
+        "id": "G150",
+        "title": "适合冷藏后切块吃的甜品",
+        "example": "芝士蛋糕、椰汁糕",
+        "difficulty": "入门",
+        "themes": [
+          "吃喝"
+        ]
+      }
+    },
+    {
+      "kind": "garden",
+      "id": "G157",
+      "status": "disabled",
+      "decision": "去除",
+      "evaluated_in_version": "1.2.3",
+      "disabled_in_version": "1.2.6",
+      "rubric_version": "party-rubric-5",
+      "previous_ordinal": 151,
+      "scores": {
+        "boundary": 2,
+        "answers": 3,
+        "judging": 2,
+        "variety": 3,
+        "topicFit": 4
+      },
+      "flags": [
+        "host_judgment"
+      ],
+      "reason": "人工复核确认不采用。模型意见：小笼包锅贴可蘸醋也可不蘸，判常要还是可选会摩擦。",
+      "score": 65,
+      "content": {
+        "id": "G157",
+        "title": "吃之前常要蘸料的小吃",
+        "example": "小笼包、锅贴",
+        "difficulty": "入门",
+        "themes": [
+          "吃喝"
+        ]
+      }
+    },
+    {
+      "kind": "garden",
+      "id": "G160",
+      "status": "disabled",
+      "decision": "去除",
+      "evaluated_in_version": "1.2.3",
+      "disabled_in_version": "1.2.6",
+      "rubric_version": "party-rubric-5",
+      "previous_ordinal": 154,
+      "scores": {
+        "boundary": 2,
+        "answers": 3,
+        "judging": 2,
+        "variety": 3,
+        "topicFit": 4
+      },
+      "flags": [
+        "host_judgment"
+      ],
+      "reason": "人工复核确认不采用。模型意见：千层糕可分切，发糕也可掰开；蒸后切片取决卖法，答词数量少。",
+      "score": 65,
+      "content": {
+        "id": "G160",
+        "title": "通常蒸熟后切片吃的点心",
+        "example": "千层糕、红糖发糕",
+        "difficulty": "入门",
+        "themes": [
+          "吃喝"
+        ]
+      }
+    },
+    {
+      "kind": "garden",
+      "id": "G200",
+      "status": "disabled",
+      "decision": "去除",
+      "evaluated_in_version": "1.2.3",
+      "disabled_in_version": "1.2.6",
+      "rubric_version": "party-rubric-5",
+      "previous_ordinal": 194,
+      "scores": {
+        "boundary": 2,
+        "answers": 2,
+        "judging": 1,
+        "variety": 3,
+        "topicFit": 4
+      },
+      "flags": [
+        "host_judgment"
+      ],
+      "reason": "人工复核确认不采用。模型意见：砂石是自然路面，湿滑木板通常为人工铺设，天然属性无法一致判。",
+      "score": 52.5,
+      "content": {
+        "id": "G200",
+        "title": "去徒步会注意的自然地面",
+        "example": "砂石路面、湿滑木板",
+        "difficulty": "入门",
+        "themes": [
+          "生活出行"
+        ]
+      }
+    },
+    {
+      "kind": "garden",
+      "id": "G207",
+      "status": "disabled",
+      "decision": "去除",
+      "evaluated_in_version": "1.2.3",
+      "disabled_in_version": "1.2.6",
+      "rubric_version": "party-rubric-5",
+      "previous_ordinal": 201,
+      "scores": {
+        "boundary": 2,
+        "answers": 3,
+        "judging": 2,
+        "variety": 3,
+        "topicFit": 4
+      },
+      "flags": [
+        "host_judgment"
+      ],
+      "reason": "人工复核确认不采用。模型意见：防皱袋算护理还是收纳会争议，短途和随身条件使常见答词偏少。",
+      "score": 65,
+      "content": {
+        "id": "G207",
+        "title": "适合短途出差随身带的衣物护理用品",
+        "example": "迷你粘毛滚、防皱衣物袋",
+        "difficulty": "入门",
+        "themes": [
+          "生活出行"
+        ]
+      }
+    },
+    {
+      "kind": "garden",
+      "id": "G259",
+      "status": "disabled",
+      "decision": "去除",
+      "evaluated_in_version": "1.2.3",
+      "disabled_in_version": "1.2.6",
+      "rubric_version": "party-rubric-5",
+      "previous_ordinal": 253,
+      "scores": {
+        "boundary": 2,
+        "answers": 3,
+        "judging": 2,
+        "variety": 3,
+        "topicFit": 4
+      },
+      "flags": [
+        "host_judgment"
+      ],
+      "reason": "人工复核确认不采用。模型意见：打伞要持伞，握手是握对方手；手持动作和普通用手动作的界线混乱。",
+      "score": 65,
+      "content": {
+        "id": "G259",
+        "title": "带手持动作的双字词",
+        "example": "握手、打伞",
+        "difficulty": "进阶",
+        "themes": [
+          "文字挑战"
+        ]
+      }
+    },
+    {
+      "kind": "garden",
+      "id": "G383",
+      "status": "disabled",
+      "decision": "去除",
+      "evaluated_in_version": "1.2.3",
+      "disabled_in_version": "1.2.6",
+      "rubric_version": "party-rubric-5",
+      "previous_ordinal": 377,
+      "scores": {
+        "boundary": 2,
+        "answers": 3,
+        "judging": 3,
+        "variety": 3,
+        "topicFit": 3
+      },
+      "flags": [
+        "host_judgment"
+      ],
+      "reason": "人工复核确认不采用。模型意见：门把扶手都能挂，而任何合适的突出点也可假设悬挂，假日特征弱。",
+      "score": 67.5,
+      "content": {
+        "id": "G383",
+        "title": "假日走廊可以用的挂饰位置",
+        "example": "门把、楼梯扶手",
+        "difficulty": "进阶",
+        "themes": [
+          "圣诞节"
+        ]
+      }
+    },
+    {
+      "kind": "garden",
+      "id": "G402",
+      "status": "disabled",
+      "decision": "去除",
+      "evaluated_in_version": "1.2.3",
+      "disabled_in_version": "1.2.6",
+      "rubric_version": "party-rubric-5",
+      "previous_ordinal": 396,
+      "scores": {
+        "boundary": 2,
+        "answers": 3,
+        "judging": 3,
+        "variety": 3,
+        "topicFit": 3
+      },
+      "flags": [
+        "host_judgment"
+      ],
+      "reason": "人工复核确认不采用。模型意见：树旁窗边是取景位，但其他位置是否常选取决家庭，假日也未限定圣诞。",
+      "score": 67.5,
+      "content": {
+        "id": "G402",
+        "title": "做假日家人合照常选的取景位置",
+        "example": "圣诞树旁、挂灯的窗边",
+        "difficulty": "进阶",
+        "themes": [
+          "圣诞节"
+        ]
+      }
+    },
+    {
+      "kind": "quick",
+      "id": "Q132",
+      "status": "disabled",
+      "decision": "去除",
+      "evaluated_in_version": "1.2.3",
+      "disabled_in_version": "1.2.6",
+      "rubric_version": "party-rubric-5",
+      "previous_ordinal": 56,
+      "scores": {
+        "oral": 3,
+        "tradeoff": 2,
+        "variety": 2,
+        "access": 4
+      },
+      "flags": [],
+      "reason": "人工复核确认不采用。模型意见：明信片也是纪念品，两个选项有包含关系。",
+      "score": 66.25,
+      "content": {
+        "id": "Q132",
+        "question": "带回家的东西选？",
+        "scene": "快问快答找默契",
+        "spice_level": 0,
+        "abstraction_level": 0,
+        "player_count": "3人以上",
+        "values_question": false,
+        "answer_type": "A_OR_B",
+        "option_a": "纪念品",
+        "option_b": "明信片",
+        "option_c": "",
+        "option_d": "",
+        "correct_option": "",
+        "explanation": ""
+      }
+    },
+    {
+      "kind": "quick",
+      "id": "Q704",
+      "status": "disabled",
+      "decision": "去除",
+      "evaluated_in_version": "1.2.3",
+      "disabled_in_version": "1.2.6",
+      "rubric_version": "party-rubric-5",
+      "previous_ordinal": 113,
+      "scores": {
+        "oral": 3,
+        "tradeoff": 4,
+        "variety": 1,
+        "access": 4
+      },
+      "flags": [
+        "duplicate"
+      ],
+      "reason": "人工复核确认不采用。模型意见：等位吃招牌与马上吃次选的取舍和 Q310 的夜市长队题实质相同。保留场景更具体的 Q310。",
+      "score": 75,
+      "content": {
+        "question": "出去吃饭碰上这两种选择，你选哪边？",
+        "scene": "快问快答找默契",
+        "spice_level": 0,
+        "abstraction_level": 0,
+        "player_count": "3人以上",
+        "values_question": false,
+        "answer_type": "A_OR_B",
+        "option_a": "等位吃招牌",
+        "option_b": "不用等吃次选",
+        "option_c": "",
+        "option_d": "",
+        "correct_option": "",
+        "explanation": "",
+        "id": "Q704"
+      }
+    },
+    {
+      "kind": "quick",
+      "id": "Q741",
+      "status": "disabled",
+      "decision": "去除",
+      "evaluated_in_version": "1.2.3",
+      "disabled_in_version": "1.2.6",
+      "rubric_version": "party-rubric-5",
+      "previous_ordinal": 150,
+      "scores": {
+        "oral": 3,
+        "tradeoff": 1,
+        "variety": 4,
+        "access": 3
+      },
+      "flags": [],
+      "reason": "人工复核确认不采用。模型意见：饭焦和菜软是不同食物的程度，未说选择的代价或为什么只能选一个。",
+      "score": 66.25,
+      "content": {
+        "question": "在厨房里，你更倾向哪种做法？",
+        "scene": "快问快答找默契",
+        "spice_level": 0,
+        "abstraction_level": 0,
+        "player_count": "3人以上",
+        "values_question": false,
+        "answer_type": "A_OR_B",
+        "option_a": "饭焦一点",
+        "option_b": "菜软一点",
+        "option_c": "",
+        "option_d": "",
+        "correct_option": "",
+        "explanation": "",
+        "id": "Q741"
+      }
+    },
+    {
+      "kind": "quick",
+      "id": "Q946",
+      "status": "disabled",
+      "decision": "去除",
+      "evaluated_in_version": "1.2.3",
+      "disabled_in_version": "1.2.6",
+      "rubric_version": "party-rubric-5",
+      "previous_ordinal": 355,
+      "scores": {
+        "oral": 3,
+        "tradeoff": 2,
+        "variety": 4,
+        "access": 2
+      },
+      "flags": [],
+      "reason": "人工复核确认不采用。模型意见：只捏杯和烧盘不在制作同阶段，且普通玩家没有烧制条件。",
+      "score": 68.75,
+      "content": {
+        "question": "留出一下午做点手工，你会怎么选？",
+        "scene": "快问快答找默契",
+        "spice_level": 0,
+        "abstraction_level": 0,
+        "player_count": "3人以上",
+        "values_question": false,
+        "answer_type": "A_OR_B",
+        "option_a": "捏陶杯",
+        "option_b": "烧制一块小盘",
+        "option_c": "",
+        "option_d": "",
+        "correct_option": "",
+        "explanation": "",
+        "id": "Q946"
+      }
+    },
+    {
+      "kind": "game",
+      "id": "DG159",
+      "status": "disabled",
+      "decision": "去除",
+      "previous_version": "1.2.9",
+      "disabled_in_version": "1.2.10",
+      "rubric_version": "party-rubric-5",
+      "score": null,
+      "reason": "接落尺须使用轻质直尺及可读刻度。筷子可以下落，但无法公平比较接住的位置。",
+      "content": {
+        "id": "DG159",
+        "游戏名": "接落尺",
+        "游戏玩法": "两人各接一次下落的直尺，尺下落更远的人输。",
+        "详细玩法": [
+          "两位玩家坐着轮流试。主持人竖拿一把轻质直尺，零刻度在下，玩家拇指和食指隔着尺子对准零刻度，先别碰尺。",
+          "主持人在三秒内松手，玩家只用两指接尺。记录手指夹住的刻度。两人各一次，用同一把尺、同一起点和相同指距。",
+          "提前碰尺或没接住记失败。只有一人失败时该人输，两人都失败则都输。两人都接住时，刻度较大的人输，刻度相同则平局。"
+        ],
+        "标签": [
+          "反应",
+          "挑战",
+          "竞技",
+          "朋友",
+          "3人以上",
+          "需自备道具"
+        ],
+        "游戏提示建议": [
+          "坐在桌边，让尺掉在空桌面上。以零刻度作为每次开始的位置。"
+        ]
+      }
+    },
+    {
+      "kind": "game",
+      "id": "DG152",
+      "status": "disabled",
+      "decision": "去除",
+      "previous_version": "1.2.9",
+      "disabled_in_version": "1.2.10",
+      "rubric_version": "party-rubric-5",
+      "score": null,
+      "reason": "须找到两枚同面额硬币。现有瓶盖未必能像硬币一样在边缘持续转动，无法照原规则比较。",
+      "content": {
+        "id": "DG152",
+        "游戏名": "硬币倒得快",
+        "游戏玩法": "两枚同面额硬币一起转，先平躺的人受罚。",
+        "详细玩法": [
+          "两人各用一枚同面额硬币，分开摆在平整桌面。",
+          "听到「三、二、一」后，各用一只手把自己的硬币转起来，之后不能再碰。",
+          "没转起来或硬币先完全平躺的人受罚。十秒内都没倒，或看不出先后时，两人一起受罚。"
+        ],
+        "标签": [
+          "挑战",
+          "竞技",
+          "朋友",
+          "2人可玩",
+          "需自备道具"
+        ],
+        "游戏提示建议": [
+          "用两枚相同硬币，留开各自的转动空间。"
+        ]
+      }
+    },
+    {
+      "kind": "game",
+      "id": "DG156",
+      "status": "disabled",
+      "decision": "去除",
+      "previous_version": "1.2.9",
+      "disabled_in_version": "1.2.10",
+      "rubric_version": "party-rubric-5",
+      "score": null,
+      "reason": "须有可留痕纸张和两支不同颜色的笔。场地通常无这一套用品，改用手机还需要单独的绘图与比较流程。",
+      "content": {
+        "id": "DG156",
+        "游戏名": "闭眼一笔归位",
+        "游戏玩法": "闭眼用笔回到起点，终点偏得更远的人受罚。",
+        "详细玩法": [
+          "纸上点一个起点，两名玩家各用不同颜色的笔。",
+          "两人轮流，先把笔尖放到起点，再闭眼连续画一个圈。五秒内必须停笔并睁眼，不能修改。",
+          "提前睁眼或超时的人受罚。都合规则比较笔迹终点到原点，离得远的人受罚。肉眼无法区分时两人一起受罚。"
+        ],
+        "标签": [
+          "挑战",
+          "竞技",
+          "朋友",
+          "2人可玩",
+          "需自备道具"
+        ],
+        "游戏提示建议": [
+          "纸平放在桌上，玩家保持坐姿。"
+        ]
+      }
+    },
+    {
+      "kind": "game",
+      "id": "DG157",
+      "status": "disabled",
+      "decision": "去除",
+      "previous_version": "1.2.9",
+      "disabled_in_version": "1.2.10",
+      "rubric_version": "party-rubric-5",
+      "score": null,
+      "reason": "须有两只尺寸相近且底部平整的粗笔帽或同规格橡皮，桌边常用物品无法可靠复现单指竖立。",
+      "content": {
+        "id": "DG157",
+        "游戏名": "桌边竖笔",
+        "游戏玩法": "单手竖起笔帽，三秒内立不住的人受罚。",
+        "详细玩法": [
+          "两个人各拿一个底部平整、尺寸相近的粗笔帽，让它先横躺在空桌面上。",
+          "听到开始后各用一根手指扶起自己的笔帽，让它竖在桌上并离手。",
+          "三秒内没立住、借用第二根手指或碰别人道具就受罚。两边都立住时，离手较迟的人受罚。看不出先后则两人一起受罚。"
+        ],
+        "标签": [
+          "挑战",
+          "竞技",
+          "朋友",
+          "2人可玩",
+          "需自备道具"
+        ],
+        "游戏提示建议": [
+          "笔帽不易站立时，可用同规格、能立住的两块橡皮。"
+        ]
+      }
+    },
+    {
+      "kind": "game",
+      "id": "DG161",
+      "status": "disabled",
+      "decision": "去除",
+      "previous_version": "1.2.9",
+      "disabled_in_version": "1.2.10",
+      "rubric_version": "party-rubric-5",
+      "score": null,
+      "reason": "须四枚相同的大回形针。可扣接并提起的同类小物件在目标场地难以现场取得。",
+      "content": {
+        "id": "DG161",
+        "游戏名": "回形针接链",
+        "游戏玩法": "把四枚回形针钩成一条不脱落的链。",
+        "详细玩法": [
+          "一位挑战者坐着，桌上平放四个相同的大回形针，开始前彼此分开。",
+          "听到开始后，可用双手依次把四枚钩在一起，呈一字链。",
+          "八秒内捏住一端提起、其余三枚都吊在链上就过关；超时或提起时脱落则输。"
+        ],
+        "标签": [
+          "朋友",
+          "挑战",
+          "2人可玩",
+          "需自备道具"
+        ],
+        "游戏提示建议": [
+          "别用本来就互相扣住的回形针。"
+        ]
+      }
+    },
+    {
+      "kind": "game",
+      "id": "DG166",
+      "status": "disabled",
+      "decision": "去除",
+      "previous_version": "1.2.9",
+      "disabled_in_version": "1.2.10",
+      "rubric_version": "party-rubric-5",
+      "score": null,
+      "reason": "须三枚乒乓球并可区分其中一枚。纸团的滚动和受风行为差异过大。",
+      "content": {
+        "id": "DG166",
+        "游戏名": "吹走旁球",
+        "游戏玩法": "吹走三颗球里两颗同色球，让剩下那颗留在盘中。",
+        "详细玩法": [
+          "挑战者坐着，桌上放一只无尖边平盘。盘内两颗白乒乓球在靠边处，一颗橙球放在盘心。",
+          "手不碰道具，只能用气吹，让两颗白球出盘，橙球留在盘里。",
+          "六秒到，两颗白球都出了盘且橙球还在盘内就过关，否则输。橙球一出盘即输。"
+        ],
+        "标签": [
+          "朋友",
+          "挑战",
+          "2人可玩",
+          "需自备道具"
+        ],
+        "游戏提示建议": [
+          "可用一小条胶带给橙球做色标。"
+        ]
+      }
+    },
+    {
+      "kind": "game",
+      "id": "DG169",
+      "status": "disabled",
+      "decision": "去除",
+      "previous_version": "1.2.9",
+      "disabled_in_version": "1.2.10",
+      "rubric_version": "party-rubric-5",
+      "score": null,
+      "reason": "须一双厚隔热手套限制手指动作。服务方的厨房用品无法作为桌边可用道具。",
+      "content": {
+        "id": "DG169",
+        "游戏名": "戴手套拆纸",
+        "游戏玩法": "戴厚手套拆开纸包，让包里的瓶盖露出来。",
+        "详细玩法": [
+          "挑战者坐着，两手各戴一只隔热手套。桌上有一个用一张便签包裹的塑料瓶盖，纸包不粘胶。",
+          "只用戴手套的手展开纸包，不能用嘴、桌沿或者脱手套。",
+          "七秒内瓶盖和纸完全分离则过关；撕纸可算，违规或超时则输。"
+        ],
+        "标签": [
+          "朋友",
+          "挑战",
+          "2人可玩",
+          "需自备道具"
+        ],
+        "游戏提示建议": [
+          "赛前只把纸向内折两次压住盖。"
+        ]
+      }
+    },
+    {
+      "kind": "game",
+      "id": "DG170",
+      "status": "disabled",
+      "decision": "去除",
+      "previous_version": "1.2.9",
+      "disabled_in_version": "1.2.10",
+      "rubric_version": "party-rubric-5",
+      "score": null,
+      "reason": "须三张折后有支撑力且能保持形状的硬卡。纸巾或菜单不足以复现原本的叠层结构。",
+      "content": {
+        "id": "DG170",
+        "游戏名": "两层纸楼",
+        "游戏玩法": "用折好的卡片和一张平卡立起两层小楼。",
+        "详细玩法": [
+          "挑战者就座。桌上放两个各对折成倒 V 的硬卡片、一张没折的平卡。",
+          "让第一个倒 V 立桌作底；把平卡架在它上端；再把第二个倒 V 立在平卡上。",
+          "十秒内全离手后撑住一秒过关。任一卡倒下时可在计时内重摆，超时则输。"
+        ],
+        "标签": [
+          "朋友",
+          "挑战",
+          "2人可玩",
+          "需自备道具"
+        ],
+        "游戏提示建议": [
+          "折痕和卡面展平，只有三张卡借力。"
+        ]
+      }
+    },
+    {
+      "kind": "game",
+      "id": "DG175",
+      "status": "disabled",
+      "decision": "去除",
+      "previous_version": "1.2.9",
+      "disabled_in_version": "1.2.10",
+      "rubric_version": "party-rubric-5",
+      "score": null,
+      "reason": "须两张能贴在手背且可轻甩脱落的便利贴。餐巾纸既不自粘，也无法稳定判定。",
+      "content": {
+        "id": "DG175",
+        "游戏名": "甩掉两个便利贴",
+        "游戏玩法": "不碰贴纸，只靠甩动让两张便利贴飘落。",
+        "详细玩法": [
+          "挑战者坐着，把两张新便利贴各贴在一只手背上，摩擦一次压平。",
+          "从手自然放桌边开始，听到开始后双手在面前轻甩，不能拍桌、互拍或用手指揭。",
+          "五秒内两张便利贴都完全离手落下过关。超时、擦桌或用手揭则输。"
+        ],
+        "标签": [
+          "朋友",
+          "挑战",
+          "2人可玩",
+          "需自备道具"
+        ],
+        "游戏提示建议": [
+          "仅连续甩手，保持与邻座一掌距离。"
+        ]
+      }
+    },
+    {
+      "kind": "game",
+      "id": "DG187",
+      "status": "disabled",
+      "decision": "去除",
+      "previous_version": "1.2.9",
+      "disabled_in_version": "1.2.10",
+      "rubric_version": "party-rubric-5",
+      "score": null,
+      "reason": "须两条能自行粘成环的宽纸条。普通纸巾无粘性，现场打结会改变挑战动作。",
+      "content": {
+        "id": "DG187",
+        "游戏名": "两圈纸链",
+        "游戏玩法": "把第二条纸穿进首个纸环，再固定成相互套住的两环。",
+        "详细玩法": [
+          "挑战者坐着，桌上两条可直接粘合的宽便利贴纸条。一条先粘成一圈，另一条平放。",
+          "拿平放那条从第一环中穿过，再把自己的两端粘住成为第二圈。",
+          "六秒内提起一圈、两环相扣且悬空一秒则过关。脱开或超时则输。"
+        ],
+        "标签": [
+          "朋友",
+          "挑战",
+          "2人可玩",
+          "需自备道具"
+        ],
+        "游戏提示建议": [
+          "第二条须先穿再粘。"
+        ]
+      }
+    },
+    {
+      "kind": "game",
+      "id": "DG194",
+      "status": "disabled",
+      "decision": "去除",
+      "previous_version": "1.2.9",
+      "disabled_in_version": "1.2.10",
+      "rubric_version": "party-rubric-5",
+      "score": null,
+      "reason": "须两颗同大小、能稳定滚动和碰撞的玻璃珠或塑料珠。纸团或瓶盖不能照原规则滚动撞击。",
+      "content": {
+        "id": "DG194",
+        "游戏名": "拨球撞开目标",
+        "游戏玩法": "用玻璃珠撞出圆内的目标珠，自己的球要留在圈内。",
+        "详细玩法": [
+          "挑战者坐着。在摊平的一张纸上画手掌宽圆，两颗同大小玻璃珠，一颗静放圆心，另一颗放圆外一指处。",
+          "一根指头轻拨外面的珠一次，让珠贴纸滚，不能把珠按进圆。",
+          "目标珠最后完全离圈且击打珠停在圈内即过关；五秒未出手、落纸外或压线都输。"
+        ],
+        "标签": [
+          "朋友",
+          "挑战",
+          "2人可玩",
+          "需自备道具"
+        ],
+        "游戏提示建议": [
+          "可以用两颗大小相同的塑料珠代替。"
+        ]
+      }
+    },
+    {
+      "kind": "game",
+      "id": "DG208",
+      "status": "disabled",
+      "decision": "去除",
+      "previous_version": "1.2.9",
+      "disabled_in_version": "1.2.10",
+      "rubric_version": "party-rubric-5",
+      "score": null,
+      "reason": "须一颗能在桌面稳定弹跳的乒乓球。纸团不能替代规定的一次触桌反弹。",
+      "content": {
+        "id": "DG208",
+        "游戏名": "弹球杯接",
+        "游戏玩法": "把乒乓球弹一次桌再用手里的杯接住。",
+        "详细玩法": [
+          "挑战者坐着，一手拿空纸杯，一手拿乒乓球，球悬在自己桌面上一掌之内。",
+          "听到开始立刻松开拿球的手。球弹一下桌面后用另一只手的空杯移动接住。",
+          "三秒内完整落进杯且未弹出就过关；球多触桌一次、没接到或超时则输。"
+        ],
+        "标签": [
+          "朋友",
+          "挑战",
+          "2人可玩",
+          "需自备道具"
+        ],
+        "游戏提示建议": [
+          "只许一次松手，不用摆放投球的固定目标。"
+        ]
+      }
+    }
+  ]
+}

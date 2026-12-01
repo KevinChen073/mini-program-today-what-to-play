@@ -1,0 +1,540 @@
+{
+  "rubricVersion": "party-rubric-3",
+  "evaluator": "Codex GPT-6",
+  "comparisons": [
+    {
+      "original": {
+        "id": "Q002",
+        "kind": "question",
+        "fingerprint": "4989fa7455fb07604c7d740498f8ae7cdcf35fdc963debdb556fc70c371d9849",
+        "title": "在场的人里，有人符合你的理想型吗？",
+        "scores": {
+          "oral": 4,
+          "tension": 4,
+          "comfort": 1,
+          "binary": 4
+        },
+        "flags": [],
+        "reason": "原版把线索指向在场的人，小局容易猜到是谁。",
+        "score": 81.25,
+        "action": "review",
+        "status": "revise",
+        "revisionNote": "已在本地改写，见改版评分。"
+      },
+      "revised": {
+        "id": "Q002",
+        "kind": "question",
+        "fingerprint": "b59a618330dda7c6879154f8a0109cf59df6ab30993cc39f0bddaf0329fbc9a6",
+        "title": "你曾在一次聚会里遇到过符合自己理想型的人吗？",
+        "scores": {
+          "oral": 4,
+          "tension": 3,
+          "comfort": 4,
+          "binary": 4
+        },
+        "flags": [],
+        "reason": "改成过去某次聚会的经历，仍有话题性，作答压力更小。",
+        "score": 92.5,
+        "action": "admit"
+      }
+    },
+    {
+      "original": {
+        "id": "Q004",
+        "kind": "question",
+        "fingerprint": "3187bbc49046d7cc06de38c6a4997f66482a418e237ffaf13eec0e8308da4433",
+        "title": "你曾经为了引起某个人注意，故意发过一条动态吗？",
+        "scores": {
+          "oral": 2,
+          "tension": 4,
+          "comfort": 4,
+          "binary": 3
+        },
+        "flags": [],
+        "reason": "发动态通常已包含一定的被看见意愿，“引某人注意”又要求玩家给自己过去的动机划线。上轮满分高估了理解一致性。",
+        "score": 82.5,
+        "action": "review",
+        "status": "revise",
+        "revisionNote": "已在本地改写，见改版评分。"
+      },
+      "revised": {
+        "id": "Q004",
+        "kind": "question",
+        "fingerprint": "3eccac86e835cbb7d0a2c3621bd7217e3753084c6ffee68b3e48051c52dbc06e",
+        "title": "你有没有把某条动态设为仅某一个人可见？",
+        "scores": {
+          "oral": 4,
+          "tension": 4,
+          "comfort": 4,
+          "binary": 4
+        },
+        "flags": [],
+        "reason": "改问是否设置过仅一人可见，每个人按实际操作回答，不必猜自己的动机。",
+        "score": 100,
+        "action": "admit"
+      }
+    },
+    {
+      "original": {
+        "id": "DG008",
+        "kind": "game",
+        "fingerprint": "74f883b0373b416b594146b13c2fb0eda2456b00251997caafc40ed95f56d629",
+        "title": "大西瓜小西瓜",
+        "scores": {
+          "rules": 3,
+          "start": 4,
+          "feedback": 4,
+          "pace": 4,
+          "distinction": 2
+        },
+        "flags": [],
+        "reason": "原版提到大小交替，但首位与每位玩家不得自行选口令的约束不够突出，规则分由 4 改为 3。",
+        "score": 86.25,
+        "action": "admit",
+        "status": "revise",
+        "revisionNote": "已在本地改写，见改版评分。"
+      },
+      "revised": {
+        "id": "DG008",
+        "kind": "game",
+        "fingerprint": "14737308520ac4ebb86cb77464bef0c1a8e7860c6de498d83ee1603a6d0c6197",
+        "title": "大西瓜小西瓜",
+        "scores": {
+          "rules": 4,
+          "start": 4,
+          "feedback": 4,
+          "pace": 4,
+          "distinction": 2
+        },
+        "flags": [],
+        "reason": "指定首位喊大，之后每位必须接相反口令；一直喊大到该喊小时立即判错。",
+        "score": 92.5,
+        "action": "admit"
+      }
+    }
+  ],
+  "records": [
+    {
+      "id": "Q010",
+      "kind": "question",
+      "fingerprint": "5ad78523be6b68b38d2788d4388cc87efee20363311d0b9f11a6a339b800697e",
+      "title": "如果今晚遇到理想型，你会主动要联系方式吗？",
+      "scores": {
+        "oral": 4,
+        "tension": 4,
+        "comfort": 3,
+        "binary": 4
+      },
+      "flags": [],
+      "reason": "晚上的聚会设定有代入感，动作也明确。现场设定为假设，主持人无需追问对象。",
+      "score": 93.75,
+      "action": "admit"
+    },
+    {
+      "id": "Q011",
+      "kind": "question",
+      "fingerprint": "2e9d455c1ce7274aac07416ed7b7322aad445bea7089969b3942d8bea1088436",
+      "title": "你曾经对不该心动的人心动过吗？",
+      "scores": {
+        "oral": 2,
+        "tension": 4,
+        "comfort": 2,
+        "binary": 1
+      },
+      "flags": [],
+      "reason": "“不该”把职场、友情和既有关系混到一起，玩家会按不同定义投票。",
+      "score": 60,
+      "action": "reject",
+      "status": "revise",
+      "revisionNote": "锁定一种情境，例如「你曾对好友喜欢的人心动过吗？」"
+    },
+    {
+      "id": "Q012",
+      "kind": "question",
+      "fingerprint": "50b550997ca2c0a2495cc03b051a2025146412f12885f7b1c8f2789227eda4cf",
+      "title": "你曾经故意晚回消息，想显得自己没那么在意吗？",
+      "scores": {
+        "oral": 3,
+        "tension": 4,
+        "comfort": 4,
+        "binary": 3
+      },
+      "flags": [],
+      "reason": "晚回消息具体，后半句仍依赖对自己动机的归因。",
+      "score": 88.75,
+      "action": "admit",
+      "status": "revise",
+      "revisionNote": "改为「你曾看到消息后，特意等半小时以上才回吗？」并复评张力。"
+    },
+    {
+      "id": "Q013",
+      "kind": "question",
+      "fingerprint": "6330295c49bf07cdff20c7994e2260ec591f877e0404f449e6123754cd4b84a8",
+      "title": "你会因为一个人的声音好听而迅速加分吗？",
+      "scores": {
+        "oral": 3,
+        "tension": 3,
+        "comfort": 4,
+        "binary": 3
+      },
+      "flags": [],
+      "reason": "普适热身题，尺度合适。“迅速加分”是比喻，不同玩家理解时间略不同。",
+      "score": 81.25,
+      "action": "review"
+    },
+    {
+      "id": "Q014",
+      "kind": "question",
+      "fingerprint": "1faa4c318e29f97adf99d2b746c52197677d679878ab6306c3fe952c6a637b74",
+      "title": "你曾经在认识一周内就想过和对方谈恋爱吗？",
+      "scores": {
+        "oral": 4,
+        "tension": 4,
+        "comfort": 4,
+        "binary": 4
+      },
+      "flags": [],
+      "reason": "认识一周是清楚边界，答是或否都合理，也不涉及指认在场的人。",
+      "score": 100,
+      "action": "admit"
+    },
+    {
+      "id": "Q015",
+      "kind": "question",
+      "fingerprint": "4972312e8fd441bd213f26458139437f58dc18ed617203ef2b2a5836d74d3e72",
+      "title": "你能一眼看出谁正在暗恋某个人吗？",
+      "scores": {
+        "oral": 3,
+        "tension": 3,
+        "comfort": 4,
+        "binary": 2
+      },
+      "flags": [],
+      "reason": "“能一眼看出”很难验证，容易变成对直觉的自评。",
+      "score": 76.25,
+      "action": "review",
+      "status": "revise",
+      "revisionNote": "改问「你曾提前猜中朋友暗恋谁，后来对方亲口确认吗？」"
+    },
+    {
+      "id": "DG006",
+      "kind": "game",
+      "fingerprint": "62eb2e1feaf1573e9c05f9213b31e45945cf79f0dbbcf5c18f7e76a28a6374c7",
+      "title": "答非所问",
+      "scores": {
+        "rules": 3,
+        "start": 2,
+        "feedback": 3,
+        "pace": 4,
+        "distinction": 3
+      },
+      "flags": [],
+      "reason": "现场反差好笑，三秒使回合很短。每个人要临时出题，“相关”的边界也要裁定。",
+      "score": 75,
+      "action": "review",
+      "status": "revise",
+      "revisionNote": "先给几道轮换用的固定问题，明确追问或谐音算不算。"
+    },
+    {
+      "id": "DG009",
+      "kind": "game",
+      "fingerprint": "f6af0a9d11adaf54229bedcd6f662ecf692e2f85525e07846c74129f67dd8781",
+      "title": "开火车",
+      "scores": {
+        "rules": 2,
+        "start": 2,
+        "feedback": 3,
+        "pace": 3,
+        "distinction": 3
+      },
+      "flags": [],
+      "reason": "六人局需要先记全桌城市，同一口令重复较长，开局成本偏高。",
+      "score": 63.75,
+      "action": "reject",
+      "status": "revise",
+      "revisionNote": "用座位号代替临时城市，先用一句口令试一圈。"
+    },
+    {
+      "id": "DG011",
+      "kind": "game",
+      "fingerprint": "63355b46d583a17e1ccca00c85ccbdc5644521cb8e13e24de559bffd5d45fa13",
+      "title": "谁最有可能",
+      "scores": {
+        "rules": 4,
+        "start": 1,
+        "feedback": 4,
+        "pace": 4,
+        "distinction": 4
+      },
+      "flags": [],
+      "reason": "同时指人反馈很强，但现在只有一道示例，容易卡在主持人临时找题。",
+      "score": 85,
+      "action": "review",
+      "status": "revise",
+      "revisionNote": "配一组现成的轻量题，并允许不指人。"
+    },
+    {
+      "id": "DG013",
+      "kind": "game",
+      "fingerprint": "ff9ffe4a289abf5785065ba14065794fb09fc2c63c556e887a8036a92e685f15",
+      "title": "五秒说三个",
+      "scores": {
+        "rules": 4,
+        "start": 2,
+        "feedback": 4,
+        "pace": 4,
+        "distinction": 3
+      },
+      "flags": [],
+      "reason": "五秒和三个答案都容易理解，结果立刻可判。缺点是开局依赖类别卡。",
+      "score": 86.25,
+      "action": "admit",
+      "status": "revise",
+      "revisionNote": "抽中玩法时直接附一张入门类别题。"
+    },
+    {
+      "id": "DG014",
+      "kind": "game",
+      "fingerprint": "020c6cde290415e042a4c476420d40a3fa9d41a3804ab273b08eb93ee63db5b1",
+      "title": "只能回答错误答案",
+      "scores": {
+        "rules": 4,
+        "start": 2,
+        "feedback": 4,
+        "pace": 4,
+        "distinction": 2
+      },
+      "flags": [],
+      "reason": "答对反而输，容易产生笑点。但主持人需持续编常识题，也和 DG006 同属快速答岔。",
+      "score": 82.5,
+      "action": "review",
+      "status": "revise",
+      "revisionNote": "配一组可直接读的简单问题，保留能客观裁定对错的差异。"
+    },
+    {
+      "id": "DG015",
+      "kind": "game",
+      "fingerprint": "f77f08078a4dbc5ccf8b568dd1403893f5e286c562d2957871f237e946192d77",
+      "title": "禁词游戏",
+      "scores": {
+        "rules": 3,
+        "start": 2,
+        "feedback": 3,
+        "pace": 1,
+        "distinction": 4
+      },
+      "flags": [],
+      "reason": "命中禁词很有趣，却可能很久才有人触发，在短回合轮盘里表现一般。",
+      "score": 63.75,
+      "action": "reject",
+      "status": "revise",
+      "revisionNote": "作为聚会背景玩法独立展示，或加 60 秒挑战模式。"
+    },
+    {
+      "id": "G081",
+      "kind": "garden",
+      "fingerprint": "4efafdb44966692c6b86ade749689e3a196380ae10e3c44a1dd6f70311401a51",
+      "title": "合作游戏里的常见任务",
+      "scores": {
+        "boundary": 3,
+        "answers": 3,
+        "judging": 3,
+        "variety": 4,
+        "topicFit": 4
+      },
+      "flags": [],
+      "reason": "修理、运送、护送等动作能带出玩家共同体验，合作游戏专题切合。",
+      "score": 80,
+      "action": "review",
+      "status": "revise",
+      "revisionNote": "开场说明说任务动作即可，无须报游戏名。"
+    },
+    {
+      "id": "G082",
+      "kind": "garden",
+      "fingerprint": "8925b4d12f01ce862a9f62dc2bdafe5217dec9435677977a12c5c372a247271b",
+      "title": "游戏里常见的职业或定位",
+      "scores": {
+        "boundary": 4,
+        "answers": 4,
+        "judging": 3,
+        "variety": 3,
+        "topicFit": 4
+      },
+      "flags": [],
+      "reason": "玩家熟悉法师、治疗、坦克、射手等，能快速开局；把名称近义的职业按同一种计算。",
+      "score": 92.5,
+      "action": "admit"
+    },
+    {
+      "id": "G084",
+      "kind": "garden",
+      "fingerprint": "f72913523e5e0cc2bc3e12416a15cdcb4a4439c108abb336299dc38a34ecaa22",
+      "title": "动画里常见的校园活动",
+      "scores": {
+        "boundary": 4,
+        "answers": 3,
+        "judging": 3,
+        "variety": 4,
+        "topicFit": 4
+      },
+      "flags": [],
+      "reason": "文化祭、运动会、社团招新都好接。校园动画熟人局有共鸣，非校园题材不妨单开。",
+      "score": 87.5,
+      "action": "admit"
+    },
+    {
+      "id": "G085",
+      "kind": "garden",
+      "fingerprint": "c9a389b1b644246936026e95bfb515879c1c35b3069407384b83bd4b5fa0b370",
+      "title": "动画里常见的超能力",
+      "scores": {
+        "boundary": 4,
+        "answers": 4,
+        "judging": 4,
+        "variety": 3,
+        "topicFit": 4
+      },
+      "flags": [],
+      "reason": "瞬移、隐身、读心、飞行覆盖面广，不用背特定作品，适合作为二次元专题的第一道。",
+      "score": 97.5,
+      "action": "admit"
+    },
+    {
+      "id": "G087",
+      "kind": "garden",
+      "fingerprint": "91b73c5041d1c37b6926485cc445f500d4d3ffc8b9e7ceea6883b780b6faf327",
+      "title": "圣诞树上能挂的装饰",
+      "scores": {
+        "boundary": 4,
+        "answers": 4,
+        "judging": 3,
+        "variety": 4,
+        "topicFit": 4
+      },
+      "flags": [],
+      "reason": "铃铛、彩球、挂件等容易想到，题干直接锚定圣诞节。树下礼物不算树上装饰。",
+      "score": 95,
+      "action": "admit"
+    },
+    {
+      "id": "G089",
+      "kind": "garden",
+      "fingerprint": "0365590a6a83c4c669b7e5b4784410dba1be9559d7e45343e5930573d47ca2c7",
+      "title": "适合放进圣诞袜的小礼物",
+      "scores": {
+        "boundary": 3,
+        "answers": 3,
+        "judging": 2,
+        "variety": 3,
+        "topicFit": 4
+      },
+      "flags": [],
+      "reason": "体积和礼物类型因人而异，可接性尚可但裁定较主观。",
+      "score": 72.5,
+      "action": "review",
+      "status": "revise",
+      "revisionNote": "改成「一只普通袜子装得下的小礼物」，不接受把包装拆开才塞得下的例子。"
+    },
+    {
+      "id": "F009",
+      "kind": "poetry",
+      "fingerprint": "dd3d4211186048d46d3a78cc46ccf7b6a46d87db05f364df3f70d01dd3b076d4",
+      "title": "雪",
+      "scores": {
+        "answers": 4,
+        "familiar": 4,
+        "judging": 4,
+        "variety": 4
+      },
+      "flags": [],
+      "reason": "课内例句容易回忆，和风不同，能从边塞、冬景、送别方向继续。适合放风花雪月的入门局。",
+      "score": 100,
+      "action": "admit"
+    },
+    {
+      "id": "F027",
+      "kind": "poetry",
+      "fingerprint": "bc6435710da8291db0d37e2a5e2c355bae064cd8cda16cd27b23d75d4b4c74ed",
+      "title": "草",
+      "scores": {
+        "answers": 4,
+        "familiar": 4,
+        "judging": 4,
+        "variety": 3
+      },
+      "flags": [],
+      "reason": "课内有春景、送别、山野等多个方向，草不只出现在题名里，花草树木组可用来热身。",
+      "score": 95,
+      "action": "admit"
+    },
+    {
+      "id": "F071",
+      "kind": "poetry",
+      "fingerprint": "61ee61ec541ab7899c939caf24295e756b6240fd1d9551f1d340ed817bbf1a5b",
+      "title": "琴",
+      "scores": {
+        "answers": 3,
+        "familiar": 3,
+        "judging": 4,
+        "variety": 4
+      },
+      "flags": [],
+      "reason": "《竹里馆》能开局，之后常见课内储备比风雪少。留进阶，主持人可先示范。",
+      "score": 85,
+      "action": "admit"
+    },
+    {
+      "id": "F081",
+      "kind": "poetry",
+      "fingerprint": "b539e7dc46d4f7b8565f92d4f1789abf2a29bedc7f928b8e71e3ffa8d8e08e83",
+      "title": "棋",
+      "scores": {
+        "answers": 2,
+        "familiar": 2,
+        "judging": 4,
+        "variety": 4
+      },
+      "flags": [],
+      "reason": "《约客》可作开局提示，但普通玩家难接出多首，挑战标签合理。",
+      "score": 70,
+      "action": "review",
+      "status": "revise",
+      "revisionNote": "琴棋书画默认先抽琴、书。抽到棋可用提示或换字。"
+    },
+    {
+      "id": "F083",
+      "kind": "poetry",
+      "fingerprint": "e53079b2993642fd199ff9bcdf46948a699d64caf2ebfd5a0de162047f6926f9",
+      "title": "兰",
+      "scores": {
+        "answers": 2,
+        "familiar": 2,
+        "judging": 4,
+        "variety": 4
+      },
+      "flags": [],
+      "reason": "《离骚》能给出明确课内来源，但能背出其他兰字句的人更少。",
+      "score": 70,
+      "action": "review",
+      "status": "revise",
+      "revisionNote": "梅兰竹菊先从梅、竹开局，兰保留为挑战令。"
+    },
+    {
+      "id": "F086",
+      "kind": "poetry",
+      "fingerprint": "5ca29545b22aa55127fe83cb281d4f6de631d38e5fde8dbe456854b7e7b09109",
+      "title": "木",
+      "scores": {
+        "answers": 3,
+        "familiar": 3,
+        "judging": 4,
+        "variety": 4
+      },
+      "flags": [],
+      "reason": "《登高》和《观沧海》能起局，也能提醒只认原句里的「木」。含树字或作品题名里的同类意象不能替代。",
+      "score": 85,
+      "action": "admit"
+    }
+  ]
+}

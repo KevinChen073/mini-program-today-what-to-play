@@ -1,5 +1,6 @@
 const { games: wheelGames } = require('../data/drinking-game-bank')
 
+const { GARDEN, POETRY } = require('../data/party-prompt-games')
 const { QUESTION_GAMES } = require('../data/question-games')
 
 const GAMES = [
@@ -42,6 +43,15 @@ const GAMES = [
       '点中老头，本轮结束'
     ]
   },
+  ...[GARDEN, POETRY].map(({ id, title, art, theme, category, players, instruction, prompts }) => ({
+    id, title, art, theme, category, players,
+    shortDescription: prompts.length + ' 道' + (id === GARDEN.id ? '类别题' : '接龙令字'),
+    description: instruction,
+    duration: '随时可玩',
+    status: 'ready',
+    route: '/pages/' + id + '/' + id,
+    steps: [instruction]
+  })),
   {
     id: 'draw-and-guess',
     category: '聚会热场',

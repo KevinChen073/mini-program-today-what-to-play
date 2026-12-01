@@ -33,6 +33,7 @@
   --toast-surface: #101114;
   --toast-text: #ffffff;
   --category-icebreaker: #42dfb4;
+  --category-garden: #d7ec91;
   --category-icebreaker-text: #101114;
   --category-friends: #4169f6;
   --category-friends-text: #ffffff;

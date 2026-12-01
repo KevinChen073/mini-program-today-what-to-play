@@ -2,9 +2,9 @@
   <view class="wheel-header">
     <text class="wheel-title" aria-role="heading" aria-level="1">小游戏轮盘</text>
     <text class="wheel-subtitle">下一场玩什么？交给手气。</text>
-    <button class="wheel-library-button" bindtap="onOpenLibrary" disabled="{{isSpinning}}" hover-class="wheel-library-button--pressed" aria-label="查看全部{{gameCount}}种玩法题库">题库 ↗</button>
+    <button class="wheel-library-button" bindtap="onOpenLibrary" disabled="{{isSpinning}}" hover-class="wheel-library-button--pressed" aria-label="查看全部{{libraryCount}}种玩法题库">题库 ↗</button>
   </view>
-  <view class="wheel-pool"><text>{{gameCount}} 种玩法 · 全池随机</text></view>
+  <view class="wheel-pool"><text>{{gameCount}} 种玩法 · 现场可玩</text></view>
 
   <view class="wheel-stage {{selectedGame ? 'wheel-stage--compact' : ''}}">
    <view class="wheel-machine">
@@ -15,7 +15,7 @@
 
     <view
       class="wheel-disc {{isSpinning ? 'wheel-disc--spinning' : ''}}"
-      style="transform: rotate({{wheelRotation}}deg);"
+      style="--wheel-from: {{wheelStartRotation}}deg; --wheel-to: {{wheelRotation}}deg; transform: rotate({{wheelRotation}}deg);"
       aria-hidden="true"
     >
       <view
@@ -30,11 +30,11 @@
     </view>
 
     <button
-      class="spin-button {{isSpinning ? 'spin-button--disabled' : ''}}"
+      class="spin-button"
       bindtap="onSpin"
       disabled="{{isSpinning}}"
       hover-class="spin-button--pressed"
-      aria-label="{{isSpinning ? '正在从全部玩法中随机抽取' : '从全部' + gameCount + '种玩法中随机抽一个'}}"
+      aria-label="{{isSpinning ? '正在抽取' : '从' + gameCount + '种现场可玩的玩法中随机抽一个'}}"
     >
       <text class="spin-button__main">{{isSpinning ? '…' : (selectedGame ? '再抽' : '抽一个')}}</text>
       <text class="spin-button__sub">{{isSpinning ? '抽取中' : 'GO!'}}</text>
@@ -60,6 +60,12 @@
         </view>
       </view>
 
+      <image wx:if="{{selectedGame.illustration}}" class="result-illustration" src="{{selectedGame.illustration}}" mode="widthFix" aria-label="{{selectedGame.illustrationAlt}}" />
+      <view wx:if="{{selectedGame.examples}}" class="result-section">
+        <text class="result-section__title">现成题目</text>
+        <text class="result-example" wx:for="{{selectedGame.examples}}" wx:key="*this">{{item}}</text>
+      </view>
+
       <view class="result-section result-section--tips">
         <text class="result-section__title">现场提示</text>
         <view class="result-tip" wx:for="{{selectedGame.tips}}" wx:key="*this">
@@ -71,7 +77,7 @@
     <view wx:else class="result-placeholder">
       <image class="result-placeholder__doodle" src="/assets/doodles/challenge-wheel.png" mode="aspectFit" aria-hidden="true" />
       <view>
-        <text class="result-placeholder__kicker">{{isSpinning ? '正在抽取 · 等待揭晓' : '这轮玩什么？'}}</text>
+        <text class="result-placeholder__kicker">{{isSpinning ? '正在抽取' : '这轮玩什么？'}}</text>
         <text wx:if="{{isSpinning}}" class="result-placeholder__preview" aria-hidden="true">{{previewTitle}}</text>
         <text wx:else class="result-placeholder__copy">点「抽一个」，看看手气！</text>
         <text wx:if="{{isSpinning}}" class="result-placeholder__reduced">马上揭晓…</text>
@@ -79,4 +85,5 @@
     </view>
   </view>
 
+  <view wx:if="{{isSpinning}}" class="wheel-intercept" catchtap="onSkipSpin" aria-role="button" aria-label="立即揭晓本轮结果"></view>
 </view>

@@ -54,9 +54,13 @@ function validateGameBank(gameBank) {
 
   const declaredTags = collectDeclaredTags(gameBank['标签设计'])
   const gameNames = new Set()
+  const gameIds = new Set()
 
   for (const [index, game] of gameBank.games.entries()) {
     assert(game && typeof game === 'object', `第 ${index + 1} 条游戏必须是对象`)
+    const id = game.id ?? ("DG" + String(index + 1).padStart(3, "0"))
+    assert(typeof id === "string" && /^DG\d{3,8}$/.test(id) && !gameIds.has(id), "无效或重复的游戏 ID：" + id)
+    gameIds.add(id)
     const gameName = isNonEmptyString(game['游戏名']) ? game['游戏名'].trim() : `第 ${index + 1} 条游戏`
 
     for (const field of REQUIRED_GAME_FIELDS) {
@@ -70,6 +74,15 @@ function validateGameBank(gameBank) {
     assert(!gameNames.has(gameName), `游戏名重复：${gameName}`)
     gameNames.add(gameName)
 
+    if (game['好评值'] !== undefined) {
+      assert(Number.isSafeInteger(game['好评值']) && game['好评值'] > 0, `${gameName} 的好评值必须是正整数`)
+    }
+    if (game['示例题'] !== undefined) assertNonEmptyStringList(game['示例题'], '示例题', gameName)
+    if (game['示意图'] !== undefined) {
+      assert(/^\/assets\/games\/[a-z0-9-]+\.png$/.test(game['示意图']), `${gameName} 的示意图路径无效`)
+      assert(isNonEmptyString(game['示意图说明']), `${gameName} 缺少示意图说明`)
+    }
+
     for (const tag of game['标签']) {
       assert(declaredTags.has(tag), `${gameName} 使用了未声明标签：${tag}`)
     }
@@ -78,16 +91,19 @@ function validateGameBank(gameBank) {
 
 function createRuntimeGameBank(gameBank) {
   return {
-    contentVersion: '1.0.0',
+    contentVersion: gameBank.content_version || '1.0.0',
     description: gameBank['说明'].trim(),
     tagDefinitions: gameBank['标签设计'],
     games: gameBank.games.map((game, index) => ({
-      id: `DG${String(index + 1).padStart(3, '0')}`,
+      id: game.id ?? ("DG" + String(index + 1).padStart(3, "0")),
       title: game['游戏名'].trim(),
+      ...(game['好评值'] !== undefined && { approvalScore: game['好评值'] }),
       summary: game['游戏玩法'].trim(),
       steps: game['详细玩法'].map((step) => step.trim()),
       tags: game['标签'].map((tag) => tag.trim()),
-      tips: game['游戏提示建议'].map((tip) => tip.trim())
+      tips: game['游戏提示建议'].map((tip) => tip.trim()),
+      ...(game['示例题'] && { examples: game['示例题'].map((example) => example.trim()) }),
+      ...(game['示意图'] && { illustration: game['示意图'], illustrationAlt: game['示意图说明'].trim() })
     }))
   }
 }

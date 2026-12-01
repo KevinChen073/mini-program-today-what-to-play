@@ -16,15 +16,16 @@ function loadPageDefinition() {
   return pageDefinition
 }
 
-test('首页数据只包含六个当前可玩游戏', () => {
+test('首页数据只包含八个当前可玩游戏', () => {
   const page = loadPageDefinition()
   const displayedGames = page.data.games
 
-  assert.equal(displayedGames.length, 6)
+  assert.equal(displayedGames.length, 8)
   assert.deepEqual(
     displayedGames.map((game) => game.title),
-    ['熟人‘冒犯’', '情侣聊天', '百科问答', '快问快答', '小游戏轮盘', '点老头']
+    ['小游戏轮盘', '熟人‘冒犯’', '快问快答', '逛三园题库', '飞花令题库', '点老头', '百科问答', '情侣聊天']
   )
+  assert.deepEqual(displayedGames.map((game) => game.columns), [1, 2, 2, 2, 2, 3, 3, 3])
   assert.ok(displayedGames.every((game) => game.status === 'ready'))
   assert.ok(displayedGames.every((game) => game.theme))
   assert.ok(displayedGames.every((game) => game.shortDescription.length <= 9))
@@ -55,7 +56,7 @@ test('首页显示与尺寸变化时更新导航避让，不改变入口与分�
     assert.equal(page.data.navigation.top, 30)
     assert.equal(page.data.navigation.totalHeight, 70)
     assert.equal(page.data.navigation.rightInset, 101)
-    assert.equal(page.data.games.length, 6)
+    assert.equal(page.data.games.length, 8)
     assert.equal(page.onShareAppMessage().path, '/pages/index/index')
   } finally {
     global.wx = originalWx

@@ -5,7 +5,9 @@
     "pages/yes-no-overview/yes-no-overview",
     "pages/challenge-wheel/challenge-wheel",
     "pages/challenge-library/challenge-library",
-    "pages/old-man/old-man"
+    "pages/old-man/old-man",
+    "pages/three-gardens/three-gardens",
+    "pages/flying-flowers/flying-flowers"
   ],
   "window": {
     "navigationBarBackgroundColor": "#F7F3EA",

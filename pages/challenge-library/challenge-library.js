@@ -1,7 +1,8 @@
-const { DRINKING_GAMES } = require('../../utils/challenge-wheel')
+const { DRINKING_GAMES, PREP_REQUIRED_TAG } = require('../../utils/challenge-wheel')
 
 const games = DRINKING_GAMES.map((game, index) => ({
   ...game,
+  requiresPrep: game.tags.includes(PREP_REQUIRED_TAG),
   ordinal: String(index + 1).padStart(2, '0')
 }))
 

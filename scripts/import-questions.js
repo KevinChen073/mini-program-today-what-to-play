@@ -1,4 +1,5 @@
 const fs = require('node:fs')
+const { contentMetadata } = require('./content-metadata')
 const { DEFAULT_SOURCE_PATH, validateContentBank, writeRuntimeBanks } = require('./generate-content-bank')
 
 function questionKey(question) {
@@ -16,7 +17,7 @@ function planImport(content, candidates) {
 
   const bank = content.question_bank
   const existing = new Set(bank.questions.map(questionKey))
-  let nextNumber = bank.questions.reduce((max, question) => Math.max(max, Number(question.id.slice(1))), 0) + 1
+  let nextNumber = content.next_ids?.Q ?? (bank.questions.reduce((max, question) => Math.max(max, Number(question.id.slice(1))), 0) + 1)
   const additions = []
 
   for (const candidate of candidates) {
@@ -44,7 +45,7 @@ function planImport(content, candidates) {
   }
   const nextContent = {
     ...content,
-    content_version: additions.length ? bumpPatch(content.content_version) : content.content_version,
+    ...contentMetadata(content, "Q", nextNumber, additions.length),
     question_bank: {
       ...bank,
       content_version: additions.length ? bumpPatch(bank.content_version) : bank.content_version,
@@ -69,15 +70,20 @@ async function main() {
   const candidates = /^https:\/\//i.test(input)
     ? await readRemoteCandidates(input)
     : readJson(input)
-  if (flag !== '--apply') {
-    report(planImport(readJson(DEFAULT_SOURCE_PATH), candidates))
-    return
+  if (flag === '--apply') {
+    throw new Error('候选内容需先评分。请按 skills/expand-wechat-question-bank/SKILL.md 的流程，用该 Skill 的 review-content.js gate 导入。')
   }
+  report(planImport(readJson(DEFAULT_SOURCE_PATH), candidates))
+}
+
+function applyContentChanges(update) {
 
   const lockPath = DEFAULT_SOURCE_PATH + '.import.lock'
   const lock = fs.openSync(lockPath, 'wx')
   try {
-    applyImport(planImport(readJson(DEFAULT_SOURCE_PATH), candidates))
+    const plan = update(readJson(DEFAULT_SOURCE_PATH))
+    applyImport(plan)
+    return plan
   } finally {
     fs.closeSync(lock)
     fs.rmSync(lockPath)
@@ -106,7 +112,6 @@ function applyImport(result) {
     }
   }
   writeRuntimeBanks(nextContent)
-  report(result)
 }
 
 if (require.main === module) {
@@ -116,4 +121,4 @@ if (require.main === module) {
   })
 }
 
-module.exports = { planImport }
+module.exports = { planImport, readJson, applyContentChanges }

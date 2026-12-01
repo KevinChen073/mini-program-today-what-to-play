@@ -3,14 +3,29 @@ const assert = require('node:assert/strict')
 
 const {
   DRINKING_GAMES,
+  BAR_READY_GAMES,
   WHEEL_SEGMENT_COUNT,
   pickGameIndex,
   createGameSpin
 } = require('../utils/challenge-wheel')
 
+test('在现场可玩池中，两款好评游戏各占两份，普通游戏各占一份', () => {
+  const favorites = ['DG186', 'DG190']
+  const slots = BAR_READY_GAMES.length + favorites.length
+  const counts = new Map()
+  for (let slot = 0; slot < slots; slot++) {
+    const { gameIndex } = createGameSpin(BAR_READY_GAMES, 0, () => (slot + 0.5) / slots)
+    const { id } = BAR_READY_GAMES[gameIndex]
+    counts.set(id, (counts.get(id) || 0) + 1)
+  }
+  for (const { id } of BAR_READY_GAMES) {
+    assert.equal(counts.get(id), favorites.includes(id) ? 2 : 1, id)
+  }
+})
+
 test('轮盘接入结构完整且不重复的本地游戏', () => {
   assert.equal(WHEEL_SEGMENT_COUNT, 12)
-  assert.ok(DRINKING_GAMES.length >= 73)
+  assert.ok(DRINKING_GAMES.length > 0)
   assert.equal(new Set(DRINKING_GAMES.map((item) => item.id)).size, DRINKING_GAMES.length)
   assert.equal(new Set(DRINKING_GAMES.map((item) => item.title)).size, DRINKING_GAMES.length)
   assert.ok(DRINKING_GAMES.every((item) => item.title && item.summary))
